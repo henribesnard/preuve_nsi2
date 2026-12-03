@@ -44,7 +44,7 @@
         },
         "applicable": {
           "type": "string",
-          "enum": ["EI", "EE"],
+          "enum": ["EI", "EE", "EI+EE"],
           "description": "Applicable aux entités importantes (EI) ou essentielles (EE)"
         },
         "reference": {
