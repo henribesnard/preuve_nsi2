@@ -21,7 +21,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 
 | N° | Session | Dépend de | Environnement | Secrets | État | PR |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | — |
+| 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00 | CLOUD | aucun | ⬜ À faire | |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
