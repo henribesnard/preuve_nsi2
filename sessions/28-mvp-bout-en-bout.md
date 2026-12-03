@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Phase | 1 — MVP |
-| Dépend de | 26, 27, H04 (contenu validé par le consultant) |
+| Dépend de | 26, 27, 27b, H04 (contenu validé par le consultant) |
 | Environnement | `CLOUD` pour les tests et la documentation, puis `VPS` pour le déploiement de la version |
 | Secrets | aucun en `CLOUD` ; ceux de la session 26 sur le VPS |
 | Branche | `session/28-mvp-bout-en-bout` |

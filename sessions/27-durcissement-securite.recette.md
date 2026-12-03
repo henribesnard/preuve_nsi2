@@ -1,4 +1,4 @@
-# Recette de la session 27 — Durcissement sécurité, RGPD et réversibilité
+# Recette de la session 27 — Durcissement sécurité applicative et CI
 
 | Champ | Valeur |
 | --- | --- |
@@ -29,9 +29,7 @@ Puis rejouer les commandes de la section « Comment vérifier » de la PR.
 | 2 | Choisir 5 routes au hasard et tenter l'accès inter-tenant à la main : refus | oui |
 | 3 | En-têtes de sécurité présents sur pages et API | oui |
 | 4 | Limitation de débit : 50 tentatives de connexion rapides → blocage temporaire | oui |
-| 5 | Export / réimport d'une organisation fictive : complet, empreintes identiques | oui |
-| 6 | Purge : données expirées supprimées, preuves intactes | oui |
-| 7 | Le modèle de menaces couvre au moins les 5 scénarios listés | oui |
+| 5 | Le modèle de menaces couvre au moins les 5 scénarios listés | oui |
 
 ## Essais négatifs
 

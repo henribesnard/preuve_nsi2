@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Session recettée | `sessions/25-connecteur-glpi.md` |
-| Environnement | identique à la session (`VPS` ou `CLOUD-DOCKER`) |
+| Environnement | `VPS` (recommandé par l'étude) ou `CLOUD-DOCKER` — le même que la session recettée |
 | Secrets | `GLPI_*` |
 
 Tu es l'agent de recette. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR.

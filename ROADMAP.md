@@ -37,6 +37,10 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 
 Périmètre : assujettissement, plan ReCyF versionné, coffre de preuves, registre d'incidents, rapport pour la direction, console MSSP, import CSV, Entra ID, GLPI.
 
+**Arbitrage iTop** : l'étude classe iTop « MVP 2 » dans le § « Intégrations » mais le place en V1 dans le § « Plan de développement ». Ce plan retient la seconde lecture : **iTop est reporté en V1**, le MVP se limitant à GLPI, Entra ID et l'import CSV. Le cadre des connecteurs (23) permet de l'ajouter sans toucher au cœur.
+
+Une session dont un jalon humain n'est pas levé est `⏸ Bloquée` ; elle passe à `⬜ À faire` quand l'utilisateur lève le jalon. La 25 reste `⬜` car l'environnement `CLOUD-DOCKER` ne dépend d'aucun jalon.
+
 | N° | Session | Dépend de | Environnement | Secrets | État | PR |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 | [Socle technique](sessions/10-socle-technique.md) | H05, 01 | CLOUD | aucun | ⏸ Bloquée | |
@@ -53,11 +57,12 @@ Périmètre : assujettissement, plan ReCyF versionné, coffre de preuves, regist
 | 21 | [Console MSSP et marque blanche](sessions/21-console-mssp.md) | 18, 19, 20 | CLOUD | aucun | ⬜ À faire | |
 | 22 | [Import CSV / XLSX tolérant](sessions/22-import-csv.md) | 15, 17, 07 | CLOUD | aucun | ⬜ À faire | |
 | 23 | [Cadre des connecteurs](sessions/23-cadre-connecteurs.md) | 22 | CLOUD | aucun | ⬜ À faire | |
-| 24 | [Connecteur Entra ID](sessions/24-connecteur-entra.md) | 23, H06 | CLOUD-ENTRA | `ENTRA_TEST_*` | ⬜ À faire | |
+| 24 | [Connecteur Entra ID](sessions/24-connecteur-entra.md) | 23, H06 | CLOUD-ENTRA | `ENTRA_TEST_*` | ⏸ Bloquée | |
 | 25 | [Connecteur GLPI](sessions/25-connecteur-glpi.md) | 23, H07 (si VPS) | VPS (ou CLOUD-DOCKER) | `GLPI_*` | ⬜ À faire | |
-| 26 | [Déploiement de démonstration sur le VPS](sessions/26-deploiement-vps.md) | 21, H07 | VPS | `VPS_*`, `SMTP_*`, clés maîtres | ⬜ À faire | |
-| 27 | [Durcissement sécurité et réversibilité](sessions/27-durcissement-securite.md) | 21, 22, 24, 25 | CLOUD | aucun | ⬜ À faire | |
-| 28 | [Parcours bout en bout et version MVP](sessions/28-mvp-bout-en-bout.md) | 26, 27, H04 | CLOUD puis VPS | comme 26 | ⬜ À faire | |
+| 26 | [Déploiement de démonstration sur le VPS](sessions/26-deploiement-vps.md) | 21, H07 | VPS | `VPS_*`, `SMTP_*`, clés maîtres | ⏸ Bloquée | |
+| 27 | [Durcissement sécurité applicative et CI](sessions/27-durcissement-securite.md) | 21, 22, 24, 25 | CLOUD | aucun | ⬜ À faire | |
+| 27b | [RGPD et réversibilité](sessions/27b-rgpd-reversibilite.md) | 21, 22 | CLOUD | aucun | ⬜ À faire | |
+| 28 | [Parcours bout en bout et version MVP](sessions/28-mvp-bout-en-bout.md) | 26, 27, 27b, H04 | CLOUD puis VPS | comme 26 | ⏸ Bloquée | |
 
 **Porte MVP** : jalon humain **H09** — 3 clients actifs, dont 1 MSSP avec 5 clients finaux.
 
@@ -77,9 +82,10 @@ Les sessions d'une même vague peuvent tourner en parallèle (chacune sur sa bra
 | 1-D | 15 | 14 |
 | 1-E | 16, 18, 20, 22 | 15 (et 17 pour 18, 20, 22) |
 | 1-F | 21, 23 | 18, 19, 20 pour 21 ; 22 pour 23 |
+| 1-F' | 27b | 21, 22 (peut tourner pendant 1-G) |
 | 1-G | 24, 25, 26 | 23 (+ H06 / H07) ; 21 + H07 pour 26 |
 | 1-H | 27 | 21, 22, 24, 25 |
-| 1-I | 28 | 26, 27, H04 |
+| 1-I | 28 | 26, 27, 27b, H04 |
 | Jalon | **H09 (porte MVP)** | 28 fusionnée, H08 levé |
 
 ## Jalons humains
@@ -101,4 +107,4 @@ Tâches **réservées à l'utilisateur**, jamais déléguées à un agent. Déta
 
 ## Après le MVP (hors de ce plan)
 
-Phase 2 (V1) de l'étude : iTop, Veeam ou Acronis, 2 EDR, module fournisseurs, aide à la rédaction par IA (clé `MISTRAL_API_KEY`, UE), marque blanche complète (domaine personnalisé), signature et horodatage eIDAS, pentest PASSI. Ces sessions seront planifiées après la porte H09, avec le même processus.
+Phase 2 (V1) de l'étude : iTop (reporté du MVP, voir l'arbitrage plus haut), Veeam ou Acronis, 2 EDR, module fournisseurs, aide à la rédaction par IA (clé `MISTRAL_API_KEY`, UE), marque blanche complète (domaine personnalisé), signature et horodatage eIDAS, pentest PASSI. Ces sessions seront planifiées après la porte H09, avec le même processus.

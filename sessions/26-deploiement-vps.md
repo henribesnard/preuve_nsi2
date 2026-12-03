@@ -5,7 +5,7 @@
 | Phase | 1 — MVP |
 | Dépend de | 21, H07 (VPS, domaine, Brevo) |
 | Environnement | `VPS` (Claude Code lancé sur le VPS par l'utilisateur) |
-| Secrets | dans `/opt/preuve-nis2/.env` sur le VPS : `DEMO_DOMAIN`, `ACME_EMAIL`, `POSTGRES_PASSWORD`, `POSTGRES_APP_PASSWORD`, `MINIO_ROOT_USER`, `MINIO_ROOT_PASSWORD`, `KEYCLOAK_ADMIN`, `KEYCLOAK_ADMIN_PASSWORD`, `AUTH_SECRET`, `KEYCLOAK_CLIENT_SECRET`, `PREUVES_MASTER_KEY`, `CONNECTEURS_MASTER_KEY`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `BACKUP_TARGET` |
+| Secrets | sur le poste de l'utilisateur (connexion SSH) : `VPS_HOST`, `VPS_SSH_USER` ; dans `/opt/preuve-nis2/.env` sur le VPS : `DEMO_DOMAIN`, `ACME_EMAIL`, `POSTGRES_PASSWORD`, `POSTGRES_APP_PASSWORD`, `MINIO_ROOT_USER`, `MINIO_ROOT_PASSWORD`, `KEYCLOAK_ADMIN`, `KEYCLOAK_ADMIN_PASSWORD`, `AUTH_SECRET`, `KEYCLOAK_CLIENT_SECRET`, `PREUVES_MASTER_KEY`, `CONNECTEURS_MASTER_KEY`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM`, `BACKUP_TARGET` |
 | Branche | `session/26-deploiement-vps` |
 | Recette | `sessions/26-deploiement-vps.recette.md` (sur le VPS) |
 

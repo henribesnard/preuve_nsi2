@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Session recettée | `sessions/18-coffre-relances.md` |
-| Environnement | `CLOUD` (Docker requis) |
+| Environnement | `CLOUD` (Docker requis ; Mailpit pour les courriels) |
 | Secrets | aucun |
 
 Tu es l'agent de recette. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR.

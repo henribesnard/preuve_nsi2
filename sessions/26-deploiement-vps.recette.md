@@ -3,8 +3,8 @@
 | Champ | Valeur |
 | --- | --- |
 | Session recettée | `sessions/26-deploiement-vps.md` |
-| Environnement | `VPS` |
-| Secrets | ceux de la session, déjà présents dans `/opt/preuve-nis2/.env` |
+| Environnement | `VPS` (Claude Code lancé sur le VPS par l'utilisateur) |
+| Secrets | ceux de la session : `VPS_HOST`, `VPS_SSH_USER` (connexion), le reste déjà présent dans `/opt/preuve-nis2/.env` |
 
 Tu es l'agent de recette. Tu ne modifies pas le code ni la configuration du serveur (sauf l'exercice de restauration, sur une base de test séparée). Rapport selon `templates/rapport-recette.md`, en commentaire de la PR, **sans** aucune valeur de secret ni adresse IP.
 

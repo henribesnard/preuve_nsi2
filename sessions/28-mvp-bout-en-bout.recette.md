@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Session recettée | `sessions/28-mvp-bout-en-bout.md` |
-| Environnement | `CLOUD`, puis `VPS` pour la vérification en ligne |
+| Environnement | `CLOUD` pour les tests et la documentation, puis `VPS` pour le déploiement de la version |
 | Secrets | aucun en `CLOUD` ; ceux de la session 26 sur le VPS |
 
 Tu es l'agent de recette. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR. C'est la recette de sortie du MVP : être exigeant.

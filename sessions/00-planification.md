@@ -22,7 +22,7 @@ Doter le dépôt d'un plan lisible par n'importe qui : où en est le projet, que
 - `README.md`, `CLAUDE.md`, `ROADMAP.md`.
 - `docs/PROCESSUS.md`, `docs/ENVIRONNEMENTS.md`, `docs/ARCHITECTURE.md`, `docs/JALONS-HUMAINS.md`.
 - `.github/pull_request_template.md`, `templates/` (session, recette, rapport de recette).
-- Un prompt de développement et un prompt de recette pour chaque session 01 à 08 et 10 à 28.
+- Un prompt de développement et un prompt de recette pour chaque session 01 à 08, 10 à 28 et 27b.
 
 ## Critères d'acceptation
 
