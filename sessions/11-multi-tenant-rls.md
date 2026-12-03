@@ -33,3 +33,8 @@ Garantir l'isolation stricte entre tenants par la sécurité au niveau des ligne
 - [ ] Sans `app.tenant_id` positionné, une requête métier renvoie 0 ligne ou échoue (jamais tout).
 - [ ] `UPDATE` et `DELETE` sur `journal_audit` échouent même pour le rôle applicatif ; `pnpm audit:verifier` détecte une altération simulée par le propriétaire.
 - [ ] Le test garde-fou est en CI et échoue si l'on ajoute une table sans RLS (démontré dans un test).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/11-multi-tenant-rls` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/11-multi-tenant-rls.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

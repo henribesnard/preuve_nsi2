@@ -1,3 +1,5 @@
+<!-- Tableaux à reprendre dans rapports/NN-nom.recette.md, à côté des rubriques de rapports/MODELE.md. -->
+
 # Rapport de recette — [S-NN] Nom de la session
 
 | Champ | Valeur |
@@ -5,7 +7,7 @@
 | PR | #X |
 | Commit recetté | `abcdef1` (le dernier commit de la PR au moment de la recette) |
 | Date | AAAA-MM-JJ |
-| Environnement | `CLOUD` / `CLOUD-WEB` / `CLOUD-ENTRA` / `CLOUD-DOCKER` / `VPS` |
+| Environnement | `POSTE` / `CLOUD` / `CLOUD-WEB` / `CLOUD-ENTRA` / `CLOUD-DOCKER` / `VPS` |
 | Agent de recette | Session distincte de celle du développement : oui |
 | **Verdict** | `VALIDÉE` / `VALIDÉE AVEC RÉSERVES` / `REFUSÉE` |
 

@@ -43,3 +43,8 @@ Interface (14). Toute formulation qui conclut de façon autosuffisante (« vous 
 ## Points d'attention
 
 - Risque juridique (loi de 1971) : textes d'aide neutres, pas d'avis personnalisé. En cas de doute, « à approfondir ».
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/05-arbre-assujettissement` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/05-arbre-assujettissement.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

@@ -34,3 +34,8 @@ Collecter automatiquement trois preuves fortes depuis Entra ID : couverture MFA,
 - [ ] Permissions applicatives en lecture seule uniquement.
 - [ ] Jeton et secret absents des logs, de la base en clair et des preuves.
 - [ ] Gestion propre des cas : consentement révoqué, licence ne donnant pas accès à un rapport, limitation de débit (429) avec attente.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/24-connecteur-entra` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/24-connecteur-entra.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

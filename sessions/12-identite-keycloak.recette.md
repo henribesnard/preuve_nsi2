@@ -6,12 +6,12 @@
 | Environnement | `CLOUD` (Docker requis) |
 | Secrets | aucun |
 
-Tu es l'agent de recette. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR.
+Tu es l'agent de recette. Tu ne modifies pas le code. Rapport poussé dans `rapports/12-identite-keycloak.recette.md` (seul fichier que tu peux modifier), verdict en commentaire de la PR.
 
 ## Préparation
 
 ```bash
-git fetch origin <branche> && git checkout FETCH_HEAD
+git fetch origin && git checkout <branche> && git pull
 docker compose -f infra/docker-compose.dev.yml down -v || true
 cp .env.example .env && pnpm install --frozen-lockfile && pnpm infra:up && pnpm db:migrate && pnpm dev:utilisateurs && pnpm test && pnpm test:e2e
 ```
@@ -27,3 +27,8 @@ cp .env.example .env && pnpm install --frozen-lockfile && pnpm infra:up && pnpm 
 | 5 | Contexte tenant tiré de la session uniquement (essayer d'injecter un `tenant_id` dans le corps ou l'URL) | oui |
 | 6 | Refus journalisés dans `journal_audit` | oui |
 | 7 | Aucun secret réel ; fédération externe désactivée | oui |
+
+## Démarrage et fin de session
+
+- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull` (poste, VPS ou cloud).
+- **Fin** : écrire le rapport **`rapports/12-identite-keycloak.recette.md`** d'après `rapports/MODELE.md`, avec les tableaux de `templates/rapport-recette.md` (une nouvelle recette ajoute une section « Recette n° X »). **Pousser ce seul fichier** sur la branche de la PR, puis publier le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).

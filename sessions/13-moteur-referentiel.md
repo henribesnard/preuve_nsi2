@@ -35,3 +35,8 @@ Charger en base les référentiels de la phase 0 (ReCyF, parcours ANSSI, Cyberd�
 - [ ] Importer `recyf-2.5-test` via l'écran d'administration sans redémarrer l'application : la version apparaît.
 - [ ] Filtre EI : aucune mesure étiquetée EE seule n'apparaît.
 - [ ] Le rôle applicatif ne peut pas écrire dans les tables de référentiel (seule la fonction d'import, avec un rôle dédié, le peut).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/13-moteur-referentiel` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/13-moteur-referentiel.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

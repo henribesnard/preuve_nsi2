@@ -46,3 +46,8 @@ Correspondances (04). Parcours ANSSI (03). Toute autre version du ReCyF.
 
 - Si le PDF est inaccessible depuis l'environnement : **s'arrêter** et le signaler (nom de domaine bloqué). Ne jamais reconstituer le contenu de mémoire ou d'après des articles de presse.
 - Le ReCyF n'est pas définitif : la structure doit permettre une version 2.6 ou définitive sans casser les identifiants.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/02-referentiel-recyf` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/02-referentiel-recyf.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

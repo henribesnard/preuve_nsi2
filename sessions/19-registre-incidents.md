@@ -32,3 +32,8 @@ Tenir le registre des incidents, aider à qualifier un incident important, suivr
 - [ ] Les brouillons générés contiennent les éléments de l'art. 23 §4 renseignés et aucun `{{ }}` résiduel.
 - [ ] Aucun appel réseau sortant vers un domaine ANSSI ou CERT-FR dans le code (test ou recherche statique).
 - [ ] Alertes reçues dans Mailpit, sans doublon.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/19-registre-incidents` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/19-registre-incidents.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

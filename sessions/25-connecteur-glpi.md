@@ -33,3 +33,8 @@ Collecter l'inventaire (matériels, logiciels, contrats) depuis GLPI, très rép
 - [ ] Nombre d'actifs importés = nombre d'objets dans GLPI peuplé.
 - [ ] Compte GLPI en lecture seule ; secrets absents des logs et des preuves.
 - [ ] Aucun secret ni URL de VPS réelle dans le dépôt.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/25-connecteur-glpi` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/25-connecteur-glpi.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

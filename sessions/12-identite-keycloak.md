@@ -34,3 +34,8 @@ Authentifier les utilisateurs par Keycloak avec MFA obligatoire, et appliquer le
 - [ ] Test : un `auditeur` ne peut effectuer aucune écriture.
 - [ ] Test : modifier un identifiant de tenant dans une requête ne donne accès à rien d'autre (contexte tiré de la session).
 - [ ] Le royaume se recrée à l'identique depuis le fichier (compose détruit puis relancé).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/12-identite-keycloak` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/12-identite-keycloak.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

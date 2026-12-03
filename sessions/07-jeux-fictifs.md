@@ -39,3 +39,8 @@ Dans `donnees-fictives/` :
 - [ ] Les réponses d'assujettissement sont valides au schéma de la session 05 si elle est fusionnée (sinon, au format de 01, à revalider en 08).
 - [ ] Chaque défaut volontaire est documenté avec le résultat attendu.
 - [ ] Les réponses Graph et GLPI simulées respectent la forme documentée des API (lien vers la documentation pour chaque endpoint).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/07-jeux-fictifs` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/07-jeux-fictifs.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

@@ -6,12 +6,12 @@
 | Environnement | `CLOUD-WEB` |
 | Secrets | aucun |
 
-Tu es l'agent de recette. Tu n'as pas transcrit ce référentiel. Tu ne modifies pas les données. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR.
+Tu es l'agent de recette. Tu n'as pas transcrit ce référentiel. Tu ne modifies pas les données. Rapport poussé dans `rapports/02-referentiel-recyf.recette.md` (seul fichier que tu peux modifier), verdict en commentaire de la PR.
 
 ## Préparation
 
 ```bash
-git fetch origin <branche> && git checkout FETCH_HEAD
+git fetch origin && git checkout <branche> && git pull
 pnpm install --frozen-lockfile && pnpm referentiel:valider
 mkdir -p sources && curl -fsSL -o sources/recyf-2.5.pdf "https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf"
 ```
@@ -33,3 +33,8 @@ Si le PDF est inaccessible, le verdict est `REFUSÉE` faute de pouvoir vérifier
 ## Essais négatifs
 
 - Rechercher dans les résumés des phrases identiques au PDF (extraction texte du PDF puis recherche de chaînes de plus de 15 mots).
+
+## Démarrage et fin de session
+
+- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull` (poste, VPS ou cloud).
+- **Fin** : écrire le rapport **`rapports/02-referentiel-recyf.recette.md`** d'après `rapports/MODELE.md`, avec les tableaux de `templates/rapport-recette.md` (une nouvelle recette ajoute une section « Recette n° X »). **Pousser ce seul fichier** sur la branche de la PR, puis publier le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).

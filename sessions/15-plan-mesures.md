@@ -36,3 +36,8 @@ Migration entre versions (16). Preuves (17, 18).
 - [ ] L'avancement par objectif est correct sur un jeu de statuts de test.
 - [ ] Les correspondances parcours ANSSI s'affichent sur la fiche mesure.
 - [ ] Isolation RLS testée sur les nouvelles tables.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/15-plan-mesures` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/15-plan-mesures.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

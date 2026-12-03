@@ -31,3 +31,8 @@ Rattacher les preuves aux mesures du plan, les consulter, et relancer les respon
 - [ ] Test : avec une horloge simulée, le job envoie exactement un courriel à J-30, un à J-7, un à l'expiration (vérifié dans Mailpit).
 - [ ] Une preuve archivée n'apparaît plus comme valide mais reste consultable dans l'historique.
 - [ ] Isolation RLS des rattachements.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/18-coffre-relances` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/18-coffre-relances.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

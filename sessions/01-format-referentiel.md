@@ -3,7 +3,7 @@
 | Champ | Valeur |
 | --- | --- |
 | Phase | 0 — Contenu préalable |
-| Dépend de | 00 |
+| Dépend de | 00b |
 | Environnement | `CLOUD` |
 | Secrets | aucun |
 | Branche | `session/01-format-referentiel` |
@@ -52,3 +52,8 @@ Le contenu réel du ReCyF (02), du parcours ANSSI (03), des correspondances (04)
 
 - Vérifier les versions actuelles des bibliothèques (ex. `ajv`, `yaml`, bibliothèque XLSX) avant de les épingler.
 - Le format doit rester lisible et diffable par un humain : YAML, une version par dossier.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/01-format-referentiel` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/01-format-referentiel.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

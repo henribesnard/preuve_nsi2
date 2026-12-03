@@ -31,3 +31,8 @@ Doter le dépôt d'un plan lisible par n'importe qui : où en est le projet, que
 - [ ] Le périmètre MVP de l'étude (assujettissement, plan ReCyF versionné, coffre de preuves, registre d'incidents, rapport direction, console MSSP, import CSV, Entra ID, GLPI) est couvert par au moins une session.
 - [ ] Les tâches humaines de l'étude (lettre ANSSI, entretiens, précommandes, MSSP partenaires, validation du contenu, juridique) sont des jalons `H..`, jamais des sessions d'agent.
 - [ ] Aucune valeur de secret dans le dépôt.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b claude/project-thread-ioboek` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/00-planification.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

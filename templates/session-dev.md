@@ -34,3 +34,8 @@ Vérifiables par un tiers, chacun avec une commande ou une observation précise.
 ## Points d'attention
 
 Pièges connus, règles transverses particulièrement exposées.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/NN-nom`.
+- **Fin** : écrire le rapport **`rapports/NN-nom.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée (`docs/PROCESSUS.md` §3).
