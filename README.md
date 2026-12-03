@@ -12,8 +12,8 @@ L'étude de référence est dans [`docs/etude/preuve-nis2-etude.md`](docs/etude/
 | | |
 | --- | --- |
 | **Phase actuelle** | Phase 0 — Contenu préalable et validation |
-| **Dernière session fusionnée** | 00b — Rapports de fin de session et démarrage sur poste |
-| **Prochaine session à lancer** | [01 — Format du référentiel en données](sessions/01-format-referentiel.md) |
+| **Dernière session fusionnée** | 00c — ROADMAP journal commun et fusion par la recette |
+| **Prochaine session à lancer** | Aucune avant la fusion de la PR #3 ([01 — Format du référentiel en données](sessions/01-format-referentiel.md), recette VALIDÉE) ; ensuite 02, 03, 05, 06, 07 en parallèle |
 | **Jalons humains en attente** | H01 lettre ANSSI, H02 entretiens, H03 MSSP partenaires (voir [ROADMAP](ROADMAP.md#jalons-humains)) |
 <!-- /BLOC-ETAT -->
 

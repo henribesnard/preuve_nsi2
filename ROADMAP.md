@@ -26,7 +26,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | --- | --- | --- | --- | --- | --- | --- |
 | 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
-| 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | 🟡 En recette | #4 |
+| 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | 🟡 En recette (recette n° 2 VALIDÉE, fusion en attente) | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
@@ -128,7 +128,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-03 14:34 | Recette n° 1 | Claude Code / CLOUD | `3041893` | VALIDÉE AVEC RÉSERVES | 5 réserves mineures : iTop, sessions bloquées, session 27 trop grosse, libellés, labels. | [00-planification.recette.md](rapports/00-planification.recette.md) |
 | 2 | 2026-12-03 14:36 | Correction n° 1 | Claude Code / CLOUD | `88f50c1` | Terminée | Réserves levées ; session 27 découpée en 27 et 27b. | [00-planification.md](rapports/00-planification.md) |
 | 2 | 2026-12-03 14:37 | Recette n° 2 | Claude Code / CLOUD | `88f50c1` | VALIDÉE | Contre-recette complète, aucun défaut. | [00-planification.recette.md](rapports/00-planification.recette.md) |
-| — | 2026-12-03 14:37 | Fusion | Utilisateur | `6d03fd7`, #1 | Fusionnée | | |
+| — | 2026-12-03 14:37 | Fusion | Agent de recette, sur instruction de l'utilisateur | `6d03fd7`, #1 | Fusionnée | | |
 
 *Passes consignées a posteriori (session 00c).*
 
@@ -137,8 +137,8 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 14:55 | Développement | Claude Code / CLOUD | `0725436`, `29441ce`, #2 | Terminée | Rapports de fin de session poussés, environnement POSTE, `git pull` au démarrage. | [00b-rapports-de-session.md](rapports/00b-rapports-de-session.md) |
-| 1 | 2026-12-03 14:57 | Recette n° 1 | Claude Code | `29441ce` | VALIDÉE | Voir le rapport. | [00b-rapports-de-session.recette.md](rapports/00b-rapports-de-session.recette.md) |
-| — | 2026-12-03 15:00 | Fusion | Utilisateur | `31ddd1b`, #2 | Fusionnée | | |
+| 1 | 2026-12-03 14:57 | Recette n° 1 | Claude Code / CLOUD | `29441ce` | VALIDÉE | Voir le rapport. | [00b-rapports-de-session.recette.md](rapports/00b-rapports-de-session.recette.md) |
+| — | 2026-12-03 15:00 | Fusion | Agent de recette, sur décision de l'utilisateur | `31ddd1b`, #2 | Fusionnée | | |
 
 *Passes consignées a posteriori (session 00c).*
 
@@ -159,3 +159,5 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 17:50 | Développement | Claude Code / CLOUD | #4 | Terminée | Journal des passes sur `main`, fusion par l'agent de recette, rattrapage des passes de 00, 00b et 01. Exception d'amorçage : cette PR modifie ROADMAP.md elle-même. | [00c-journal-roadmap.md](rapports/00c-journal-roadmap.md) |
+| 1 | 2026-12-03 17:52 | Recette n° 1 | Claude Code / CLOUD | `73be2b4` | VALIDÉE AVEC RÉSERVES | Règles cohérentes, journal fidèle. Réserves mineures : prompt 00c sans section de démarrage, liens vers les rapports 01 en attente de #3, inexactitudes de forme du journal (corrigées ici pour les fusions de #1 et #2), conflit à prévoir sur #3. | [00c-journal-roadmap.recette.md](rapports/00c-journal-roadmap.recette.md) |
+| — | 2026-12-03 17:58 | Fusion | Agent de recette | `8e44c6b`, #4 | Fusionnée | | |
