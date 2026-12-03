@@ -1,0 +1,21 @@
+id: rapport-direction
+nom: "Rapport pour la direction"
+description: "Modèle de rapport de synthèse à destination de la direction générale."
+version: "1.0"
+variables:
+  - nom: nom_organisation
+    description: "Nom de l'organisation"
+    type: texte
+    obligatoire: true
+  - nom: date_rapport
+    description: "Date du rapport"
+    type: date
+    obligatoire: true
+  - nom: score_conformite
+    description: "Score global de conformité en pourcentage"
+    type: nombre
+    obligatoire: true
+  - nom: mesures_conformes
+    description: "Liste des mesures conformes"
+    type: liste
+    obligatoire: false

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "modele.schema.json",
+  "title": "Modèle documentaire",
+  "description": "Métadonnées d'un modèle documentaire et liste de ses variables.",
+  "type": "object",
+  "required": ["id", "nom", "description", "variables"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Identifiant unique du modèle",
+      "pattern": "^[a-z0-9]+([-][a-z0-9]+)*$"
+    },
+    "nom": {
+      "type": "string",
+      "description": "Nom du modèle"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description du modèle"
+    },
+    "version": {
+      "type": "string",
+      "description": "Version du modèle"
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variable"
+      }
+    }
+  },
+  "$defs": {
+    "variable": {
+      "type": "object",
+      "required": ["nom", "description", "type"],
+      "additionalProperties": false,
+      "properties": {
+        "nom": {
+          "type": "string",
+          "description": "Nom de la variable"
+        },
+        "description": {
+          "type": "string",
+          "description": "Description de la variable"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["texte", "date", "nombre", "booleen", "liste"],
+          "description": "Type de la variable"
+        },
+        "obligatoire": {
+          "type": "boolean",
+          "description": "true si la variable est obligatoire",
+          "default": false
+        }
+      }
+    }
+  }
+}

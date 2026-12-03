@@ -1,0 +1,19 @@
+referentiel_id: test-dup
+objectifs:
+  - id: "test-dup:obj-01"
+    numero: 1
+    titre: "Objectif un"
+    resume: "Premier objectif"
+    applicable: EI
+    reference: "p.1"
+    mesures:
+      - id: "test-dup:obj-01:m-01"
+        intitule: "Mesure A"
+        resume: "Première mesure"
+        etiquette: EI
+        reference: "p.2"
+      - id: "test-dup:obj-01:m-01"
+        intitule: "Mesure B dupliquée"
+        resume: "Deuxième mesure avec le même identifiant"
+        etiquette: EE
+        reference: "p.3"

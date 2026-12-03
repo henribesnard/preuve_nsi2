@@ -1,0 +1,19 @@
+source_referentiel_id: fictif-1.0
+cible_referentiel_id: fictif-1.1
+correspondances:
+  - source_mesure_id: "fictif-1.0:obj-01:m-01"
+    cible_mesure_id: "fictif-1.1:obj-01:m-01"
+    type: equivalent
+    justification: "Mesure identique entre les deux versions."
+  - source_mesure_id: "fictif-1.0:obj-01:m-02"
+    cible_mesure_id: "fictif-1.1:obj-01:m-02"
+    type: equivalent
+    justification: "Mesure renforcée (fréquence trimestrielle), contenu identique."
+  - source_mesure_id: "fictif-1.0:obj-02:m-01"
+    cible_mesure_id: "fictif-1.1:obj-02:m-01"
+    type: equivalent
+    justification: "Mesure identique entre les deux versions."
+  - source_mesure_id: "fictif-1.0:obj-02:m-02"
+    cible_mesure_id: "fictif-1.1:obj-02:m-02"
+    type: partiel
+    justification: "La v1.1 ajoute l'exigence MFA au contrôle d'accès."

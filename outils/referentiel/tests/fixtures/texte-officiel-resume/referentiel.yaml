@@ -1,0 +1,7 @@
+id: test-txt
+famille: test
+version: "1.0"
+date_publication: "2024-01-01"
+source_url: https://exemple.fr/test
+statut: publie
+mode_texte: resume

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assujettissement.schema.json",
+  "title": "Arbre d'assujettissement",
+  "description": "Questions, règles et résultats pour déterminer l'assujettissement d'une entité.",
+  "type": "object",
+  "required": ["referentiel_id", "questions", "regles"],
+  "additionalProperties": false,
+  "properties": {
+    "referentiel_id": {
+      "type": "string",
+      "description": "Identifiant du référentiel lié"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    },
+    "regles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/regle"
+      }
+    }
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": ["id", "texte", "type_reponse"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identifiant unique de la question"
+        },
+        "texte": {
+          "type": "string",
+          "description": "Texte de la question"
+        },
+        "type_reponse": {
+          "type": "string",
+          "enum": ["oui_non", "choix_unique", "choix_multiple", "numerique"],
+          "description": "Type de réponse attendue"
+        },
+        "choix": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Choix possibles (pour choix_unique et choix_multiple)"
+        },
+        "reference_article": {
+          "type": "string",
+          "description": "Référence à l'article de loi"
+        }
+      }
+    },
+    "regle": {
+      "type": "object",
+      "required": ["id", "condition", "resultat"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identifiant unique de la règle"
+        },
+        "condition": {
+          "type": "string",
+          "description": "Expression de la condition (références aux questions)"
+        },
+        "resultat": {
+          "type": "string",
+          "enum": ["EI", "EE", "non_concerne", "a_approfondir"],
+          "description": "Résultat si la condition est remplie"
+        },
+        "reference_article": {
+          "type": "string",
+          "description": "Référence à l'article de loi"
+        }
+      }
+    }
+  }
+}
