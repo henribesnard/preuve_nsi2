@@ -29,7 +29,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
-| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
+| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🔵 En cours | |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
@@ -161,3 +161,9 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-03 17:50 | Développement | Claude Code / CLOUD | #4 | Terminée | Journal des passes sur `main`, fusion par l'agent de recette, rattrapage des passes de 00, 00b et 01. Exception d'amorçage : cette PR modifie ROADMAP.md elle-même. | [00c-journal-roadmap.md](rapports/00c-journal-roadmap.md) |
 | 1 | 2026-12-03 17:51 | Recette n° 1 | Claude Code / CLOUD | `73be2b4` | VALIDÉE AVEC RÉSERVES | Règles cohérentes, journal fidèle. Réserves mineures : prompt 00c sans section de démarrage, liens vers les rapports 01 en attente de #3, inexactitudes de forme du journal (corrigées ici pour les fusions de #1 et #2), conflit à prévoir sur #3. | [00c-journal-roadmap.recette.md](rapports/00c-journal-roadmap.recette.md) |
 | — | 2026-12-03 17:53 | Fusion | Agent de recette | `8e44c6b`, #4 | Fusionnée | | |
+
+### S-03 — Parcours ANSSI (58 mesures, Cyberdépart)
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | — | en cours | Collecte des données publiques du parcours ANSSI. | — |
