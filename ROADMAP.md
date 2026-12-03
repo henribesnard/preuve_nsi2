@@ -27,7 +27,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
-| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | 🟡 En recette (recette n° 2 VALIDÉE, fusion en attente) | #3 |
+| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
@@ -146,11 +146,11 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-03 15:44 | Développement | Claude Code / POSTE | `28f67bf`…`c1bb827`, #3 | Terminée | Schémas JSON, outil `referentiel:valider` / `referentiel:exporter`, exemple fictif 1.0 → 1.1, 6 tests, CI. Le rapport annonçait à tort une CI verte. | [01-format-referentiel.md](rapports/01-format-referentiel.md) (sur la branche de #3) |
-| 1 | 2026-12-03 17:30 | Recette n° 1 | Claude Code / POSTE | `c1bb827` | REFUSÉE | CI rouge : version pnpm déclarée deux fois (workflow et `packageManager`). Tout le reste conforme. | [01-format-referentiel.recette.md](rapports/01-format-referentiel.recette.md) (sur la branche de #3) |
-| 2 | 2026-12-03 17:38 | Correction n° 1 | Claude Code / POSTE | `ea7811f` | Terminée | `version: 9` retiré du workflow ; rapport de développement corrigé. | idem |
-| 2 | 2026-12-03 17:45 | Recette n° 2 | Claude Code / POSTE | `ea7811f` | VALIDÉE | CI verte, 6 tests, validation et export OK. Réserve mineure : script `test` à la racine. | idem |
-| — | — | Fusion | — | #3 | En attente | Non fusionnée : l'ancienne règle réservait la fusion à l'utilisateur. | |
+| 1 | 2026-12-03 15:44 | Développement | Claude Code / POSTE | `28f67bf`…`c1bb827`, #3 | Terminée | Schémas JSON, outil `referentiel:valider` / `referentiel:exporter`, exemple fictif 1.0 → 1.1, 6 tests, CI. Le rapport annonçait à tort une CI verte. | [01-format-referentiel.md](rapports/01-format-referentiel.md) |
+| 1 | 2026-12-03 17:30 | Recette n° 1 | Claude Code / POSTE | `c1bb827` | REFUSÉE | CI rouge : version pnpm déclarée deux fois (workflow et `packageManager`). Tout le reste conforme. | [01-format-referentiel.recette.md](rapports/01-format-referentiel.recette.md) |
+| 2 | 2026-12-03 17:38 | Correction n° 1 | Claude Code / POSTE | `ea7811f` | Terminée | `version: 9` retiré du workflow ; rapport de développement corrigé. | [01-format-referentiel.md](rapports/01-format-referentiel.md) |
+| 2 | 2026-12-03 17:45 | Recette n° 2 | Claude Code / POSTE | `ea7811f` | VALIDÉE | CI verte, 6 tests, validation et export OK. Réserve mineure : script `test` à la racine. | [01-format-referentiel.recette.md](rapports/01-format-referentiel.recette.md) |
+| — | 2026-12-03 17:54 | Fusion | Agent de recette (00c), sur instruction de l'utilisateur | `08e4c28` (main fusionnée dans la branche, ROADMAP.md et README.md repris de main), `83ff511`, #3 | Fusionnée | Fusion différée : l'ancienne règle la réservait à l'utilisateur. Conflit sur les fichiers de suivi résolu sans toucher au code ; CI verte avant fusion. | |
 
 *Passes consignées a posteriori (session 00c) d'après les commits, les commentaires de la PR #3 et les rapports.*
 
