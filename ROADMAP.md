@@ -159,5 +159,5 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 17:50 | Développement | Claude Code / CLOUD | #4 | Terminée | Journal des passes sur `main`, fusion par l'agent de recette, rattrapage des passes de 00, 00b et 01. Exception d'amorçage : cette PR modifie ROADMAP.md elle-même. | [00c-journal-roadmap.md](rapports/00c-journal-roadmap.md) |
-| 1 | 2026-12-03 17:52 | Recette n° 1 | Claude Code / CLOUD | `73be2b4` | VALIDÉE AVEC RÉSERVES | Règles cohérentes, journal fidèle. Réserves mineures : prompt 00c sans section de démarrage, liens vers les rapports 01 en attente de #3, inexactitudes de forme du journal (corrigées ici pour les fusions de #1 et #2), conflit à prévoir sur #3. | [00c-journal-roadmap.recette.md](rapports/00c-journal-roadmap.recette.md) |
-| — | 2026-12-03 17:58 | Fusion | Agent de recette | `8e44c6b`, #4 | Fusionnée | | |
+| 1 | 2026-12-03 17:51 | Recette n° 1 | Claude Code / CLOUD | `73be2b4` | VALIDÉE AVEC RÉSERVES | Règles cohérentes, journal fidèle. Réserves mineures : prompt 00c sans section de démarrage, liens vers les rapports 01 en attente de #3, inexactitudes de forme du journal (corrigées ici pour les fusions de #1 et #2), conflit à prévoir sur #3. | [00c-journal-roadmap.recette.md](rapports/00c-journal-roadmap.recette.md) |
+| — | 2026-12-03 17:53 | Fusion | Agent de recette | `8e44c6b`, #4 | Fusionnée | | |
