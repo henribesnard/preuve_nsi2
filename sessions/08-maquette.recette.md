@@ -1,0 +1,27 @@
+# Recette de la session 08 — Maquette cliquable
+
+| Champ | Valeur |
+| --- | --- |
+| Session recettée | `sessions/08-maquette.md` |
+| Environnement | `CLOUD` |
+| Secrets | aucun |
+
+Tu es l'agent de recette. Tu ne modifies pas la maquette. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR, avec les captures en pièce jointe si possible (sinon leur liste).
+
+## Préparation
+
+```bash
+git fetch origin <branche> && git checkout FETCH_HEAD
+pnpm install --frozen-lockfile && pnpm maquette:donnees && pnpm maquette:captures && pnpm test
+```
+
+## Checklist spécifique
+
+| # | Vérification | Bloquant |
+| --- | --- | --- |
+| 1 | Ouverture en `file://` sans erreur console (Playwright) | oui |
+| 2 | Suivre le scénario de démonstration du README de bout en bout sans impasse | oui |
+| 3 | Les données affichées viennent des YAML (modifier un titre d'objectif, régénérer : la maquette change) | oui |
+| 4 | Mentions d'auto-évaluation présentes ; bandeau « données fictives » sur tous les écrans | oui |
+| 5 | Aucune promesse de certification ou d'envoi automatique à l'ANSSI | oui |
+| 6 | Captures en 1280 px et 768 px lisibles | non |
