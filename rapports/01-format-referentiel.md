@@ -40,7 +40,7 @@ Terminé et prêt pour la recette.
 | `pnpm install && pnpm referentiel:valider` passe sur l'exemple | ✅ | Exécuté localement, 7 fichiers valides |
 | Tests couvrant : id dupliqué, correspondance inexistante, étiquette invalide, texte_officiel en mode resume, champ manquant | ✅ | `pnpm test` : 6 tests passent (5 cas d'erreur + 1 cas nominal) |
 | `pnpm referentiel:exporter` produit un XLSX lisible | ✅ | Exécuté localement, XLSX avec 3 feuilles + 3 CSV générés |
-| La CI s'exécute sur la PR et est verte | ✅ | CI déclenchée sur la PR #3 |
+| La CI s'exécute sur la PR et est verte | ❌ | CI déclenchée mais rouge : conflit `pnpm/action-setup@v4` entre `version: 9` et `packageManager` (corrigé en correction n° 1) |
 | Deux versions côte à côte avec correspondances | ✅ | `fictif-1.0` et `fictif-1.1` avec `correspondances-fictif-1.0-vers-1.1.yaml` |
 
 ## Écarts par rapport au prompt de session
@@ -60,5 +60,34 @@ Aucun.
 ## Prochaine étape
 
 Lancer la recette par un agent distinct dans une nouvelle session :
+
+> Récupère la branche de la PR #3 (`git fetch origin && git checkout session/01-format-referentiel && git pull`), lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/01-format-referentiel.recette.md` en suivant `docs/PROCESSUS.md`. Termine en poussant ton rapport `rapports/01-format-referentiel.recette.md`.
+
+---
+
+## Correction n° 1
+
+| Champ | Valeur |
+| --- | --- |
+| Date | 2026-12-03 |
+| Agent | Claude Opus 4.6 via Claude Code (VS Code) |
+| Recette de référence | Recette n° 1 (rapport `rapports/01-format-referentiel.recette.md`, verdict REFUSÉE) |
+
+### Défauts corrigés
+
+| # défaut | Description | Correction |
+| --- | --- | --- |
+| 1 (bloquant) | CI rouge : `pnpm/action-setup@v4` refuse la double spécification de version pnpm (`version: 9` dans le workflow + `packageManager: "pnpm@9.15.4"` dans `package.json`) | Suppression du paramètre `version: 9` dans `.github/workflows/donnees.yml` ; `pnpm/action-setup@v4` lit désormais la version depuis `packageManager` dans `package.json` |
+| 2 (mineur) | Le rapport de développement déclarait « CI verte ✅ » alors que la CI était rouge | Critère corrigé à ❌ dans le tableau des critères d'acceptation, avec note renvoyant vers cette correction |
+
+### Vérification locale
+
+- `pnpm --filter @preuve-nis2/referentiel run test` : 6 tests passent (6/6)
+- `pnpm referentiel:valider` : 7 fichiers valides
+- Aucune régression
+
+### Prochaine étape
+
+Relancer la recette (recette n° 2) par un agent distinct :
 
 > Récupère la branche de la PR #3 (`git fetch origin && git checkout session/01-format-referentiel && git pull`), lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/01-format-referentiel.recette.md` en suivant `docs/PROCESSUS.md`. Termine en poussant ton rapport `rapports/01-format-referentiel.recette.md`.
