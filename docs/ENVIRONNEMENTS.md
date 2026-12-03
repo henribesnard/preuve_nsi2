@@ -36,7 +36,7 @@ Pour une recette : `git fetch origin && git checkout <branche-de-la-PR> && git p
 
 **Secrets** : dans un fichier `.env` local à la racine (ignoré par git), jamais commité ni affiché. L'agent vérifie leur présence, pas leur valeur.
 
-**Fin de session** : pousser la branche et le rapport (`git push -u origin session/NN-nom`). Rien ne doit rester seulement sur le poste.
+**Fin de session** : pousser la branche et le rapport (`git push -u origin session/NN-nom`), et la mise à jour du journal de `ROADMAP.md` sur `main` (`docs/PROCESSUS.md` §5). Rien ne doit rester seulement sur le poste.
 
 ## `CLOUD` — Claude Code sur le web, sans secret
 

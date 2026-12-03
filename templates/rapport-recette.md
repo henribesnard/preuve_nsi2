@@ -28,7 +28,7 @@
 | Aucun secret | ✅ / ❌ | |
 | Aucune donnée réelle, aucun document de licence non confirmée | ✅ / ❌ | |
 | Éléments « non vérifié » listés | ✅ / ❌ | |
-| ROADMAP et README à jour (règle §5) | ✅ / ❌ | |
+| Journal de `ROADMAP.md` sur `main` complet pour la session ; la PR ne modifie pas `ROADMAP.md` (§5) | ✅ / ❌ | |
 | Pas de promesse d'avis juridique ou de certification | ✅ / ❌ | |
 | RLS sur toute nouvelle table (à partir de 11) | ✅ / ❌ / sans objet | |
 
