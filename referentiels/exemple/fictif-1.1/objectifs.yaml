@@ -1,0 +1,41 @@
+referentiel_id: fictif-1.1
+objectifs:
+  - id: "fictif-1.1:obj-01"
+    numero: 1
+    titre: "Gouvernance de la sécurité"
+    resume: "Mettre en place une gouvernance de la sécurité des systèmes d'information."
+    applicable: EE
+    reference: "Section 1, p.5"
+    mesures:
+      - id: "fictif-1.1:obj-01:m-01"
+        intitule: "Politique de sécurité"
+        resume: "Rédiger et maintenir une politique de sécurité des systèmes d'information."
+        etiquette: EI+EE
+        reference: "Section 1.1, p.6"
+      - id: "fictif-1.1:obj-01:m-02"
+        intitule: "Comité de sécurité"
+        resume: "Mettre en place un comité de sécurité se réunissant au minimum trimestriellement."
+        etiquette: EE
+        reference: "Section 1.2, p.7"
+      - id: "fictif-1.1:obj-01:m-03"
+        intitule: "Revue de direction"
+        resume: "Organiser une revue de direction annuelle de la sécurité."
+        etiquette: EE
+        reference: "Section 1.3, p.8"
+  - id: "fictif-1.1:obj-02"
+    numero: 2
+    titre: "Protection des données"
+    resume: "Protéger les données sensibles contre les accès non autorisés."
+    applicable: EI
+    reference: "Section 2, p.12"
+    mesures:
+      - id: "fictif-1.1:obj-02:m-01"
+        intitule: "Chiffrement des données au repos"
+        resume: "Chiffrer les données sensibles stockées sur les supports physiques et logiques."
+        etiquette: EI+EE
+        reference: "Section 2.1, p.13"
+      - id: "fictif-1.1:obj-02:m-02"
+        intitule: "Contrôle d'accès"
+        resume: "Mettre en place un contrôle d'accès basé sur les rôles avec MFA."
+        etiquette: EI
+        reference: "Section 2.2, p.14"

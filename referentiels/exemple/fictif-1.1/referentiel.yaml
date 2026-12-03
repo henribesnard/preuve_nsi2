@@ -1,0 +1,9 @@
+id: fictif-1.1
+famille: fictif
+version: "1.1"
+date_publication: "2025-03-01"
+source_url: https://exemple.gouv.fr/fictif/v1.1
+statut: publie
+mode_texte: resume
+licence: "Licence exemple ouverte"
+licence_verifiee: false

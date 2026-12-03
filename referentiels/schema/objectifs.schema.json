@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "objectifs.schema.json",
+  "title": "Objectifs et mesures d'un référentiel",
+  "description": "Liste des objectifs, chacun contenant ses mesures.",
+  "type": "object",
+  "required": ["referentiel_id", "objectifs"],
+  "additionalProperties": false,
+  "properties": {
+    "referentiel_id": {
+      "type": "string",
+      "description": "Identifiant du référentiel auquel ces objectifs appartiennent"
+    },
+    "objectifs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/objectif"
+      }
+    }
+  },
+  "$defs": {
+    "objectif": {
+      "type": "object",
+      "required": ["id", "numero", "titre", "resume", "applicable", "reference", "mesures"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identifiant stable, ex. recyf-2.5:obj-03",
+          "pattern": "^[a-z0-9]+([-\\.][a-z0-9]+)*(:[a-z0-9]+([-\\.][a-z0-9]+)*)*$"
+        },
+        "numero": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Numéro de l'objectif"
+        },
+        "titre": {
+          "type": "string",
+          "description": "Titre de l'objectif"
+        },
+        "resume": {
+          "type": "string",
+          "description": "Résumé de l'objectif"
+        },
+        "applicable": {
+          "type": "string",
+          "enum": ["EI", "EE"],
+          "description": "Applicable aux entités importantes (EI) ou essentielles (EE)"
+        },
+        "reference": {
+          "type": "string",
+          "description": "Référence dans le document source (page, section)"
+        },
+        "mesures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mesure"
+          }
+        }
+      }
+    },
+    "mesure": {
+      "type": "object",
+      "required": ["id", "intitule", "resume", "etiquette", "reference"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identifiant stable, ex. recyf-2.5:obj-03:m-02",
+          "pattern": "^[a-z0-9]+([-\\.][a-z0-9]+)*(:[a-z0-9]+([-\\.][a-z0-9]+)*)*$"
+        },
+        "intitule": {
+          "type": "string",
+          "description": "Intitulé court de la mesure"
+        },
+        "resume": {
+          "type": "string",
+          "description": "Résumé de la mesure"
+        },
+        "etiquette": {
+          "type": "string",
+          "enum": ["EI", "EE", "EI+EE"],
+          "description": "Applicable aux EI, EE ou les deux"
+        },
+        "reference": {
+          "type": "string",
+          "description": "Référence dans le document source"
+        },
+        "texte_officiel": {
+          "type": "string",
+          "description": "Texte officiel intégral (interdit si mode_texte = resume)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+referentiel_id: fictif-1.0
+questions:
+  - id: q-secteur
+    texte: "Dans quel secteur d'activité se situe votre organisation ?"
+    type_reponse: choix_unique
+    choix:
+      - "Énergie"
+      - "Transport"
+      - "Santé"
+      - "Numérique"
+      - "Autre"
+    reference_article: "Art. 2 de la directive NIS2"
+  - id: q-taille
+    texte: "Combien de salariés compte votre organisation ?"
+    type_reponse: numerique
+    reference_article: "Art. 2, annexe I"
+  - id: q-ca
+    texte: "Votre chiffre d'affaires annuel dépasse-t-il 10 M EUR ?"
+    type_reponse: oui_non
+    reference_article: "Art. 2, annexe I"
+regles:
+  - id: r-ee-grande
+    condition: "q-secteur IN ['Énergie','Transport','Santé','Numérique'] AND q-taille >= 250"
+    resultat: EE
+    reference_article: "Art. 3.1"
+  - id: r-ei-moyenne
+    condition: "q-secteur IN ['Énergie','Transport','Santé','Numérique'] AND q-taille >= 50 AND q-taille < 250 AND q-ca = oui"
+    resultat: EI
+    reference_article: "Art. 3.2"
+  - id: r-non-concerne
+    condition: "q-secteur = 'Autre'"
+    resultat: non_concerne
+    reference_article: "Art. 2"
+  - id: r-a-approfondir
+    condition: "q-secteur IN ['Énergie','Transport','Santé','Numérique'] AND q-taille < 50"
+    resultat: a_approfondir
+    reference_article: "Art. 2.3 (exceptions)"

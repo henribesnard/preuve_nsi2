@@ -1,0 +1,7 @@
+source_referentiel_id: test-corr
+cible_referentiel_id: test-corr
+correspondances:
+  - source_mesure_id: "test-corr:obj-01:m-01"
+    cible_mesure_id: "test-corr:obj-99:m-99"
+    type: equivalent
+    justification: "Pointeur vers mesure inexistante"

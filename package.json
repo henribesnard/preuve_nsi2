@@ -1,0 +1,13 @@
+{
+  "name": "preuve-nis2",
+  "private": true,
+  "description": "SaaS de conformité NIS2 / ReCyF",
+  "scripts": {
+    "referentiel:valider": "pnpm --filter @preuve-nis2/referentiel run valider",
+    "referentiel:exporter": "pnpm --filter @preuve-nis2/referentiel run exporter"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@9.15.4"
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "referentiel.schema.json",
+  "title": "Métadonnées d'un référentiel",
+  "description": "Décrit une version d'un référentiel (ReCyF, parcours ANSSI, etc.).",
+  "type": "object",
+  "required": ["id", "famille", "version", "date_publication", "source_url", "statut", "mode_texte"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Identifiant unique du référentiel, ex. recyf-2.5",
+      "pattern": "^[a-z0-9]+([-\\.][a-z0-9]+)*$"
+    },
+    "famille": {
+      "type": "string",
+      "description": "Famille du référentiel, ex. recyf, anssi",
+      "pattern": "^[a-z0-9]+([-\\.][a-z0-9]+)*$"
+    },
+    "version": {
+      "type": "string",
+      "description": "Version du référentiel, ex. 2.5"
+    },
+    "date_publication": {
+      "type": "string",
+      "format": "date",
+      "description": "Date de publication au format ISO 8601 (AAAA-MM-JJ)"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL de la source officielle du référentiel"
+    },
+    "statut": {
+      "type": "string",
+      "enum": ["brouillon", "publie"],
+      "description": "Statut de cette version du référentiel"
+    },
+    "mode_texte": {
+      "type": "string",
+      "enum": ["resume", "integral"],
+      "description": "resume = uniquement structure et résumés ; integral = texte officiel inclus"
+    },
+    "licence": {
+      "type": "string",
+      "description": "Licence de réutilisation du contenu"
+    },
+    "licence_verifiee": {
+      "type": "boolean",
+      "description": "true si la licence a été vérifiée auprès de l'éditeur"
+    }
+  }
+}

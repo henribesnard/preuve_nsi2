@@ -1,0 +1,15 @@
+referentiel_id: test-txt
+objectifs:
+  - id: "test-txt:obj-01"
+    numero: 1
+    titre: "Objectif un"
+    resume: "Premier objectif"
+    applicable: EI
+    reference: "p.1"
+    mesures:
+      - id: "test-txt:obj-01:m-01"
+        intitule: "Mesure A"
+        resume: "Première mesure"
+        etiquette: EI
+        reference: "p.2"
+        texte_officiel: "Ceci est un texte officiel interdit en mode résumé"

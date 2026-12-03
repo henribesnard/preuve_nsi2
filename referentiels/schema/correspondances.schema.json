@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "correspondances.schema.json",
+  "title": "Correspondances entre mesures",
+  "description": "Liens entre mesures de référentiels différents ou de versions différentes.",
+  "type": "object",
+  "required": ["source_referentiel_id", "cible_referentiel_id", "correspondances"],
+  "additionalProperties": false,
+  "properties": {
+    "source_referentiel_id": {
+      "type": "string",
+      "description": "Identifiant du référentiel source"
+    },
+    "cible_referentiel_id": {
+      "type": "string",
+      "description": "Identifiant du référentiel cible"
+    },
+    "correspondances": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/correspondance"
+      }
+    }
+  },
+  "$defs": {
+    "correspondance": {
+      "type": "object",
+      "required": ["source_mesure_id", "cible_mesure_id", "type", "justification"],
+      "additionalProperties": false,
+      "properties": {
+        "source_mesure_id": {
+          "type": "string",
+          "description": "Identifiant de la mesure source"
+        },
+        "cible_mesure_id": {
+          "type": "string",
+          "description": "Identifiant de la mesure cible"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["equivalent", "partiel", "inclut", "inclus_dans"],
+          "description": "Type de correspondance"
+        },
+        "justification": {
+          "type": "string",
+          "description": "Justification de la correspondance"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+referentiel_id: test-etiq
+objectifs:
+  - id: "test-etiq:obj-01"
+    numero: 1
+    titre: "Objectif un"
+    resume: "Premier objectif"
+    applicable: EI
+    reference: "p.1"
+    mesures:
+      - id: "test-etiq:obj-01:m-01"
+        intitule: "Mesure A"
+        resume: "Première mesure"
+        etiquette: INVALIDE
+        reference: "p.2"
