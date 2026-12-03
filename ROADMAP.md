@@ -29,7 +29,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
-| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🔵 En cours | |
+| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #5 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
@@ -166,4 +166,4 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | — | en cours | Collecte des données publiques du parcours ANSSI. | — |
+| 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | `0fdf845`, #5 | Terminée | Structures YAML validées (6 modules, 12 étapes), références publiques confirmées. Détail des 58 mesures bloqué par authentification ; en attente d'export par l'utilisateur. | [03-parcours-anssi.md](rapports/03-parcours-anssi.md) |
