@@ -31,3 +31,8 @@ Produire le rapport PDF pour la direction, qui sert l'obligation d'approbation d
 - [ ] Le PDF est dans le coffre, verrouillé, et son empreinte en base correspond au fichier téléchargé.
 - [ ] Génération en moins de 30 s sur les données fictives (mesuré dans le test).
 - [ ] Mention « pas une certification » présente.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/20-rapport-direction` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/20-rapport-direction.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

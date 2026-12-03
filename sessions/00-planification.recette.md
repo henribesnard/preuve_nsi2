@@ -6,12 +6,12 @@
 | Environnement | `CLOUD` |
 | Secrets | aucun |
 
-Tu es l'agent de recette. Tu n'as pas rédigé ce plan. Tu ne modifies aucun fichier de la PR. Tu rédiges le rapport selon `templates/rapport-recette.md` et le publies en commentaire de la PR (`docs/PROCESSUS.md` §4).
+Tu es l'agent de recette. Tu n'as pas rédigé ce plan. Tu ne modifies aucun fichier de la PR, sauf ton rapport. Tu pousses ton rapport `rapports/00-planification.recette.md` et publies le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).
 
 ## Préparation
 
 ```bash
-git fetch origin <branche-de-la-PR> && git checkout FETCH_HEAD
+git fetch origin && git checkout <branche-de-la-PR> && git pull
 ls sessions/ | sort
 ```
 
@@ -35,3 +35,8 @@ ls sessions/ | sort
 
 - Choisir trois sessions au hasard et vérifier qu'un agent sans autre contexte saurait quoi faire et comment prouver qu'il a fini.
 - Chercher les motifs `KEY=`, `SECRET=`, `TOKEN=`, `PASSWORD=` suivis d'une valeur.
+
+## Démarrage et fin de session
+
+- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull` (poste, VPS ou cloud).
+- **Fin** : écrire le rapport **`rapports/00-planification.recette.md`** d'après `rapports/MODELE.md`, avec les tableaux de `templates/rapport-recette.md` (une nouvelle recette ajoute une section « Recette n° X »). **Pousser ce seul fichier** sur la branche de la PR, puis publier le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).

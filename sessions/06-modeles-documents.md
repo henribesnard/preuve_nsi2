@@ -38,3 +38,8 @@ Dans `modeles/` :
 - [ ] Les trois brouillons d'incident couvrent tous les éléments de l'art. 23 §4, avec la source.
 - [ ] Aucun modèle ne suggère que l'outil envoie la notification ni qu'il certifie quoi que ce soit.
 - [ ] Les textes juridiques (clauses) sont explicitement marqués « à relire par un avocat ».
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/06-modeles-documents` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/06-modeles-documents.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

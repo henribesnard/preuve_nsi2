@@ -38,3 +38,8 @@ Production managée (OVHcloud / Scaleway) : à planifier après la porte MVP. Se
 - [ ] Depuis l'extérieur, seuls 80 et 443 répondent (balayage de ports depuis une autre machine ou service en ligne).
 - [ ] Restauration complète testée sur une base vide : données et preuves retrouvées, empreintes vérifiées.
 - [ ] Aucune valeur de `.env` dans le dépôt, les logs de déploiement ou la PR.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/26-deploiement-vps` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/26-deploiement-vps.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

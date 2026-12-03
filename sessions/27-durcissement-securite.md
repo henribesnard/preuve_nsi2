@@ -34,3 +34,8 @@ Durées de conservation, purge, registre des traitements, export et réimport d'
 - [ ] CI verte avec les trois analyses actives ; aucune alerte élevée non traitée (ou justifiée dans la PR).
 - [ ] Test d'isolation transversal vert sur toutes les routes.
 - [ ] En-têtes vérifiés par un test.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/27-durcissement-securite` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/27-durcissement-securite.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

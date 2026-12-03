@@ -41,3 +41,8 @@ Schéma métier et RLS (11), authentification (12).
 - [ ] CI verte sur la PR.
 - [ ] Versions épinglées, vérifiées comme dernières stables à la date de la session (consignées dans les ADR).
 - [ ] Aucune valeur sensible dans `.env.example` (valeurs manifestement factices).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/10-socle-technique` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/10-socle-technique.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

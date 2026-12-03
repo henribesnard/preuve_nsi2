@@ -4,6 +4,7 @@ Ce fichier est lu automatiquement par Claude Code. Il s'applique à **toutes** l
 
 ## Avant de commencer
 
+0. **Synchronise le dépôt.** Sur le poste de l'utilisateur ou le VPS : `git checkout main && git pull origin main` avant toute autre action (pour une recette : `git fetch origin` puis `git checkout <branche-de-la-PR> && git pull`). En cloud, le dépôt est cloné à jour ; vérifie-le avec `git fetch origin main && git status`.
 1. Lis `README.md` (état du projet), `ROADMAP.md` (sessions et dépendances) et `docs/PROCESSUS.md` (cycle d'une session).
 2. Lis le fichier de session qu'on t'a confié (`sessions/NN-nom.md` ou `sessions/NN-nom.recette.md`). C'est ton seul périmètre.
 3. Vérifie que **toutes les dépendances** de ta session sont `✅ Fusionnée` dans `ROADMAP.md` et que les jalons humains bloquants sont levés. Sinon, arrête-toi et signale-le, sans rien coder.
@@ -22,6 +23,7 @@ Ce fichier est lu automatiquement par Claude Code. Il s'applique à **toutes** l
 
 ## Fin de session
 
+- **Rapport obligatoire** : tout agent (développement, correction, recette) écrit un rapport de fin de session selon `rapports/MODELE.md` et le **pousse** avant de terminer, même si la session est bloquée ou inachevée : `rapports/NN-nom.md` (développement et corrections) ou `rapports/NN-nom.recette.md` (recette). Voir `docs/PROCESSUS.md` §3, §4 et §6.
 - Développement : suis `docs/PROCESSUS.md` §3 (PR avec le modèle, mise à jour de `ROADMAP.md` et du bloc d'état du `README.md` dans la même PR).
-- Recette : suis `docs/PROCESSUS.md` §4 (rapport selon `templates/rapport-recette.md`, publié en commentaire de la PR). **L'agent de recette ne corrige jamais le code** qu'il recette.
+- Recette : suis `docs/PROCESSUS.md` §4 (rapport `rapports/NN-nom.recette.md` poussé sur la branche de la PR, verdict en commentaire de la PR). **L'agent de recette ne corrige jamais le code** qu'il recette : son rapport est le seul fichier qu'il pousse.
 - **Ne fusionne jamais une PR toi-même**, sauf instruction explicite de l'utilisateur dans ta session.

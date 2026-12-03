@@ -22,7 +22,8 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | N° | Session | Dépend de | Environnement | Secrets | État | PR |
 | --- | --- | --- | --- | --- | --- | --- |
 | 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
-| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00 | CLOUD | aucun | ⬜ À faire | |
+| 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
+| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ⬜ À faire | |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
@@ -72,7 +73,7 @@ Les sessions d'une même vague peuvent tourner en parallèle (chacune sur sa bra
 
 | Vague | Sessions | Condition |
 | --- | --- | --- |
-| 0-A | 01 | — |
+| 0-A | 01 | 00b fusionnée |
 | 0-B | 02, 03, 05, 06, 07 | 01 fusionnée |
 | 0-C | 04, 08 | 02 et 03 pour 04 ; 02, 05, 06, 07 pour 08 |
 | Jalons | H01, H02, H03 puis **H05 (porte G0)** | Maquette 08 disponible pour les entretiens |

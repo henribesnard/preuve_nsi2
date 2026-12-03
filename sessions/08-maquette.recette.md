@@ -6,12 +6,12 @@
 | Environnement | `CLOUD` |
 | Secrets | aucun |
 
-Tu es l'agent de recette. Tu ne modifies pas la maquette. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR, avec les captures en pièce jointe si possible (sinon leur liste).
+Tu es l'agent de recette. Tu ne modifies pas la maquette. Rapport poussé dans `rapports/08-maquette.recette.md` (seul fichier que tu peux modifier), verdict en commentaire de la PR ; joindre les captures si possible, sinon les lister.
 
 ## Préparation
 
 ```bash
-git fetch origin <branche> && git checkout FETCH_HEAD
+git fetch origin && git checkout <branche> && git pull
 pnpm install --frozen-lockfile && pnpm maquette:donnees && pnpm maquette:captures && pnpm test
 ```
 
@@ -25,3 +25,8 @@ pnpm install --frozen-lockfile && pnpm maquette:donnees && pnpm maquette:capture
 | 4 | Mentions d'auto-évaluation présentes ; bandeau « données fictives » sur tous les écrans | oui |
 | 5 | Aucune promesse de certification ou d'envoi automatique à l'ANSSI | oui |
 | 6 | Captures en 1280 px et 768 px lisibles | non |
+
+## Démarrage et fin de session
+
+- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull` (poste, VPS ou cloud).
+- **Fin** : écrire le rapport **`rapports/08-maquette.recette.md`** d'après `rapports/MODELE.md`, avec les tableaux de `templates/rapport-recette.md` (une nouvelle recette ajoute une section « Recette n° X »). **Pousser ce seul fichier** sur la branche de la PR, puis publier le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).

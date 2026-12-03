@@ -36,3 +36,8 @@ Sécurité applicative et CI (27). Effacement à la demande d'une personne (trai
 - [ ] Test : réimport dans un autre tenant fonctionnel ; l'ancien tenant n'a pas accès au nouveau, et inversement.
 - [ ] Test : un `client_contributeur` ou un `auditeur` ne peut pas exporter.
 - [ ] Isolation RLS des nouvelles tables (paramètres de conservation).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/27b-rgpd-reversibilite` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/27b-rgpd-reversibilite.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

@@ -6,12 +6,12 @@
 | Environnement | `CLOUD` |
 | Secrets | aucun |
 
-Tu es l'agent de recette. Tu n'as pas développé cette session. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR.
+Tu es l'agent de recette. Tu n'as pas développé cette session. Tu ne modifies pas le code. Rapport poussé dans `rapports/01-format-referentiel.recette.md` (seul fichier que tu peux modifier), verdict en commentaire de la PR.
 
 ## Préparation
 
 ```bash
-git fetch origin <branche> && git checkout FETCH_HEAD
+git fetch origin && git checkout <branche> && git pull
 rm -rf node_modules && pnpm install --frozen-lockfile
 pnpm test && pnpm referentiel:valider && pnpm referentiel:exporter
 ```
@@ -34,3 +34,8 @@ pnpm test && pnpm referentiel:valider && pnpm referentiel:exporter
 - Copier l'exemple, introduire une correspondance vers un identifiant inexistant : la validation doit échouer.
 - Dupliquer un identifiant de mesure entre deux objectifs : échec attendu.
 - Mettre une étiquette `EX` : échec attendu.
+
+## Démarrage et fin de session
+
+- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull` (poste, VPS ou cloud).
+- **Fin** : écrire le rapport **`rapports/01-format-referentiel.recette.md`** d'après `rapports/MODELE.md`, avec les tableaux de `templates/rapport-recette.md` (une nouvelle recette ajoute une section « Recette n° X »). **Pousser ce seul fichier** sur la branche de la PR, puis publier le verdict en commentaire de la PR (`docs/PROCESSUS.md` §4).

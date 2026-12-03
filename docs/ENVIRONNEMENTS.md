@@ -8,15 +8,35 @@ La session de recette utilise **le même environnement** que la session qu'elle 
 
 | Code | Où | Pour quoi | Accès réseau | Secrets |
 | --- | --- | --- | --- | --- |
+| `POSTE` | Le poste de l'utilisateur, Claude Code en local | Remplace `CLOUD` et `CLOUD-WEB` quand l'utilisateur développe en local | Internet du poste | aucun (ou les mêmes que la session, dans un `.env` local) |
 | `CLOUD` | Claude Code sur le web (conteneur cloud éphémère) | Données, code, tests avec Docker local (Postgres, MinIO, Keycloak, Mailpit) | Gestionnaires de paquets + registres d'images Docker | aucun |
 | `CLOUD-WEB` | Comme `CLOUD` | Sessions de contenu qui lisent des sources officielles | + domaines officiels (liste ci-dessous) | aucun |
 | `CLOUD-ENTRA` | Comme `CLOUD` | Connecteur Entra ID contre un vrai tenant de test | + Microsoft Graph et login Microsoft | `ENTRA_TEST_*` |
 | `CLOUD-DOCKER` | Comme `CLOUD` | Alternative au VPS pour une instance GLPI jetable | + registres Docker | `GLPI_*` (valeurs de test générées localement) |
 | `VPS` | Le VPS de l'utilisateur, Claude Code lancé en SSH (ou en Remote Control) | Instance GLPI de test, déploiement de démonstration, TLS, sauvegardes | Internet | `VPS_*`, `GLPI_*`, `SMTP_*`, clés maîtres |
 
-Aucune session du plan n'exige le **poste** de l'utilisateur. Le poste sert seulement à se connecter au VPS et à regarder la maquette ou la démo dans un navigateur.
+Toute session `CLOUD` ou `CLOUD-WEB` peut être menée sur le **poste** de l'utilisateur (`POSTE`). Les sessions `CLOUD-ENTRA` aussi, si les variables `ENTRA_TEST_*` sont dans un `.env` local. Les sessions `VPS` restent sur le VPS.
 
 Aucune session jusqu'au MVP n'a besoin d'une **clé d'API d'IA** : l'aide à la rédaction par IA (Mistral, `MISTRAL_API_KEY`) est en V1.
+
+## `POSTE` — poste de l'utilisateur
+
+**Prérequis** (à vérifier par l'agent en début de session, sans rien installer de sa propre initiative) : `git`, Node 22, pnpm (`corepack enable`), Docker (Docker Desktop ou moteur Docker) à partir de la session 10, Chromium via Playwright pour les sessions 08, 20 et 28, accès GitHub en écriture au dépôt (SSH ou `gh auth login`).
+
+**Démarrage obligatoire de toute session sur le poste** :
+
+```bash
+cd <dossier-du-dépôt>          # premier usage : git clone https://github.com/henribesnard/preuve_nsi2.git
+git checkout main && git pull origin main
+git status                     # doit être propre ; sinon s'arrêter et demander à l'utilisateur
+git checkout -b session/NN-nom # pour une session de développement
+```
+
+Pour une recette : `git fetch origin && git checkout <branche-de-la-PR> && git pull`.
+
+**Secrets** : dans un fichier `.env` local à la racine (ignoré par git), jamais commité ni affiché. L'agent vérifie leur présence, pas leur valeur.
+
+**Fin de session** : pousser la branche et le rapport (`git push -u origin session/NN-nom`). Rien ne doit rester seulement sur le poste.
 
 ## `CLOUD` — Claude Code sur le web, sans secret
 
@@ -65,7 +85,7 @@ Alternative au `VPS` pour la session 25 si l'utilisateur préfère ne pas l'util
 
 Prérequis humain : **H07**.
 
-L'utilisateur se connecte en SSH au VPS et lance Claude Code dans le dossier du dépôt cloné (`/opt/preuve-nis2`), ou démarre une session Remote Control depuis l'application. Les secrets vivent dans `/opt/preuve-nis2/.env` (propriétaire root, `chmod 600`), **hors dépôt** (`.env` est dans `.gitignore`).
+L'utilisateur se connecte en SSH au VPS et lance Claude Code dans le dossier du dépôt cloné (`/opt/preuve-nis2`), ou démarre une session Remote Control depuis l'application. Comme sur le poste, la session commence par `git checkout main && git pull origin main`. Les secrets vivent dans `/opt/preuve-nis2/.env` (propriétaire root, `chmod 600`), **hors dépôt** (`.env` est dans `.gitignore`).
 
 | Variable | Contenu | Utilisée par |
 | --- | --- | --- |

@@ -32,3 +32,8 @@ Donner au MSSP sa console multi-clients : portefeuille, création de clients, mo
 - [ ] Les chiffres du portefeuille correspondent à ceux de chaque client (test).
 - [ ] Le PDF de direction d'un client du MSSP porte le logo et le nom du MSSP.
 - [ ] Un logo SVG contenant du script est refusé ou neutralisé.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/21-console-mssp` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/21-console-mssp.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

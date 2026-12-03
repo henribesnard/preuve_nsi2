@@ -3,7 +3,7 @@
 ## Session
 
 - Fichier de session : `sessions/NN-nom.md`
-- Environnement utilisé : `CLOUD` / `CLOUD-WEB` / `CLOUD-ENTRA` / `CLOUD-DOCKER` / `VPS`
+- Environnement utilisé : `POSTE` / `CLOUD` / `CLOUD-WEB` / `CLOUD-ENTRA` / `CLOUD-DOCKER` / `VPS`
 - Secrets utilisés (noms uniquement) : aucun / `...`
 - Dépendances fusionnées : NN, NN
 
@@ -27,6 +27,10 @@
 
 <!-- Tout ce qui n'a pas pu être vérifié à la source, ou les choix faits faute d'information. « Aucun » si vide. -->
 
+## Rapport de fin de session
+
+- [ ] `rapports/NN-nom.md` poussé dans cette PR (modèle `rapports/MODELE.md`)
+
 ## Mise à jour de l'état (après fusion)
 
 - [ ] `ROADMAP.md` : ligne de la session à `✅ Fusionnée` avec le numéro de PR
@@ -41,6 +45,6 @@
 
 À lancer dans une **nouvelle** session, même environnement :
 
-> Lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/NN-nom.recette.md` sur la PR #X, en suivant `docs/PROCESSUS.md`.
+> Récupère la branche de la PR #X (`git fetch origin && git checkout <branche> && git pull`), lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/NN-nom.recette.md` en suivant `docs/PROCESSUS.md`. Termine en poussant ton rapport `rapports/NN-nom.recette.md`.
 
-Ne pas fusionner avant un rapport de recette `VALIDÉE` en commentaire.
+Ne pas fusionner avant un rapport de recette `VALIDÉE` (fichier `rapports/NN-nom.recette.md` et commentaire).

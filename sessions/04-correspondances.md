@@ -35,3 +35,8 @@ ISO 27001 et Guide d'hygiène (V1, avec attention à la licence ISO : identifian
 - [ ] Taux de couverture calculé par un script et reporté dans `NOTES.md`.
 - [ ] La variante de test contient au moins : 1 renommage, 1 fusion (2 → 1), 1 scission (1 → 2), 1 ajout, 1 suppression, et la correspondance couvre chacun.
 - [ ] Aucune mesure du parcours ANSSI n'est liée sans justification.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/04-correspondances` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/04-correspondances.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

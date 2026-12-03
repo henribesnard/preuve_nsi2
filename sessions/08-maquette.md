@@ -39,3 +39,8 @@ Toute logique serveur, authentification, persistance. Mise en ligne publique (l'
 - [ ] Les textes d'assujettissement portent les mentions de la session 05.
 - [ ] Utilisable sur un écran de 1280 px et lisible sur tablette.
 - [ ] Un test Playwright parcourt le scénario de démonstration en CI.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/08-maquette` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/08-maquette.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

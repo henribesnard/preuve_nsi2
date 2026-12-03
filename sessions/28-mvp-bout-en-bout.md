@@ -32,3 +32,8 @@ Prouver que le MVP tient le flux principal de l'étude de bout en bout, document
 - [ ] `pnpm demo:initialiser` sur une base vide produit la démo en moins de 5 minutes.
 - [ ] Les guides permettent à une personne extérieure de réaliser le parcours sans aide (vérifié par la recette).
 - [ ] Le tag `v0.1.0` est **proposé** dans la PR (créé par l'utilisateur à la fusion).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/28-mvp-bout-en-bout` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/28-mvp-bout-en-bout.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

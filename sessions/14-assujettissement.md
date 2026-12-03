@@ -32,3 +32,8 @@ Permettre à une organisation de réaliser son auto-évaluation d'assujettisseme
 - [ ] Les mentions « auto-évaluation, pas un avis juridique » sont visibles sur le résultat et dans l'export.
 - [ ] Une réévaluation conserve l'historique (version de l'arbre et date pour chacune).
 - [ ] Un `auditeur` voit le résultat mais ne peut pas lancer d'évaluation.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/14-assujettissement` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/14-assujettissement.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

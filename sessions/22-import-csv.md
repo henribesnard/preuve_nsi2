@@ -32,3 +32,8 @@ Importer des actifs (serveurs, applications, comptes à privilèges) et des expo
 - [ ] Un fichier de 5 000 lignes s'importe en moins de 60 s (test de charge simple).
 - [ ] Une erreur bloquante annule tout l'import (aucun état partiel).
 - [ ] Formules XLSX ou préfixes `=`, `+`, `-`, `@` neutralisés à l'export du rapport (injection CSV).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/22-import-csv` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/22-import-csv.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

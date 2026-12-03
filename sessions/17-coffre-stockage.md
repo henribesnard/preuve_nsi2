@@ -37,3 +37,8 @@ Rattachement aux mesures, interface, relances (18).
 - [ ] Test : altération de l'objet ou de l'empreinte détectée à la lecture.
 - [ ] Test : le tenant B ne peut pas lire une preuve du tenant A (base et clé de données différentes).
 - [ ] Test : rotation de la clé maître sans perte d'accès aux preuves existantes.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/17-coffre-stockage` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/17-coffre-stockage.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

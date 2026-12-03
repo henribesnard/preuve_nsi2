@@ -33,3 +33,8 @@ Permettre d'ajouter un connecteur sans toucher au cœur : interface commune, ide
 - [ ] Test : les identifiants en base sont chiffrés ; ils ne figurent dans aucun log ni réponse d'API.
 - [ ] Test : échec réseau simulé → nouvelles tentatives puis statut « échec » journalisé, sans preuve partielle.
 - [ ] Ajouter un connecteur ne demande de modifier aucun fichier hors de son dossier et du registre.
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/23-cadre-connecteurs` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/23-cadre-connecteurs.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.

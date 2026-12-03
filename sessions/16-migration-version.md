@@ -30,3 +30,8 @@ Faire passer le plan d'une organisation d'une version du référentiel à une au
 - [ ] Test d'intégration 2.5 → 2.5-test sur la PME fictive : chiffres de l'aperçu = résultat effectif.
 - [ ] L'ancien plan reste consultable, non modifiable.
 - [ ] Une erreur en cours de migration ne laisse aucun état intermédiaire (transaction).
+
+## Démarrage et fin de session
+
+- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/16-migration-version` (en cloud, vérifier que `main` est à jour avec `git fetch origin main`). Voir `docs/ENVIRONNEMENTS.md` (`POSTE`).
+- **Fin** : écrire le rapport **`rapports/16-migration-version.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée ou inachevée (`docs/PROCESSUS.md` §3). Une session de correction ajoute une section « Correction n° X » à ce même fichier.
