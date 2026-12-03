@@ -1,0 +1,34 @@
+# Recette de la session 24 — Connecteur Entra ID
+
+| Champ | Valeur |
+| --- | --- |
+| Session recettée | `sessions/24-connecteur-entra.md` |
+| Environnement | `CLOUD-ENTRA` |
+| Secrets | `ENTRA_TEST_TENANT_ID`, `ENTRA_TEST_CLIENT_ID`, `ENTRA_TEST_CLIENT_SECRET` |
+
+Tu es l'agent de recette. Tu ne modifies pas le code. Rapport selon `templates/rapport-recette.md`, en commentaire de la PR. Sans les trois secrets, le verdict est `REFUSÉE` faute de pouvoir recetter (ne pas valider sur les seules réponses simulées).
+
+## Préparation
+
+Partir d'un clone propre de la branche de la PR, dans l'environnement indiqué ci-dessus :
+
+```bash
+git fetch origin <branche> && git checkout FETCH_HEAD
+cp .env.example .env    # valeurs factices de dev ; secrets éventuels fournis par l'environnement
+pnpm install --frozen-lockfile && pnpm infra:up && pnpm db:migrate && pnpm db:seed && pnpm dev:utilisateurs
+pnpm lint && pnpm typecheck && pnpm test && pnpm test:e2e
+```
+
+Puis rejouer les commandes de la section « Comment vérifier » de la PR.
+
+## Checklist spécifique
+
+| # | Vérification | Bloquant |
+| --- | --- | --- |
+| 1 | Tests unitaires et d'intégration verts contre le tenant de test | oui |
+| 2 | Comparer le taux MFA produit avec celui affiché dans le centre d'administration Entra (ou via Graph directement) | oui |
+| 3 | Liste des comptes à privilèges identique à Graph | oui |
+| 4 | Permissions demandées = liste documentée, toutes en lecture | oui |
+| 5 | Rechercher le secret client dans logs, base et preuves : absent | oui |
+| 6 | Aucune donnée d'annuaire au-delà de la minimisation documentée | oui |
+| 7 | Révoquer temporairement le consentement (ou simuler 401/403) : échec propre et journalisé | non |
