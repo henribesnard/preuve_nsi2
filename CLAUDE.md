@@ -8,7 +8,8 @@ Ce fichier est lu automatiquement par Claude Code. Il s'applique à **toutes** l
 1. Lis `README.md` (état du projet), `ROADMAP.md` (sessions et dépendances) et `docs/PROCESSUS.md` (cycle d'une session).
 2. Lis le fichier de session qu'on t'a confié (`sessions/NN-nom.md` ou `sessions/NN-nom.recette.md`). C'est ton seul périmètre.
 3. Vérifie que **toutes les dépendances** de ta session sont `✅ Fusionnée` dans `ROADMAP.md` et que les jalons humains bloquants sont levés. Sinon, arrête-toi et signale-le, sans rien coder.
-4. Vérifie que ton environnement correspond à celui exigé par la session (`docs/ENVIRONNEMENTS.md`) : variables présentes (sans jamais afficher leur valeur), accès réseau, Docker. S'il manque quelque chose, arrête-toi et dis précisément quoi (nom de variable, domaine réseau).
+4. **Ouvre ta passe dans le journal** : sur `main`, passe la ligne de ta session à l'état voulu et ajoute ta ligne dans « Journal des passes » de `ROADMAP.md`, résultat « en cours » (`docs/PROCESSUS.md` §5). Lis d'abord les passes précédentes de ta session : elles disent où en est le travail.
+5. Vérifie que ton environnement correspond à celui exigé par la session (`docs/ENVIRONNEMENTS.md`) : variables présentes (sans jamais afficher leur valeur), accès réseau, Docker. S'il manque quelque chose, arrête-toi et dis précisément quoi (nom de variable, domaine réseau).
 
 ## Règles de travail
 
@@ -24,6 +25,6 @@ Ce fichier est lu automatiquement par Claude Code. Il s'applique à **toutes** l
 ## Fin de session
 
 - **Rapport obligatoire** : tout agent (développement, correction, recette) écrit un rapport de fin de session selon `rapports/MODELE.md` et le **pousse** avant de terminer, même si la session est bloquée ou inachevée : `rapports/NN-nom.md` (développement et corrections) ou `rapports/NN-nom.recette.md` (recette). Voir `docs/PROCESSUS.md` §3, §4 et §6.
-- Développement : suis `docs/PROCESSUS.md` §3 (PR avec le modèle, mise à jour de `ROADMAP.md` et du bloc d'état du `README.md` dans la même PR).
-- Recette : suis `docs/PROCESSUS.md` §4 (rapport `rapports/NN-nom.recette.md` poussé sur la branche de la PR, verdict en commentaire de la PR). **L'agent de recette ne corrige jamais le code** qu'il recette : son rapport est le seul fichier qu'il pousse.
-- **Ne fusionne jamais une PR toi-même**, sauf instruction explicite de l'utilisateur dans ta session.
+- **Journal obligatoire** : chaque passe (développement, correction, recette, fusion) est consignée dans le « Journal des passes » de `ROADMAP.md`, **directement sur `main`**, au début et à la fin, avec un récapitulatif d'une ou deux phrases. `ROADMAP.md` doit refléter l'état réel du projet quel que soit l'état des branches et des PR. Une PR de session ne modifie jamais `ROADMAP.md` ni le bloc d'état du `README.md` (`docs/PROCESSUS.md` §5).
+- Développement et correction : suis `docs/PROCESSUS.md` §3 et §6. **Ne fusionne jamais.**
+- Recette : suis `docs/PROCESSUS.md` §4 (rapport `rapports/NN-nom.recette.md` poussé sur la branche de la PR, verdict en commentaire). **L'agent de recette ne corrige jamais le code** qu'il recette. **S'il valide (`VALIDÉE` ou `VALIDÉE AVEC RÉSERVES`), il fusionne lui-même la PR** sans attendre d'accord supplémentaire (autorisation permanente de l'utilisateur), si la CI est verte et qu'il n'y a pas de conflit, puis met à jour `ROADMAP.md` et le bloc d'état du `README.md` sur `main` (`docs/PROCESSUS.md` §7).

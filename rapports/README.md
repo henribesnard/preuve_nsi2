@@ -9,4 +9,6 @@ Chaque agent, de développement, de correction ou de recette, écrit un rapport 
 
 Modèle : [`MODELE.md`](MODELE.md). Règles : [`docs/PROCESSUS.md`](../docs/PROCESSUS.md) §3, §4 et §6.
 
+Le récapitulatif de chaque passe, avec le lien vers son rapport, est dans le « Journal des passes » de [`ROADMAP.md`](../ROADMAP.md), tenu sur `main`.
+
 Comme les rapports voyagent dans la PR, ils arrivent sur `main` à la fusion : l'historique complet d'une session (développement, recettes, corrections) se lit ici.

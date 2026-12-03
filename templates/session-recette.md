@@ -24,5 +24,5 @@ Ce qu'il faut essayer de casser (isolation, entrées invalides, droits).
 
 ## Démarrage et fin de session
 
-- **Démarrage** : `git fetch origin && git checkout <branche-de-la-PR> && git pull`.
-- **Fin** : écrire **`rapports/NN-nom.recette.md`** d'après `rapports/MODELE.md` et les tableaux de `templates/rapport-recette.md`, pousser ce seul fichier sur la branche de la PR, verdict en commentaire (`docs/PROCESSUS.md` §4).
+- **Démarrage** : sur `main`, ouvrir la ligne « Recette n° X » du journal dans `ROADMAP.md`, puis `git fetch origin && git checkout <branche-de-la-PR> && git pull`.
+- **Fin** : pousser `rapports/NN-nom.recette.md` sur la branche de la PR, verdict en commentaire. Validée : fusionner la PR puis mettre à jour `ROADMAP.md` et le bloc d'état du `README.md` sur `main`. Refusée : `🔴 À corriger` et journal (`docs/PROCESSUS.md` §4, §5, §7).
