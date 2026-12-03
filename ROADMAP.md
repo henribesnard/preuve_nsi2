@@ -23,7 +23,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | --- | --- | --- | --- | --- | --- | --- |
 | 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
-| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ⬜ À faire | |
+| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
