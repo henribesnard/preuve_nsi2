@@ -1,0 +1,105 @@
+id: fournisseurs-questionnaire
+nom: Questionnaire de qualification des fournisseurs
+description: "Questionnaire de qualification pour les fournisseurs de services numériques (V1). À relire par un avocat avant utilisation contractuelle."
+version: "1.0"
+variables:
+  - nom: id_fournisseur
+    description: Identifiant unique du fournisseur dans le système
+    type: texte
+    obligatoire: true
+  - nom: nom_fournisseur
+    description: Nom légal du fournisseur
+    type: texte
+    obligatoire: true
+  - nom: adresse_fournisseur
+    description: Adresse de siège du fournisseur
+    type: texte
+    obligatoire: true
+  - nom: pays_operations
+    description: "Pays des opérations : UE / hors UE"
+    type: texte
+    obligatoire: true
+  - nom: donnees_personnelles_traitees
+    description: "Le fournisseur traite-t-il des données personnelles ? (oui/non)"
+    type: texte
+    obligatoire: true
+  - nom: donnees_critiques_traitees
+    description: "Le fournisseur traite-t-il des données critiques de l'entité ? (oui/non)"
+    type: texte
+    obligatoire: true
+  - nom: qualification_nis2
+    description: "Statut selon NIS2 du fournisseur : OES / FSN / autre / non applicable"
+    type: texte
+    obligatoire: false
+  - nom: certification_securite
+    description: "Certifications de sécurité détenues (ISO 27001, SOC 2, etc.)"
+    type: texte
+    obligatoire: false
+  - nom: audit_recent_date
+    description: "Date du dernier audit de sécurité indépendant"
+    type: date
+    obligatoire: false
+  - nom: plan_continuite_metier
+    description: "Dispose d'un plan de continuité de métier et de récupération d'après sinistre ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: rpo_rto
+    description: "RPO et RTO déclarés (Recovery Point Objective et Recovery Time Objective)"
+    type: texte
+    obligatoire: false
+  - nom: securite_donnees_etat_art
+    description: "Mesures de sécurité des données : chiffrement en transit et au repos ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: acces_controle
+    description: "Contrôle d'accès basé sur les rôles (RBAC) ou équivalent ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: audit_trails
+    description: "Journalisation et audit des accès aux données ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: incident_notification_procedure
+    description: "Procédure de notification d'incident en cas de violation ? (oui/non, délai)"
+    type: texte
+    obligatoire: false
+  - nom: sous_traitants_listes
+    description: "Liste des sous-traitants/sous-contractants clés"
+    type: texte
+    obligatoire: false
+  - nom: conformite_rgpd
+    description: "Dispose d'un DPA (Data Processing Agreement) ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: inspection_controle
+    description: "Accepte les inspections/audits de l'entité cliente ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: terme_contrat_max
+    description: "Terme maximal du contrat proposé (mois)"
+    type: nombre
+    obligatoire: false
+  - nom: retrait_donnees_procedure
+    description: "Procédure de restitution/destruction des données en fin de contrat ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: coût_service
+    description: "Coût du service (EUR/mois ou autre unité)"
+    type: nombre
+    obligatoire: false
+  - nom: score_qualification
+    description: "Score de qualification global (0-100)"
+    type: nombre
+    obligatoire: false
+  - nom: verdict_qualification
+    description: "Verdict : accepté / accepté avec conditions / rejeté"
+    type: texte
+    obligatoire: false
+  - nom: conditions_acceptation
+    description: "Conditions d'acceptation (si applicable)"
+    type: texte
+    obligatoire: false
+  - nom: dates_re_evaluation
+    description: "Dates prévues pour la réévaluation du fournisseur"
+    type: date
+    obligatoire: false

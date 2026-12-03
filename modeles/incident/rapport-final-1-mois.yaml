@@ -1,0 +1,125 @@
+id: incident-rapport-final-1-mois
+nom: Rapport final incident (jusqu'à 1 mois)
+description: Brouillon de rapport final à transmettre au CSIRT/ANSSI dans le mois suivant la détection d'un incident important
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant unique de l'incident
+    type: texte
+    obligatoire: true
+  - nom: date_detection
+    description: Date et heure de détection de l'incident (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: date_rapport
+    description: Date et heure de transmission de ce rapport (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: entite_nom
+    description: Nom légal de l'entité
+    type: texte
+    obligatoire: true
+  - nom: entite_siret
+    description: SIRET ou SIREN de l'entité
+    type: texte
+    obligatoire: false
+  - nom: contact_responsable
+    description: Responsable de la sécurité ou point de contact
+    type: texte
+    obligatoire: true
+  - nom: contact_email
+    description: Email du responsable
+    type: texte
+    obligatoire: true
+  - nom: contact_telephone
+    description: Téléphone du responsable
+    type: texte
+    obligatoire: false
+  - nom: resume_executif
+    description: Résumé exécutif de l'incident et de sa résolution
+    type: texte
+    obligatoire: true
+  - nom: chronologie_detaillee
+    description: Chronologie détaillée de l'incident (détection, escalade, résolution)
+    type: texte
+    obligatoire: true
+  - nom: analyse_root_cause
+    description: Analyse de la cause première (root cause analysis)
+    type: texte
+    obligatoire: true
+  - nom: systemes_affectes
+    description: Systèmes d'information affectés (liste détaillée et finale)
+    type: texte
+    obligatoire: true
+  - nom: donnees_affectees
+    description: Types de données affectées (détail final)
+    type: texte
+    obligatoire: true
+  - nom: utilisateurs_touches
+    description: Nombre final/confirmé d'utilisateurs affectés
+    type: nombre
+    obligatoire: false
+  - nom: nature_confirmee
+    description: Nature définitive (malveillante, accidentelle, autre)
+    type: texte
+    obligatoire: true
+  - nom: attribut_attaquant
+    description: "Si malveillante : attribution supposée (attaquant, groupe, campagne)"
+    type: texte
+    obligatoire: false
+  - nom: vecteur_initial
+    description: Vecteur initial d'accès confirmé
+    type: texte
+    obligatoire: false
+  - nom: pertes_financieres_confirmees
+    description: Perte financière directe confirmée (EUR)
+    type: nombre
+    obligatoire: false
+  - nom: pertes_financieres_estimees_indirectes
+    description: Perte financière indirecte estimée (EUR)
+    type: nombre
+    obligatoire: false
+  - nom: impact_operationnel_final
+    description: Impact final sur la provision de services
+    type: texte
+    obligatoire: false
+  - nom: duree_total_incident
+    description: Durée totale de l'incident (jours/heures)
+    type: texte
+    obligatoire: false
+  - nom: duree_service_indisponible
+    description: Durée totale de l'indisponibilité du service (si applicable)
+    type: texte
+    obligatoire: false
+  - nom: actions_de_mitigation_complete
+    description: Listes complètes des mesures de mitigation/remédiation mises en place
+    type: texte
+    obligatoire: true
+  - nom: systemes_restaures
+    description: Systèmes restaurés ou renforcés suite à l'incident
+    type: texte
+    obligatoire: false
+  - nom: actions_preventives
+    description: Actions préventives implémentées pour éviter une récurrence
+    type: texte
+    obligatoire: true
+  - nom: indicateurs_compromission_complets
+    description: Tous les indicateurs de compromission (IoC) finaux et partagés
+    type: texte
+    obligatoire: false
+  - nom: lecons_apprises
+    description: Leçons apprises et améliorations organisationnelles
+    type: texte
+    obligatoire: false
+  - nom: notifications_externes
+    description: Tiers notifiés (clients, partenaires, autorités autres que CSIRT)
+    type: texte
+    obligatoire: false
+  - nom: declaration_cnil
+    description: Déclaration CNIL de violation de données personnelles (si applicable)
+    type: texte
+    obligatoire: false
+  - nom: sources_art23
+    description: "Sources réglementaires : Art. 23 de la directive 2022/2555, Règlement 2024/2690"
+    type: texte
+    obligatoire: false

@@ -1,0 +1,157 @@
+id: rapport-direction-gabarit
+nom: Rapport pour la direction
+description: "Synthèse pour la direction : avancement, risques, décisions à prendre, incidents, attestation de formation"
+version: "1.0"
+variables:
+  - nom: date_rapport
+    description: Date du rapport
+    type: date
+    obligatoire: true
+  - nom: periode_debut
+    description: Début de la période couverte
+    type: date
+    obligatoire: true
+  - nom: periode_fin
+    description: Fin de la période couverte
+    type: date
+    obligatoire: true
+  - nom: entite_nom
+    description: Nom légal de l'entité
+    type: texte
+    obligatoire: true
+  - nom: entite_siret
+    description: SIRET ou SIREN
+    type: texte
+    obligatoire: false
+  - nom: dirigeant_nom
+    description: Nom du dirigeant destinataire
+    type: texte
+    obligatoire: true
+  - nom: dirigeant_titre
+    description: Titre du dirigeant (Président, Directeur général, etc.)
+    type: texte
+    obligatoire: true
+  - nom: responsable_securite_nom
+    description: Nom du responsable de la sécurité ou RSI
+    type: texte
+    obligatoire: true
+  - nom: resume_executif
+    description: Résumé de la période en 2-3 phrases
+    type: texte
+    obligatoire: true
+  - nom: posture_securite
+    description: "Posture de sécurité générale : excellent, bon, satisfaisant, préoccupant"
+    type: texte
+    obligatoire: true
+  - nom: score_maturite
+    description: Score de maturité de la cybersécurité (0-100 ou niveau)
+    type: texte
+    obligatoire: false
+  - nom: objectifs_strategiques
+    description: Objectifs stratégiques de la période (liste)
+    type: texte
+    obligatoire: true
+  - nom: objectifs_avancement
+    description: "Avancement des objectifs (% ou détail par objectif)"
+    type: texte
+    obligatoire: true
+  - nom: mesures_en_retard
+    description: "Mesures en retard (plan d'action, coût, dérogation)"
+    type: texte
+    obligatoire: false
+  - nom: preuves_expirees
+    description: Preuves expirées ou bientôt expirées (attestations, certifications, audits)
+    type: texte
+    obligatoire: false
+  - nom: incidents_periode
+    description: Incidents survenus pendant la période (description brève, nombre, impacts)
+    type: texte
+    obligatoire: false
+  - nom: incidents_importants
+    description: "Incidents importants (selon NIS2) : nombre et détails"
+    type: texte
+    obligatoire: false
+  - nom: risques_majeurs
+    description: Risques majeurs identifiés (liste)
+    type: texte
+    obligatoire: true
+  - nom: risques_en_augmentation
+    description: Risques en augmentation ou nouveaux risques
+    type: texte
+    obligatoire: false
+  - nom: conformite_nis2_etat
+    description: "État de la conformité NIS2 : conforme, en préparation, lacunes identifiées"
+    type: texte
+    obligatoire: false
+  - nom: conformite_rgpd_etat
+    description: "État de la conformité RGPD : conforme, en préparation, lacunes identifiées"
+    type: texte
+    obligatoire: false
+  - nom: decision_1_titre
+    description: Titre de la première décision à prendre
+    type: texte
+    obligatoire: false
+  - nom: decision_1_description
+    description: Description et enjeu de la première décision
+    type: texte
+    obligatoire: false
+  - nom: decision_1_options
+    description: Options proposées et analyse coût-bénéfice
+    type: texte
+    obligatoire: false
+  - nom: decision_2_titre
+    description: Titre de la deuxième décision (optionnel)
+    type: texte
+    obligatoire: false
+  - nom: decision_2_description
+    description: Description et enjeu
+    type: texte
+    obligatoire: false
+  - nom: decision_2_options
+    description: Options proposées
+    type: texte
+    obligatoire: false
+  - nom: decision_3_titre
+    description: Titre de la troisième décision (optionnel)
+    type: texte
+    obligatoire: false
+  - nom: decision_3_description
+    description: Description et enjeu
+    type: texte
+    obligatoire: false
+  - nom: decision_3_options
+    description: Options proposées
+    type: texte
+    obligatoire: false
+  - nom: attestation_formation_date
+    description: Date de l'attestation de formation des dirigeants
+    type: date
+    obligatoire: false
+  - nom: attestation_formation_theme
+    description: Thème de la formation (cybersécurité, NIS2, RGPD, etc.)
+    type: texte
+    obligatoire: false
+  - nom: attestation_formation_prestataire
+    description: Prestataire formateur
+    type: texte
+    obligatoire: false
+  - nom: attestation_formation_nb_dirigeants
+    description: Nombre de dirigeants formés
+    type: nombre
+    obligatoire: false
+  - nom: investissements_prevus
+    description: Investissements prévus dans les 12 prochains mois
+    type: texte
+    obligatoire: false
+  - nom: budget_securite_demande
+    description: Budget de sécurité demandé pour l'année (EUR)
+    type: nombre
+    obligatoire: false
+  - nom: ressources_humaines
+    description: Ressources humaines dédiées à la sécurité (nombre d'ETP, profils)
+    type: texte
+    obligatoire: false
+  - nom: actions_recommandees
+    description: Actions recommandées pour la période suivante
+    type: texte
+    obligatoire: true
