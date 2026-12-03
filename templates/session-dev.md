@@ -37,5 +37,5 @@ Pièges connus, règles transverses particulièrement exposées.
 
 ## Démarrage et fin de session
 
-- **Démarrage** : sur le poste ou le VPS, `git checkout main && git pull origin main`, puis `git checkout -b session/NN-nom`.
-- **Fin** : écrire le rapport **`rapports/NN-nom.md`** d'après `rapports/MODELE.md` et le pousser sur la branche de la session, même si la session est bloquée (`docs/PROCESSUS.md` §3).
+- **Démarrage** : `git checkout main && git pull origin main`, lire le journal de la session dans `ROADMAP.md`, y ouvrir ta passe sur `main`, puis `git checkout -b session/NN-nom`.
+- **Fin** : pousser `rapports/NN-nom.md`, puis sur `main` : ligne à `🟡 En recette` + n° de PR, ligne de journal complétée (`docs/PROCESSUS.md` §3 et §5). Ne jamais fusionner.

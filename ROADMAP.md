@@ -1,17 +1,20 @@
 # Feuille de route — de la phase 0 au MVP
 
-Ce fichier est **la source de vérité** de l'avancement. Il est mis à jour dans chaque PR de session selon la règle du §5 de [`docs/PROCESSUS.md`](docs/PROCESSUS.md) : une PR décrit l'état du dépôt **après** sa fusion.
+Ce fichier est **la source de vérité et le journal commun** du projet. Il est tenu **sur `main`, au fil de l'eau**, par chaque agent (développement, correction, recette) selon le §5 de [`docs/PROCESSUS.md`](docs/PROCESSUS.md) : il reflète l'état réel du projet quel que soit l'état des branches et des PR. Les PR de session ne le modifient pas.
+
+- **Tableau des sessions** (ci-dessous) : l'état actuel de chaque session.
+- **[Journal des passes](#journal-des-passes)** (en fin de fichier) : chaque passe de chaque agent, numérotée et jamais effacée.
 
 ## Légende des états
 
-| État | Signification | Où il apparaît |
-| --- | --- | --- |
-| ⬜ À faire | Pas commencée | `main` |
-| 🔵 En cours | Un agent de développement travaille (PR brouillon ouverte) | Label `session:en-cours` sur la PR |
-| 🟡 En recette | PR prête, un agent de recette distinct la vérifie | Label `session:en-recette` |
-| 🔴 À corriger | Recette refusée, une session de correction est à lancer | Label `session:a-corriger` |
-| ✅ Fusionnée | Recette `VALIDÉE` puis PR fusionnée | `main` |
-| ⏸ Bloquée | Attend un jalon humain (colonne « Dépend de ») | `main` |
+| État | Signification |
+| --- | --- |
+| ⬜ À faire | Pas commencée |
+| 🔵 En cours | Un agent de développement ou de correction travaille (passe en cours) |
+| 🟡 En recette | PR prête ; recette à lancer ou en cours |
+| 🔴 À corriger | Dernière recette `REFUSÉE` ; une passe de correction est à lancer |
+| ✅ Fusionnée | Recette validée puis PR fusionnée par l'agent de recette |
+| ⏸ Bloquée | Attend un jalon humain ou un prérequis (voir « Dépend de » et le journal) |
 
 **Prochaine session à lancer** = la première ligne `⬜ À faire` dont toutes les dépendances sont `✅` et tous les jalons `H..` levés. Plusieurs sessions peuvent tourner en parallèle si leurs dépendances le permettent.
 
@@ -23,7 +26,8 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | --- | --- | --- | --- | --- | --- | --- |
 | 00 | [Planification des sessions](sessions/00-planification.md) | — | CLOUD | aucun | ✅ Fusionnée | #1 |
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
-| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
+| 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
+| 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | 🟡 En recette (recette n° 2 VALIDÉE, fusion en attente) | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
@@ -109,3 +113,51 @@ Tâches **réservées à l'utilisateur**, jamais déléguées à un agent. Déta
 ## Après le MVP (hors de ce plan)
 
 Phase 2 (V1) de l'étude : iTop (reporté du MVP, voir l'arbitrage plus haut), Veeam ou Acronis, 2 EDR, module fournisseurs, aide à la rédaction par IA (clé `MISTRAL_API_KEY`, UE), marque blanche complète (domaine personnalisé), signature et horodatage eIDAS, pentest PASSI. Ces sessions seront planifiées après la porte H09, avec le même processus.
+
+## Journal des passes
+
+Chaque agent ajoute ici, **sur `main`**, une ligne au début de sa passe (résultat « en cours ») et la complète à la fin. Règles : [`docs/PROCESSUS.md`](docs/PROCESSUS.md) §5. Heures en heure de Paris. Le détail de chaque passe est dans son rapport.
+
+Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction n° 1`, `2 — Recette n° 2`… Une passe de recette porte le numéro de la passe qu'elle recette. Aucune ligne n'est effacée.
+
+### S-00 — Planification des sessions
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 14:30 | Développement | Claude Code / CLOUD | `ef65560`, `3041893`, #1 | Terminée | Plan complet : README, ROADMAP, processus, environnements, architecture, jalons, 56 prompts. | [00-planification.md](rapports/00-planification.md) |
+| 1 | 2026-12-03 14:34 | Recette n° 1 | Claude Code / CLOUD | `3041893` | VALIDÉE AVEC RÉSERVES | 5 réserves mineures : iTop, sessions bloquées, session 27 trop grosse, libellés, labels. | [00-planification.recette.md](rapports/00-planification.recette.md) |
+| 2 | 2026-12-03 14:36 | Correction n° 1 | Claude Code / CLOUD | `88f50c1` | Terminée | Réserves levées ; session 27 découpée en 27 et 27b. | [00-planification.md](rapports/00-planification.md) |
+| 2 | 2026-12-03 14:37 | Recette n° 2 | Claude Code / CLOUD | `88f50c1` | VALIDÉE | Contre-recette complète, aucun défaut. | [00-planification.recette.md](rapports/00-planification.recette.md) |
+| — | 2026-12-03 14:37 | Fusion | Agent de recette, sur instruction de l'utilisateur | `6d03fd7`, #1 | Fusionnée | | |
+
+*Passes consignées a posteriori (session 00c).*
+
+### S-00b — Rapports de fin de session et démarrage sur poste
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 14:55 | Développement | Claude Code / CLOUD | `0725436`, `29441ce`, #2 | Terminée | Rapports de fin de session poussés, environnement POSTE, `git pull` au démarrage. | [00b-rapports-de-session.md](rapports/00b-rapports-de-session.md) |
+| 1 | 2026-12-03 14:57 | Recette n° 1 | Claude Code / CLOUD | `29441ce` | VALIDÉE | Voir le rapport. | [00b-rapports-de-session.recette.md](rapports/00b-rapports-de-session.recette.md) |
+| — | 2026-12-03 15:00 | Fusion | Agent de recette, sur décision de l'utilisateur | `31ddd1b`, #2 | Fusionnée | | |
+
+*Passes consignées a posteriori (session 00c).*
+
+### S-01 — Format du référentiel en données
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 15:44 | Développement | Claude Code / POSTE | `28f67bf`…`c1bb827`, #3 | Terminée | Schémas JSON, outil `referentiel:valider` / `referentiel:exporter`, exemple fictif 1.0 → 1.1, 6 tests, CI. Le rapport annonçait à tort une CI verte. | [01-format-referentiel.md](rapports/01-format-referentiel.md) (sur la branche de #3) |
+| 1 | 2026-12-03 17:30 | Recette n° 1 | Claude Code / POSTE | `c1bb827` | REFUSÉE | CI rouge : version pnpm déclarée deux fois (workflow et `packageManager`). Tout le reste conforme. | [01-format-referentiel.recette.md](rapports/01-format-referentiel.recette.md) (sur la branche de #3) |
+| 2 | 2026-12-03 17:38 | Correction n° 1 | Claude Code / POSTE | `ea7811f` | Terminée | `version: 9` retiré du workflow ; rapport de développement corrigé. | idem |
+| 2 | 2026-12-03 17:45 | Recette n° 2 | Claude Code / POSTE | `ea7811f` | VALIDÉE | CI verte, 6 tests, validation et export OK. Réserve mineure : script `test` à la racine. | idem |
+| — | — | Fusion | — | #3 | En attente | Non fusionnée : l'ancienne règle réservait la fusion à l'utilisateur. | |
+
+*Passes consignées a posteriori (session 00c) d'après les commits, les commentaires de la PR #3 et les rapports.*
+
+### S-00c — ROADMAP journal commun et fusion par la recette
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 17:50 | Développement | Claude Code / CLOUD | #4 | Terminée | Journal des passes sur `main`, fusion par l'agent de recette, rattrapage des passes de 00, 00b et 01. Exception d'amorçage : cette PR modifie ROADMAP.md elle-même. | [00c-journal-roadmap.md](rapports/00c-journal-roadmap.md) |
+| 1 | 2026-12-03 17:51 | Recette n° 1 | Claude Code / CLOUD | `73be2b4` | VALIDÉE AVEC RÉSERVES | Règles cohérentes, journal fidèle. Réserves mineures : prompt 00c sans section de démarrage, liens vers les rapports 01 en attente de #3, inexactitudes de forme du journal (corrigées ici pour les fusions de #1 et #2), conflit à prévoir sur #3. | [00c-journal-roadmap.recette.md](rapports/00c-journal-roadmap.recette.md) |
+| — | 2026-12-03 17:53 | Fusion | Agent de recette | `8e44c6b`, #4 | Fusionnée | | |

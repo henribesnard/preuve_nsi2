@@ -31,11 +31,11 @@
 
 - [ ] `rapports/NN-nom.md` poussé dans cette PR (modèle `rapports/MODELE.md`)
 
-## Mise à jour de l'état (après fusion)
+## Journal ROADMAP (sur `main`, pas dans cette PR)
 
-- [ ] `ROADMAP.md` : ligne de la session à `✅ Fusionnée` avec le numéro de PR
-- [ ] `ROADMAP.md` : sessions débloquées passées à `⬜ À faire`
-- [ ] `README.md` : bloc d'état (phase, dernière session, prochaine session, jalons en attente)
+- [ ] Passe ouverte puis complétée dans le « Journal des passes » de `ROADMAP.md` sur `main` (passe n° X)
+- [ ] Ligne de la session à `🟡 En recette` avec le numéro de cette PR
+- [ ] Cette PR ne modifie ni `ROADMAP.md` ni le bloc d'état du `README.md`
 
 ## Suites proposées
 
@@ -45,6 +45,6 @@
 
 À lancer dans une **nouvelle** session, même environnement :
 
-> Récupère la branche de la PR #X (`git fetch origin && git checkout <branche> && git pull`), lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/NN-nom.recette.md` en suivant `docs/PROCESSUS.md`. Termine en poussant ton rapport `rapports/NN-nom.recette.md`.
+> Récupère la branche de la PR #X (`git fetch origin && git checkout <branche> && git pull`), lis `CLAUDE.md`, puis exécute la recette décrite dans `sessions/NN-nom.recette.md` en suivant `docs/PROCESSUS.md`. Consigne ta passe dans le journal de `ROADMAP.md` sur `main`, pousse ton rapport `rapports/NN-nom.recette.md`, et fusionne la PR si tu la valides.
 
-Ne pas fusionner avant un rapport de recette `VALIDÉE` (fichier `rapports/NN-nom.recette.md` et commentaire).
+L'agent de recette fusionne lui-même après un verdict `VALIDÉE` ou `VALIDÉE AVEC RÉSERVES` (CI verte, sans conflit).
