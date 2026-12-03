@@ -1,0 +1,469 @@
+referentiel_id: nis2-2026-12
+
+cas:
+  # Entités essentielles - EE
+  - id: ct-001-ee-electricite
+    description: "Grande entité secteur essentiel électricité"
+    entrees:
+      q-secteur-essentiel: oui
+      q-secteur-important: non
+      q-taille-salaries: 500
+      q-chiffre-affaires: 150
+      q-total-bilan: 200
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EE
+    justification: "Secteur essentiel annexe I : électricité"
+    base_juridique: "Directive 2022/2555 art. 3.1"
+    criteres_cites: ["secteur essentiel"]
+
+  - id: ct-002-ee-eau
+    description: "Entité secteur essentiel eau"
+    entrees:
+      q-secteur-essentiel: oui
+      q-secteur-important: non
+      q-taille-salaries: 150
+      q-chiffre-affaires: 25
+      q-total-bilan: 30
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EE
+    justification: "Secteur essentiel annexe I : approvisionnement en eau"
+    base_juridique: "Directive 2022/2555 art. 3.1"
+    criteres_cites: ["secteur essentiel"]
+
+  - id: ct-003-ee-sante
+    description: "Entité secteur essentiel santé"
+    entrees:
+      q-secteur-essentiel: oui
+      q-secteur-important: non
+      q-taille-salaries: 200
+      q-chiffre-affaires: 60
+      q-total-bilan: 80
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EE
+    justification: "Secteur essentiel annexe I : services de santé"
+    base_juridique: "Directive 2022/2555 art. 3.1"
+    criteres_cites: ["secteur essentiel"]
+
+  # Entités importantes - EI
+  - id: ct-004-ei-important-grande
+    description: "Grande entité secteur important avec 500 salariés"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 500
+      q-chiffre-affaires: 100
+      q-total-bilan: 120
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Secteur important avec effectif >= 250 (seuil PME grande)"
+    base_juridique: "Directive 2022/2555 art. 3.2.a, Recommandation 2003/361/CE"
+    criteres_cites: ["secteur important", "effectif 500", "PME grande"]
+
+  - id: ct-005-ei-important-pme-50
+    description: "PME secteur important avec 50 salariés (seuil bas)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 50
+      q-chiffre-affaires: 15
+      q-total-bilan: 18
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "PME secteur important avec effectif >= 50 et CA < 50 M€"
+    base_juridique: "Directive 2022/2555 art. 3.2.b"
+    criteres_cites: ["secteur important", "effectif 50", "CA 15M€"]
+
+  - id: ct-006-ei-important-pme-100
+    description: "PME secteur important avec 100 salariés"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 100
+      q-chiffre-affaires: 30
+      q-total-bilan: 35
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "PME secteur important avec effectif 50-249"
+    base_juridique: "Directive 2022/2555 art. 3.2.b"
+    criteres_cites: ["secteur important", "effectif 100", "PME"]
+
+  - id: ct-007-ei-important-pme-249
+    description: "PME secteur important avec 249 salariés (seuil haut)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 249
+      q-chiffre-affaires: 45
+      q-total-bilan: 48
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "PME secteur important avec effectif 50-249"
+    base_juridique: "Directive 2022/2555 art. 3.2.b"
+    criteres_cites: ["secteur important", "effectif 249", "PME"]
+
+  - id: ct-008-ei-important-micro-10m
+    description: "Microentreprise secteur important avec 10M€ CA (seuil)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 30
+      q-chiffre-affaires: 10.0
+      q-total-bilan: 9
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Microentreprise secteur important avec CA >= 10M€"
+    base_juridique: "Directive 2022/2555 art. 3.2 — Seuil microentreprise"
+    criteres_cites: ["secteur important", "CA 10M€"]
+
+  - id: ct-009-ei-important-micro-10.5m
+    description: "Microentreprise secteur important avec 10.5M€ CA"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 25
+      q-chiffre-affaires: 10.5
+      q-total-bilan: 10
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Microentreprise secteur important avec CA > 10M€"
+    base_juridique: "Directive 2022/2555 art. 3.2"
+    criteres_cites: ["secteur important", "CA 10.5M€"]
+
+  # Seuils limites
+  - id: ct-010-limite-49-salaries
+    description: "Microentreprise secteur important avec 49 salariés (juste sous seuil)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 49
+      q-chiffre-affaires: 25
+      q-total-bilan: 25
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: a_approfondir
+    justification: "Effectif 49 < 50 : cas limite, dépendance à évaluer"
+    base_juridique: "Directive 2022/2555 art. 3.2.d — Exception microentreprise"
+    criteres_cites: ["secteur important", "effectif 49", "CA 25M€"]
+
+  - id: ct-011-limite-50-salaries
+    description: "PME secteur important avec 50 salariés (seuil exact)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 50
+      q-chiffre-affaires: 25
+      q-total-bilan: 25
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Effectif >= 50 : PME assujettie"
+    base_juridique: "Directive 2022/2555 art. 3.2.b"
+    criteres_cites: ["secteur important", "effectif 50"]
+
+  - id: ct-012-limite-10m-ca
+    description: "Microentreprise secteur important avec exactement 10M€ CA"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 20
+      q-chiffre-affaires: 10.0
+      q-total-bilan: 9
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "CA >= 10M€ : microentreprise assujettie"
+    base_juridique: "Directive 2022/2555 art. 3.2"
+    criteres_cites: ["secteur important", "CA 10M€"]
+
+  - id: ct-013-limite-9.99m-ca
+    description: "Microentreprise secteur important avec 9.99M€ CA"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 20
+      q-chiffre-affaires: 9.99
+      q-total-bilan: 9
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: non
+      q-impact-secteur: non
+    resultat_attendu: non_concerne
+    justification: "CA < 10M€ et pas de dépendance essentielle : non concernée"
+    base_juridique: "Directive 2022/2555 art. 3.2.c"
+    criteres_cites: ["secteur important", "CA 9.99M€", "pas dépendance"]
+
+  - id: ct-014-limite-250-salaries
+    description: "Entité secteur important avec 250 salariés (seuil PME grande)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 250
+      q-chiffre-affaires: 60
+      q-total-bilan: 50
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Effectif >= 250 : PME grande assujettie"
+    base_juridique: "Directive 2022/2555 art. 3.2.a"
+    criteres_cites: ["secteur important", "effectif 250", "PME grande"]
+
+  # Microentreprises sans dépendance
+  - id: ct-015-micro-sans-dependance
+    description: "Microentreprise secteur important, petite, sans dépendance"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 15
+      q-chiffre-affaires: 5
+      q-total-bilan: 4
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: non
+      q-impact-secteur: non
+    resultat_attendu: non_concerne
+    justification: "Microentreprise sans dépendance essentielle : exclue"
+    base_juridique: "Directive 2022/2555 art. 3.2.c"
+    criteres_cites: ["secteur important", "microentreprise petite", "pas dépendance"]
+
+  - id: ct-016-micro-avec-dependance
+    description: "Microentreprise secteur important, petite, avec dépendance"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 15
+      q-chiffre-affaires: 5
+      q-total-bilan: 4
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: a_approfondir
+    justification: "Microentreprise avec dépendance essentielle : à approfondir"
+    base_juridique: "Directive 2022/2555 art. 3.2.d"
+    criteres_cites: ["secteur important", "microentreprise", "dépendance essentielle"]
+
+  # Collectivités territoriales
+  - id: ct-017-collectivite-essentiel
+    description: "Collectivité territoriale secteur essentiel"
+    entrees:
+      q-secteur-essentiel: oui
+      q-secteur-important: non
+      q-taille-salaries: 100
+      q-chiffre-affaires: 0
+      q-total-bilan: 0
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: oui
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EE
+    justification: "Collectivité secteur essentiel : entité essentielle"
+    base_juridique: "Directive 2022/2555 art. 2.5"
+    criteres_cites: ["collectivité territoriale", "secteur essentiel"]
+
+  - id: ct-018-collectivite-important
+    description: "Collectivité territoriale secteur important"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 100
+      q-chiffre-affaires: 0
+      q-total-bilan: 0
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: oui
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EI
+    justification: "Collectivité secteur important : entité importante"
+    base_juridique: "Directive 2022/2555 art. 2.5"
+    criteres_cites: ["collectivité territoriale", "secteur important"]
+
+  - id: ct-019-collectivite-autre-secteur
+    description: "Collectivité territoriale secteur non couvert"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: non
+      q-taille-salaries: 50
+      q-chiffre-affaires: 0
+      q-total-bilan: 0
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: oui
+      q-dépendance-essentielle: non
+      q-impact-secteur: non
+    resultat_attendu: a_approfondir
+    justification: "Collectivité secteur non essentiels/importants : à approfondir"
+    base_juridique: "Directive 2022/2555 art. 2.5"
+    criteres_cites: ["collectivité territoriale", "secteur autre"]
+
+  # Groupes
+  - id: ct-020-groupe-essentiel
+    description: "Filiale de groupe avec entité essentielle"
+    entrees:
+      q-secteur-essentiel: oui
+      q-secteur-important: non
+      q-taille-salaries: 100
+      q-chiffre-affaires: 50
+      q-total-bilan: 60
+      q-appartenance-groupe: oui
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EE
+    justification: "Groupe avec entité essentielle : toute filiale assujettie EE"
+    base_juridique: "Directive 2022/2555 art. 2.3"
+    criteres_cites: ["groupe", "secteur essentiel"]
+
+  - id: ct-021-groupe-important
+    description: "Filiale de groupe avec entité importante, 100 salariés"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 100
+      q-chiffre-affaires: 20
+      q-total-bilan: 25
+      q-appartenance-groupe: oui
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: EI
+    justification: "Groupe avec entité importante et effectif >= 50"
+    base_juridique: "Directive 2022/2555 art. 2.3"
+    criteres_cites: ["groupe", "secteur important", "effectif 100"]
+
+  - id: ct-022-groupe-important-petit
+    description: "Filiale de groupe secteur important mais très petite"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 20
+      q-chiffre-affaires: 3
+      q-total-bilan: 2
+      q-appartenance-groupe: oui
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: a_approfondir
+    justification: "Filiale groupe, secteur important mais seuil bas : à évaluer"
+    base_juridique: "Directive 2022/2555 art. 2.3"
+    criteres_cites: ["groupe", "secteur important", "effectif 20"]
+
+  # Prestataires essentiels
+  - id: ct-023-prestataire-ixp
+    description: "Fournisseur IXP avec 100 salariés"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 100
+      q-chiffre-affaires: 20
+      q-total-bilan: 25
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EI
+    justification: "Prestataire essentiel IXP avec seuil PME"
+    base_juridique: "Directive 2022/2555 art. 3.5-3.6"
+    criteres_cites: ["prestataire essentiel", "IXP", "effectif 100"]
+
+  - id: ct-024-dns-provider
+    description: "Fournisseur DNS avec 15M€ CA"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 30
+      q-chiffre-affaires: 15
+      q-total-bilan: 12
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: oui
+    resultat_attendu: EI
+    justification: "Prestataire essentiel DNS avec CA > 10M€"
+    base_juridique: "Directive 2022/2555 art. 3.5"
+    criteres_cites: ["prestataire essentiel", "DNS", "CA 15M€"]
+
+  - id: ct-025-cloud-provider-petit
+    description: "Fournisseur cloud de très petite taille"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: oui
+      q-taille-salaries: 10
+      q-chiffre-affaires: 2
+      q-total-bilan: 1.5
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: a_approfondir
+    justification: "Prestataire cloud petit : impact à évaluer"
+    base_juridique: "Directive 2022/2555 art. 3.6"
+    criteres_cites: ["prestataire essentiel", "cloud", "effectif 10"]
+
+  # Cas sans assujettissement
+  - id: ct-026-non-concerne-secteur-autre
+    description: "Entité secteur agricole (non couvert)"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: non
+      q-taille-salaries: 100
+      q-chiffre-affaires: 50
+      q-total-bilan: 60
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: non_concerne
+    justification: "Secteur non listé annexes I et II"
+    base_juridique: "Directive 2022/2555 art. 2"
+    criteres_cites: ["secteur agricole", "non couvert"]
+
+  - id: ct-027-non-concerne-pme-grande-autre-secteur
+    description: "PME grande secteur non couvert"
+    entrees:
+      q-secteur-essentiel: non
+      q-secteur-important: non
+      q-taille-salaries: 300
+      q-chiffre-affaires: 100
+      q-total-bilan: 120
+      q-appartenance-groupe: non
+      q-collectivite-territoriale: non
+      q-dépendance-essentielle: oui
+      q-impact-secteur: non
+    resultat_attendu: non_concerne
+    justification: "Secteur non couvert, même si grande taille"
+    base_juridique: "Directive 2022/2555 art. 2"
+    criteres_cites: ["secteur autre", "PME grande"]
