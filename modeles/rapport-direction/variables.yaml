@@ -1,0 +1,93 @@
+id: rapport-direction
+nom: Rapport direction (incident important)
+description: Brouillon de rapport à destination de la direction exécutive et du conseil d'administration
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant unique de l'incident
+    type: texte
+    obligatoire: true
+  - nom: date_detection
+    description: Date et heure de détection de l'incident (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: date_rapport
+    description: Date et heure du rapport (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: entite_nom
+    description: Nom légal de l'entité
+    type: texte
+    obligatoire: true
+  - nom: resume_incident_direction
+    description: Résumé destiné aux dirigeants (1-2 paragraphes)
+    type: texte
+    obligatoire: true
+  - nom: causes_identifiees
+    description: Causes techniques et organisationnelles identifiées
+    type: texte
+    obligatoire: true
+  - nom: impact_mesuré
+    description: Impact en termes de services, données, utilisateurs, finances
+    type: texte
+    obligatoire: true
+  - nom: chronologie_actions_urgence
+    description: Chronologie des actions d'urgence (détection → escalade → mitigation)
+    type: texte
+    obligatoire: true
+  - nom: roles_responsabilites
+    description: Rôles et responsabilités des équipes impliquées
+    type: texte
+    obligatoire: false
+  - nom: etat_remediation
+    description: État actuel de la remédiation et calendrier
+    type: texte
+    obligatoire: true
+  - nom: notifications_effectuees
+    description: Autorités notifiées (CSIRT/ANSSI, CNIL si données personnelles)
+    type: texte
+    obligatoire: true
+  - nom: respect_alerte_24h
+    description: "Délai respecté (oui/non) et date/heure de l'alerte"
+    type: texte
+    obligatoire: true
+  - nom: respect_notification_72h
+    description: "Délai respecté (oui/non) et date/heure de la notification"
+    type: texte
+    obligatoire: true
+  - nom: respect_rapport_1mois
+    description: "Délai respecté (oui/non) et date/heure du rapport"
+    type: texte
+    obligatoire: true
+  - nom: pertes_financieres_direction
+    description: "Pertes financières estimées (perte directe + indirecte, impact sur CA/EBE)"
+    type: texte
+    obligatoire: false
+  - nom: impact_reputation
+    description: "Impact réputationnel identifié ou anticipé"
+    type: texte
+    obligatoire: false
+  - nom: impact_clients
+    description: "Clients et partenaires impactés, notifications effectuées"
+    type: texte
+    obligatoire: false
+  - nom: decisions_exigees
+    description: "Décisions stratégiques requises (investissements, restructuration, outils, processus)"
+    type: texte
+    obligatoire: true
+  - nom: formations_prevues
+    description: Formations prévues pour la direction et le personnel clé
+    type: texte
+    obligatoire: true
+  - nom: mesures_court_terme
+    description: Mesures de prévention et de renforcement 0-3 mois
+    type: texte
+    obligatoire: true
+  - nom: mesures_moyen_terme
+    description: Mesures de prévention et de renforcement 3-12 mois
+    type: texte
+    obligatoire: true
+  - nom: investissements_proposes
+    description: Investissements et ressources proposés (budgets, outils, recrutements)
+    type: texte
+    obligatoire: true

@@ -1,0 +1,65 @@
+id: incident-alerte-24h
+nom: Alerte précoce incident (24 heures)
+description: Brouillon d'alerte précoce à transmettre au CSIRT/ANSSI dans les 24 heures
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant unique de l'incident
+    type: texte
+    obligatoire: true
+  - nom: date_detection
+    description: Date et heure de détection de l'incident (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: date_alerte
+    description: Date et heure de transmission de cette alerte (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: entite_nom
+    description: Nom légal de l'entité
+    type: texte
+    obligatoire: true
+  - nom: entite_siret
+    description: SIRET ou SIREN de l'entité
+    type: texte
+    obligatoire: false
+  - nom: contact_responsable
+    description: Responsable de la sécurité ou point de contact
+    type: texte
+    obligatoire: true
+  - nom: contact_email
+    description: Email du responsable
+    type: texte
+    obligatoire: true
+  - nom: contact_telephone
+    description: Téléphone du responsable
+    type: texte
+    obligatoire: false
+  - nom: indication_alerte
+    description: "Indication d'une alerte : raison de la transmission (suspicion malveillance, impact transfrontalier…)"
+    type: texte
+    obligatoire: true
+  - nom: nature_soupconnee
+    description: "Nature suspectée de l'incident : malveillante / accidentelle / indéterminée"
+    type: texte
+    obligatoire: true
+  - nom: description_courte_incident
+    description: Description succincte de l'incident détecté
+    type: texte
+    obligatoire: true
+  - nom: impact_transfrontalier_soupsonne
+    description: "Impact transfrontalier suspecté (oui/non/possible) et justification (art. 23 §4(4)(a))"
+    type: texte
+    obligatoire: true
+  - nom: systemes_affectes_alerte
+    description: Systèmes/services critiques affectés (alerte 24h, liste provisoire)
+    type: texte
+    obligatoire: true
+  - nom: utilisateurs_estime
+    description: Nombre estimé d'utilisateurs affectés à 24h (si disponible)
+    type: nombre
+    obligatoire: false
+  - nom: date_detection
+    description: "Sources réglementaires appliquées : Art. 23 de la directive 2022/2555"
+    type: texte
+    obligatoire: false

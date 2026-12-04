@@ -1,0 +1,65 @@
+id: incident-registre
+nom: Registre d'incidents
+description: Registre avec critères d'importance, dates et impacts
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant unique de l'incident
+    type: texte
+    obligatoire: true
+  - nom: date_detection
+    description: Date de détection (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: date_qualification
+    description: Date de qualification comme incident important
+    type: date
+    obligatoire: false
+  - nom: nature_soupconnee
+    description: "Nature suspectée au moment de la détection : malveillante / accidentelle / indéterminée"
+    type: texte
+    obligatoire: true
+  - nom: resume_court
+    description: Résumé court de l'incident
+    type: texte
+    obligatoire: true
+  - nom: systemes_impactes
+    description: Systèmes d'information impactés
+    type: texte
+    obligatoire: true
+  - nom: utilisateurs_affectes_nombre
+    description: Nombre d'utilisateurs affectés
+    type: nombre
+    obligatoire: false
+  - nom: verdict_important
+    description: "Verdict de qualification : oui / non / indéterminé"
+    type: texte
+    obligatoire: true
+  - nom: criterium_perte_financiere
+    description: "Critère perte financière > 500k EUR ou 5% CA passé ?"
+    type: texte
+    obligatoire: false
+  - nom: criterium_utilisateurs_ue
+    description: "Critère > 1% utilisateurs UE ou > 200k utilisateurs passé ?"
+    type: texte
+    obligatoire: false
+  - nom: criterium_impact_transfrontalier
+    description: "Impact transfrontalier ou soupçon ? (alerte 24h critère (4)(a))"
+    type: texte
+    obligatoire: false
+  - nom: date_notification_72h
+    description: "Date de notification 72 h (si applicable)"
+    type: date
+    obligatoire: false
+  - nom: date_rapport_1mois
+    description: "Date de rapport final (jusqu'à 1 mois)"
+    type: date
+    obligatoire: false
+  - nom: statut_resolution
+    description: "Statut : détecté / en investigation / remédié / fermé"
+    type: texte
+    obligatoire: false
+  - nom: actions_prioritaires
+    description: Actions prioritaires en cours
+    type: texte
+    obligatoire: false

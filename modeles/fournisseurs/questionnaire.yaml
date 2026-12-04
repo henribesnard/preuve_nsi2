@@ -1,0 +1,81 @@
+id: fournisseurs-questionnaire
+nom: Questionnaire fournisseurs (incidents graves)
+description: Questionnaire pour évaluer les incidents graves chez un fournisseur de services numériques ou MSSP
+version: "1.0"
+variables:
+  - nom: fournisseur_nom
+    description: Nom légal du fournisseur
+    type: texte
+    obligatoire: true
+  - nom: id_incident
+    description: Identifiant de l'incident chez le fournisseur
+    type: texte
+    obligatoire: true
+  - nom: date_incident
+    description: Date et heure de l'incident (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: nature_incident
+    description: "Nature : malveillante / accidentelle / indéterminée"
+    type: texte
+    obligatoire: true
+  - nom: critique_acces_non_autorise
+    description: "CRITÈRE NIS2 2024/2690 III.a : Accès non autorisé malveillant aux réseaux/SI ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_perte_donnees
+    description: "CRITÈRE NIS2 2024/2690 III.b : Perte accidentelle ou malveillante de données critiques ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_disruption_service
+    description: "CRITÈRE NIS2 2024/2690 III.c : Indisponibilité service > 30 min (DNS), > 1 h (services numériques) ou > 1 h/semaine (services de confiance) ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_prepositionning
+    description: "CRITÈRE NIS2 2024/2690 : Pré-positionnement d'attaquant pour perturbation future ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_incidents_recurrents
+    description: "CRITÈRE NIS2 2024/2690 : 2+ incidents en 6 mois avec même cause apparente ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: nombre_incidents_6mois
+    description: Nombre d'incidents similaires en 6 mois
+    type: nombre
+    obligatoire: false
+  - nom: systemes_impactes
+    description: Systèmes critiques impactés chez le fournisseur
+    type: texte
+    obligatoire: true
+  - nom: utilisateurs_impactes
+    description: Nombre d'utilisateurs finaux impactés (clients du fournisseur)
+    type: nombre
+    obligatoire: false
+  - nom: donnees_impactees
+    description: Types de données impactées (données personnelles, propriété industrielle…)
+    type: texte
+    obligatoire: false
+  - nom: duree_indisponibilite
+    description: Durée totale d'indisponibilité (minutes/heures)
+    type: texte
+    obligatoire: false
+  - nom: causes_root_cause
+    description: Analyse de cause première fournie par le prestataire
+    type: texte
+    obligatoire: false
+  - nom: actions_correctives
+    description: Actions correctives engagées par le fournisseur
+    type: texte
+    obligatoire: true
+  - nom: actions_preventives
+    description: Mesures préventives ajoutées pour éviter récurrence
+    type: texte
+    obligatoire: true
+  - nom: verdict_important
+    description: "Verdict final : incident grave / incident mineur / incident sans impact"
+    type: texte
+    obligatoire: true
+  - nom: justification_verdict
+    description: "Justification du verdict au regard des critères 2024/2690"
+    type: texte
+    obligatoire: true
