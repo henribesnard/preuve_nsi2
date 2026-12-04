@@ -177,6 +177,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | `0fdf845`, #5 | Terminée | Structures YAML validées (6 modules, 12 étapes), références publiques confirmées. Détail des 58 mesures bloqué par authentification ; en attente d'export par l'utilisateur. | [03-parcours-anssi.md](rapports/03-parcours-anssi.md) |
 | 1 | 2026-12-04 05:53 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `a46a5bc`, #5 | REFUSÉE | Validation schéma rouge (18 erreurs, schéma obsolète non rebasé) et périmètre pollué (fichiers session 06 dans la branche). | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
 | 2 | 2026-12-04 06:58 | Correction n° 1 | Copilot SDK / POSTE | `b97bad3`, `faf3a80`, `1fa00da`, #9 | Terminée | Schéma EI+EE intégré et fichiers S-06 retirés ; validation locale (13 fichiers, 6 tests) et CI vertes. Le détail reste en attente d'export authentifié. | [03-parcours-anssi.md](rapports/03-parcours-anssi.md) |
+| 2 | 2026-12-04 08:11 | Recette n° 2 | Copilot SDK / CLOUD-WEB | `1fa00da`, #9 | en cours | Recette en cours sur le commit de correction 1fa00da. | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
