@@ -32,7 +32,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #9 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #6 |
-| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #7 |
+| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
 | 08 | [Maquette cliquable](sessions/08-maquette.md) | 02, 05, 06, 07 | CLOUD | aucun | ⬜ À faire | |
 
@@ -203,3 +203,5 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-04 06:56 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `e2bd46b`, #7 | REFUSÉE | Trois défauts bloquants : champ « impact transfrontalier » manquant dans le rapport final 1 mois (art. 23(4)(d)(iv)), critère « disruption > 15 minutes » inexistant dans le règlement 2024/2690, et périmètre de la PR pollué par des fichiers de la session 05. | [06-modeles-documents.recette.md](rapports/06-modeles-documents.recette.md) |
 | 2 | 2026-12-04 13:35 | Correction n° 1 | Copilot SDK / POSTE | `9c3b61c`, #7 | Terminée | Art. 23 §4(d)(iv) ajouté au rapport final ; critère disruption aligné sur Reg. 2024/2690 réels (30 min DNS, 1 h MSP/services numériques, 1 h/semaine services de confiance) ; branche recréée propre (seuls fichiers S-06). | [06-modeles-documents.md](rapports/06-modeles-documents.md) |
 | 2 | 2026-12-04 17:12 | Recette n° 2 | Mistral Vibe / CLOUD-WEB | `9c3b61c`, #7 | en cours | Recette n° 2 en cours sur le commit de correction 9c3b61c (CI verte). | [06-modeles-documents.recette.md](rapports/06-modeles-documents.recette.md) |
+| 2 | 2026-12-04 17:20 | Recette n° 2 | Mistral Vibe / CLOUD-WEB | `9c3b61c`, `96c604f`, #7 | VALIDÉE AVEC RÉSERVES | 7/7 critères bloquants OK, tests 18/18, CI verte ; les 3 défauts bloquants de la recette n° 1 corrigés (art. 23 §4(d)(iv), seuils Reg. 2024/2690, périmètre propre). Réserves mineures : test variables unidirectionnel, « non vérifié » hors corps de PR, art. 10(a) 30 min non repris. | [06-modeles-documents.recette.md](rapports/06-modeles-documents.recette.md) |
+| — | 2026-12-04 17:20 | Fusion | Agent de recette (Mistral Vibe) | `ead7b4e`, #7 | Fusionnée | Squash, CI verte sur `9c3b61c` et `96c604f`, aucun conflit. | |

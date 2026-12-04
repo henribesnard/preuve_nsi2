@@ -12,8 +12,8 @@ L'étude de référence est dans [`docs/etude/preuve-nis2-etude.md`](docs/etude/
 | | |
 | --- | --- |
 | **Phase actuelle** | Phase 0 — Contenu préalable et validation |
-| **Dernière session fusionnée** | 03 — Parcours ANSSI (58 mesures, Cyberdépart) |
-| **Prochaine session à lancer** | [04 — Correspondances entre référentiels](sessions/04-correspondances.md) (dépend de 02 et 03 ✅) ; en parallèle : 07 (dépend seulement de 01), 06 à corriger (#7) |
+| **Dernière session fusionnée** | 06 — Modèles documentaires |
+| **Prochaine session à lancer** | [04 — Correspondances entre référentiels](sessions/04-correspondances.md) (dépend de 02 et 03 ✅) ; en parallèle : 07 (dépend seulement de 01) |
 | **Jalons humains en attente** | H01 lettre ANSSI, H02 entretiens, H03 MSSP partenaires (voir [ROADMAP](ROADMAP.md#jalons-humains)) |
 <!-- /BLOC-ETAT -->
 
