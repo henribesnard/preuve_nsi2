@@ -29,7 +29,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
-| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #9 |
+| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #9 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #7 |
@@ -178,6 +178,8 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-04 05:53 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `a46a5bc`, #5 | REFUSÉE | Validation schéma rouge (18 erreurs, schéma obsolète non rebasé) et périmètre pollué (fichiers session 06 dans la branche). | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
 | 2 | 2026-12-04 06:58 | Correction n° 1 | Copilot SDK / POSTE | `b97bad3`, `faf3a80`, `1fa00da`, #9 | Terminée | Schéma EI+EE intégré et fichiers S-06 retirés ; validation locale (13 fichiers, 6 tests) et CI vertes. Le détail reste en attente d'export authentifié. | [03-parcours-anssi.md](rapports/03-parcours-anssi.md) |
 | 2 | 2026-12-04 08:11 | Recette n° 2 | Copilot SDK / CLOUD-WEB | `1fa00da`, #9 | en cours | Recette en cours sur le commit de correction 1fa00da. | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
+| 2 | 2026-12-04 08:15 | Recette n° 2 | Copilot SDK / CLOUD-WEB | `1fa00da`, #9 | VALIDÉE | Validation au schéma OK (13/13), sources précises et datées, chaque élément sourcé, aucun secret. Écart (mesures en tableaux vides) conforme au prompt. Prêt à fusionner. | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
+| — | 2026-12-04 08:15 | Fusion | Copilot SDK / CLOUD-WEB | `a17cf9d`, #9 | Fusionnée | Squash merge, CI verte, aucun conflit. S-03 et S-04 débloquées. | |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
