@@ -31,7 +31,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #5 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
-| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #6 |
+| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
 | 08 | [Maquette cliquable](sessions/08-maquette.md) | 02, 05, 06, 07 | CLOUD | aucun | ⬜ À faire | |
@@ -181,7 +181,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:40 | Développement | Copilot SDK / CLOUD-WEB | `901b020`, #6 | Terminée | Arbre (10Q + 14R), 27 cas tests, mentions, preenregistrement, NOTES, évaluateur. Structure OK ; évaluateur à corriger (encodage UTF-8). Passe 2 en correction. | [05-arbre-assujettissement.md](rapports/05-arbre-assujettissement.md) |
-| 1 | 2026-12-04 05:52 | Recette n° 1 | Mistral Vibe / POSTE | #6 | en cours | | |
+| 1 | 2026-12-04 05:52 | Recette n° 1 | Mistral Vibe / POSTE | `901b020`, #6 | REFUSÉE | Cas-tests 4/27 et non exécutés en CI ; 18 secteurs d'annexes I/II non conformes (11+7 EUR-Lex) ; seuil bilan PME 50 M€ au lieu de 43 M€ ; 4/5 cas supplémentaires échouent. | [05-arbre-assujettissement.recette.md](rapports/05-arbre-assujettissement.recette.md) |
 
 ### S-06 — Modèles documentaires
 
