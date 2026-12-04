@@ -30,7 +30,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #9 |
-| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
+| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | 🔵 En cours | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
@@ -180,6 +180,12 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 2 | 2026-12-04 08:11 | Recette n° 2 | Copilot SDK / CLOUD-WEB | `1fa00da`, #9 | en cours | Recette en cours sur le commit de correction 1fa00da. | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
 | 2 | 2026-12-04 08:15 | Recette n° 2 | Copilot SDK / CLOUD-WEB | `1fa00da`, #9 | VALIDÉE | Validation au schéma OK (13/13), sources précises et datées, chaque élément sourcé, aucun secret. Écart (mesures en tableaux vides) conforme au prompt. Prêt à fusionner. | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
 | — | 2026-12-04 08:15 | Fusion | Copilot SDK / CLOUD-WEB | `a17cf9d`, #9 | Fusionnée | Squash merge, CI verte, aucun conflit. S-03 et S-04 débloquées. | |
+
+### S-04 — Correspondances entre référentiels
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-04 18:32 | Développement | Mistral Vibe / POSTE | — | en cours | Session 04 ouverte : variante de test fictive, correspondances et script de couverture en construction. | [04-correspondances.md](rapports/04-correspondances.md) |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
