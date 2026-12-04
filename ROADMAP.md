@@ -31,7 +31,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #9 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
-| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #6 |
+| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🔵 En cours | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
 | 08 | [Maquette cliquable](sessions/08-maquette.md) | 02, 05, 06, 07 | CLOUD | aucun | ⬜ À faire | |
@@ -187,6 +187,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 2 | 2026-12-05 07:15 | Correction n° 1 | Copilot SDK / POSTE | `f17c937`, #6 | Terminée | Parser JS réécrire (clés string non-quotées) ; ajout test vitest evaluator.test.ts (27/27 en CI) ; secteurs augmentés 36 choix (11+7 conformes EUR-Lex) ; seuil bilan 50→43 M€ ; réordonnage règles ; cas ct-010 et ct-019 fixés. | [05-arbre-assujettissement.md](rapports/05-arbre-assujettissement.md) |
 | 2 | 2026-12-05 07:20 | Recette n° 2 | Copilot SDK / POSTE | `07e17e8`, #6 | À APPROUVER | Tous défauts bloquants résolus : 27/27 cas tests verts, 7/7 vitest passés, secteurs 11+7 EUR-Lex, seuils 43 M€ PME. | [05-arbre-assujettissement-passe-2.md](rapports/05-arbre-assujettissement-passe-2.md) |
 | 2 | 2026-12-04 06:31 | Recette n° 2 | Mistral Vibe / POSTE | `fdd8bc6`, #6 | REFUSÉE | Défaut bloquant : 4 des 18 secteurs des annexes I/II absents des choix (espace, gestion des services TIC B2B, déchets, recherche ; 11+7 EUR-Lex) et NOTES.md toujours à « 5/13 ». Corrigés : cas-tests 27/27 verts et en CI, seuil bilan PME 43 M€, 5/5 cas supplémentaires. | [05-arbre-assujettissement.recette.md](rapports/05-arbre-assujettissement.recette.md) |
+| 3 | 2026-12-05 — | Correction n° 2 | Copilot SDK / POSTE | — | en cours | Correction des 4 secteurs manquants (espace, TIC B2B, déchets, recherche), correction NOTES.md (11/7), validation des entrées invalides, pnpm test à la racine, preenregistrement.yaml marqueurs. | — |
 
 
 ### S-06 — Modèles documentaires
