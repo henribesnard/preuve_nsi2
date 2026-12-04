@@ -28,7 +28,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
-| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #8 |
+| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #9 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #6 |
@@ -159,7 +159,8 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:28 | Développement | Copilot SDK / POSTE | `611dc35`, #5, #8 | Terminée | Les 20 objectifs et 152 mesures sont sur `main` depuis #5, dont le titre et le corps décrivent S-03. Le rapport S-02 et l'échantillon d'étiquettes sont ajoutés dans la PR de suivi #8 ; recette indépendante à lancer. | [02-referentiel-recyf.md](rapports/02-referentiel-recyf.md) |
-| 1 | 2026-12-04 06:55 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #8 | en cours | Recette du contenu ReCyF v2.5 (données sur `main` via `611dc35`, rapport dans #8) : schéma, conformité au PDF, étiquettes EI/EE, mode `resume`. | — |
+| 1 | 2026-12-04 07:02 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `6485be1`, `9acce87`, #8 | VALIDÉE AVEC RÉSERVES | 20 objectifs et 152 mesures conformes au PDF (codes, étiquettes, pages ; complétude vérifiée sur les 20 objectifs, 15 mesures au hasard fidèles) ; aucune copie de 16 mots ; `sources/` hors dépôt. Réserves : divergences 12.6/14.5 à valider par H04. | [02-referentiel-recyf.recette.md](rapports/02-referentiel-recyf.recette.md) |
+| — | 2026-12-04 07:02 | Fusion | Agent de recette (Mistral Vibe) | `c796d6c`, #8 | Fusionnée | | |
 
 ### S-00c — ROADMAP journal commun et fusion par la recette
 
