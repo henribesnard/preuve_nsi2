@@ -12,8 +12,8 @@ L'étude de référence est dans [`docs/etude/preuve-nis2-etude.md`](docs/etude/
 | | |
 | --- | --- |
 | **Phase actuelle** | Phase 0 — Contenu préalable et validation |
-| **Dernière session fusionnée** | 02 — Référentiel ReCyF v2.5 en données |
-| **Prochaine session à lancer** | [07 — Jeux de données fictifs](sessions/07-jeux-fictifs.md) (dépend seulement de 01) ; en parallèle : 03 en cours, 05 à corriger (#6), 06 en recette (#7) |
+| **Dernière session fusionnée** | 05 — Arbre d'assujettissement NIS2 |
+| **Prochaine session à lancer** | [07 — Jeux de données fictifs](sessions/07-jeux-fictifs.md) (dépend seulement de 01) ; en parallèle : 03 en recette (#9), 06 à corriger (#7) |
 | **Jalons humains en attente** | H01 lettre ANSSI, H02 entretiens, H03 MSSP partenaires (voir [ROADMAP](ROADMAP.md#jalons-humains)) |
 <!-- /BLOC-ETAT -->
 
