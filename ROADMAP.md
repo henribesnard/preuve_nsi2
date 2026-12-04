@@ -28,7 +28,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
-| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
+| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #5 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #6 |
@@ -153,6 +153,12 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | — | 2026-12-03 17:54 | Fusion | Agent de recette (00c), sur instruction de l'utilisateur | `08e4c28` (main fusionnée dans la branche, ROADMAP.md et README.md repris de main), `83ff511`, #3 | Fusionnée | Fusion différée : l'ancienne règle la réservait à l'utilisateur. Conflit sur les fichiers de suivi résolu sans toucher au code ; CI verte avant fusion. | |
 
 *Passes consignées a posteriori (session 00c) d'après les commits, les commentaires de la PR #3 et les rapports.*
+
+### S-02 — Référentiel ReCyF v2.5 en données
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 21:28 | Développement | Copilot SDK / POSTE | `611dc35`, #5, #8 | Terminée | Les 20 objectifs et 152 mesures sont sur `main` depuis #5, dont le titre et le corps décrivent S-03. Le rapport S-02 et l'échantillon d'étiquettes sont ajoutés dans la PR de suivi #8 ; recette indépendante à lancer. | [02-referentiel-recyf.md](rapports/02-referentiel-recyf.md) |
 
 ### S-00c — ROADMAP journal commun et fusion par la recette
 
