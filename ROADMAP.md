@@ -188,3 +188,4 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:47 | Développement | Copilot SDK / CLOUD-WEB | `eabc171`, #7 | Terminée | 7 YAML métadonnées, 4 Markdown gabarits, 2 docs + clauses, 11 tests (validation schéma + cohérence variable). Tous critères acceptation atteints (NIS2 art. 23 couverts, disclaimers, clauses marquées avocat). | [06-modeles-documents.md](rapports/06-modeles-documents.md) |
+| 1 | 2026-12-04 06:56 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #7 | en cours | Recette des modèles documentaires : checklist commune puis 7 points bloquants (art. 23 §4, règlement 2024/2690, bandeaux, rendu des gabarits, clauses avocat). | — |
