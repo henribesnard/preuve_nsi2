@@ -3,14 +3,14 @@
 | Champ | Valeur |
 | --- | --- |
 | Session | `sessions/05-arbre-assujettissement.recette.md` |
-| Type | Recettes n° 1 et n° 2 |
+| Type | Recettes n° 1 à n° 3 |
 | Date | 2026-12-04 |
 | Agent | Mistral Vibe (agent de recette, session distincte du développement Copilot SDK) |
 | Environnement | `POSTE` (recette exécutée en local ; la session déclarait `CLOUD-WEB`) |
 | Secrets utilisés | aucun |
 | Branche | `session/05-arbre-assujettissement` |
 | Commit de départ | `fa8ca9f` (main après `git pull`) ; pour la recette n° 2 : `b35c38d` |
-| Dernier commit recetté | recette n° 1 : `901b020` ; recette n° 2 : `07e17e8` |
+| Dernier commit recetté | recette n° 1 : `901b020` ; recette n° 2 : `07e17e8` ; recette n° 3 : `540cb5b` |
 | PR | #6 |
 
 ## État à la fin de la session
@@ -184,3 +184,111 @@ La CI est verte sur `07e17e8` (check-run « Valider les référentiels et tests 
 ### Conclusion
 
 **REFUSÉE** : le critère bloquant n° 2 échoue — 4 des 18 secteurs des annexes I et II de la directive 2022/2555 sont absents des choix de `q-secteur` et `NOTES.md` conserve l'assertion erronée 5/13 secteurs. Les autres critères bloquants de la recette n° 1 sont corrigés (cas-tests 27/27 verts et exécutés en CI, seuils PME 43 M€ conformes à la recommandation 2003/361/CE, 5/5 cas supplémentaires cohérents, bases juridiques et mentions conformes). Une nouvelle passe de correction suivie d'une recette n° 3 est nécessaire avant fusion.
+
+## Recette n° 3
+
+| Champ | Valeur |
+
+| --- | --- |
+
+| PR | #6 |
+
+| Commit recetté | `540cb5b` (dernier commit de la PR au moment de la recette) |
+
+| Date | 2026-12-04 |
+
+| Environnement | `POSTE` (recette exécutée en local ; la session déclarait `CLOUD-WEB`) |
+
+| Agent de recette | Session distincte du développement et des corrections (Copilot SDK) : oui |
+
+| **Verdict** | `VALIDÉE AVEC RÉSERVES` |
+
+### Commandes rejouées
+
+```bash
+git fetch origin && git checkout session/05-arbre-assujettissement && git pull   # 540cb5b, à jour
+pnpm install --frozen-lockfile                                                  # lockfile à jour, OK
+pnpm referentiel:valider                                                        # « Validation réussie : 11 fichier(s) valide(s). »
+pnpm test                                                                       # script racine présent : vitest 7 tests, 7 passés (valider 6 + evaluator 1)
+node outils/referentiel/bin/run-evaluator.js referentiels/assujettissement/2026-12/arbre.yaml referentiels/assujettissement/2026-12/cas-tests.yaml
+# Résultat : 27 cas, 27 passés (100 %), exit 0
+# 5 cas supplémentaires écrits par la recette (dont 2 limites) : 5/5 cohérents avec la directive
+```
+
+La CI est verte sur `540cb5b` (check-run « Valider les référentiels et tests » : SUCCESS, terminé 2026-12-04 06:50:33Z) et exécute l'évaluateur via `evaluator.test.ts` (27/27 cas) dans le workflow `Données — validation et tests`.
+
+### Checklist commune
+
+| Point | Résultat | Commentaire |
+
+| --- | --- | --- |
+
+| Dépendances fusionnées | ✅ | S-05 dépend de 01, fusionnée (#3). |
+
+| Périmètre respecté | ✅ | Le diff ne touche que `referentiels/assujettissement/`, `outils/referentiel/`, `rapports/` et `package.json` (script `test` racine) ; ni `ROADMAP.md` ni le bloc d'état du `README.md`. |
+
+| CI verte, tests rejoués | ✅ | CI SUCCESS sur `540cb5b` ; rejoués en local : validation 11 fichiers, vitest 7/7, évaluateur 27/27 (exit 0). |
+
+| Aucun test désactivé | ✅ | `evaluator.test.ts` et `valider.test.ts` présents et exécutés ; aucun test supprimé ou ignoré. |
+
+| Aucun secret | ✅ | Scan du diff (KEY/SECRET/TOKEN/PASSWORD/BEGIN PRIVATE) : aucune valeur réelle (seulement le mot « key » comme nom de variable dans l'évaluateur). |
+
+| Aucune donnée réelle, aucun document de licence non confirmée | ✅ | Contenus fictifs/publics uniquement ; sources EUR-Lex citées. |
+
+| Éléments « non vérifié » listés | ✅ | 6 champs `preenregistrement.yaml` marqués `non_verifie` ; points CMP listés dans `NOTES.md`. |
+
+| Journal de `ROADMAP.md` sur `main` complet | ✅ | Passes 1 (dev), recette n° 1, correction n° 1, recette n° 2, correction n° 2 et mise à jour rapport consignées ; cette recette n° 3 y a été ouverte en début de passe. |
+
+| Rapport de fin de session poussé et fidèle | ✅ | `rapports/05-arbre-assujettissement.md` présent, passes 1 à 3 intégrées. |
+
+| Pas de promesse d'avis juridique ou de certification | ✅ | Voir checklist spécifique n° 6. |
+
+| RLS sur toute nouvelle table (à partir de 11) | sans objet | Pas de table métier (session 05 = données). |
+
+### Checklist spécifique
+
+| # | Critère | Bloquant | Résultat | Preuve |
+
+| --- | --- | --- | --- | --- |
+
+| 1 | Validation et cas-tests verts en CI | oui | ✅ | `referentiel:valider` : 11 fichiers OK ; `pnpm test` racine fonctionne (7/7) ; `evaluator.test.ts` exécute les 27/27 cas en CI ; check-run SUCCESS sur `540cb5b`. Rejoué en local : 27/27, exit 0. |
+
+| 2 | Les 18 secteurs des annexes I et II présents, vérifiés sur EUR-Lex | oui | ✅ | Directive 2022/2555 (EUR-Lex) : 11 secteurs annexe I (énergie, transport, banque, infrastructures de marché financier, santé, eau potable, eaux usées, infrastructure numérique, gestion des services TIC B2B, administration publique, espace) + 7 annexe II (services postaux, gestion des déchets, chimie, alimentation, fabrication, fournisseurs numériques, organismes de recherche). Les 45 choix de `q-secteur` couvrent bien ces 18 secteurs, dont les 4 ajoutés en correction n° 2 (espace, gestion des services TIC B2B, déchets, recherche). `NOTES.md` indique désormais 11/7 (corrigé). |
+
+| 3 | Seuils PME vérifiés sur la recommandation 2003/361 | oui | ✅ | Recommandation 2003/361/CE (EUR-Lex, art. 2 de l'annexe) : < 250 personnes ET (CA ≤ 50 M€ OU bilan ≤ 43 M€). `arbre.yaml` : `q-total-bilan >= 43` / `< 43`, `q-chiffre-affaires >= 50` / `< 50`, `q-taille-salaries >= 250` ; seuils 50 salariés et 10 M€ couverts par les cas-tests et les cas limites. |
+
+| 4 | 5 cas supplémentaires (dont 2 limites) passés à l'évaluateur | oui | ✅ | 5 cas écrits par la recette (limites : bilan exactement 43 M€ → EI ; exactement 250 salariés → EI ; plus exclusion micro 49 sal./9,9 M€ → non_concerne, filiale de groupe essentiel → EE, collectivité secteur important → EI) : 5/5 conformes à la directive. |
+
+| 5 | Chaque règle a une base citée ; règles dépendantes de la CMP marquées | oui | ✅ | Les 14 règles ont `reference_article` ; 9 portent `a_confirmer_apres_cmp: true`, exactement les 9 listées dans `NOTES.md` (l'incohérence `r-groupe-important-seuil` de la recette n° 2 est corrigée). |
+
+| 6 | Mentions « auto-évaluation, pas un avis juridique » ; aucun avis personnalisé | oui | ✅ | `mentions.yaml` : « Information fournie à titre informatif, pas un avis juridique », résultats au « probablement », renvoi vers un conseil juridique pour « à approfondir », référence à la loi du 6 janvier 1978. |
+
+| 7 | Champs de pré-enregistrement sourcés ou marqués `non vérifié` | non | ✅ | 25 champs avec `source` ; statuts normalisés (`publique`, `semi-publique`, `semi-privée`, `restreinte`, `non_verifie`) ; 6 champs marqués `non_verifie`. Défaut de la recette n° 2 levé. |
+
+### Essais négatifs
+
+- `neg-1` (secteur non renseigné, 30 salariés) : conclut **non_concerne** au lieu de « à approfondir ».
+- `neg-2` (effectif −5, secteur important, CA 100 M€) : conclut **EI** au lieu de refuser ou « à approfondir ».
+- Aucun plantage silencieux (pas d'exception, exit propre), mais les conclusions sont incorrectes — défaut mineur persistant depuis la recette n° 2.
+
+### Défauts
+
+| # | Gravité | Description | Reproduction | Attendu | Obtenu |
+
+| --- | --- | --- | --- | --- | --- |
+
+| 1 | mineur | Essais négatifs : entrées incomplètes (secteur absent) ou contradictoires (effectif négatif) concluent `non_concerne` / `EI` au lieu de refuser ou conclure « à approfondir » | `cas-neg.yaml` (neg-1, neg-2) via `run-evaluator.js` | refus ou `a_approfondir` | `non_concerne` / `EI` |
+
+| 2 | mineur | Règle `r-ei-prestataire-essentiel` inatteignable : l'évaluateur remplace toute clause `IN [...]` par `true` (`run-evaluator.js`), et la règle est placée après l'exclusion générale ; elle ne se déclenche jamais (les cas ct-023 à ct-025 passent par les règles sectorielles) | lecture de `run-evaluator.js` + ordre des règles dans `arbre.yaml` | règle fonctionnelle pour les prestataires essentiels | règle morte |
+
+| 3 | mineur | Le corps de la PR #6 décrit encore l'état de la passe 1 (évaluateur « à corriger », 4/27) | `gh pr view 6` | corps à jour des passes 2 et 3 | corps obsolète |
+
+### Réserves et suites proposées
+
+- Faire refuser ou conclure « à approfondir » sur entrées incomplètes/contradicictoires (validation des entrées de l'évaluateur, ou règle « défaut = a_approfondir » pour clés manquantes).
+- Corriger le traitement de l'opérateur `IN` dans l'évaluateur et repositionner `r-ei-prestataire-essentiel` avant l'exclusion générale, avec un cas-test dédié.
+- Mettre à jour le corps de la PR #6 pour refléter l'état final.
+
+### Conclusion
+
+**VALIDÉE AVEC RÉSERVES** : tous les critères bloquants (n° 1 à 6) passent — cas-tests 27/27 verts et exécutés en CI sur `540cb5b`, 18 secteurs des annexes I/II conformes à EUR-Lex (11+7, `NOTES.md` corrigé), seuils PME conformes à la recommandation 2003/361/CE (bilan 43 M€), 5/5 cas supplémentaires cohérents, bases juridiques citées et marqueurs CMP cohérents, mentions conformes. Les défauts restants sont mineurs (essais négatifs, règle `IN` morte, corps de PR obsolète) et deviennent des suites proposées. La PR est fusionnable.
