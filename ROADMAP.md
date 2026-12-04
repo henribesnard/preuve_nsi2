@@ -186,6 +186,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-04 18:38 | Développement | Mistral Vibe / POSTE | `489c9e7`, `e8d40c9`, `0e6cc18`, #10 | Terminée | Variante de test fictive recyf-2.5-test + table recyf-2.5↔recyf-2.5-test (renommage, fusion, scission, ajout, suppression) + script de couverture (`pnpm referentiel:couverture`) + NOTES ; validation verte (20 fichiers), 22 tests OK. Tables vers parcours ANSSI / Cyberdépart non produites : les 58 mesures du parcours ne sont pas en données (export authentifié non fourni depuis S-03), rien d'inventé. | [04-correspondances.md](rapports/04-correspondances.md) |
+| 1 | 2026-12-04 20:11 | Recette n° 1 | Mistral Vibe / POSTE | `0e6cc18`, #10 | en cours | Recette en cours sur le commit de tête 0e6cc18 : validation, tests, couverture et checklist spécifique déroulées. | [04-correspondances.recette.md](rapports/04-correspondances.recette.md) |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
