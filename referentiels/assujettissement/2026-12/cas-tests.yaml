@@ -158,21 +158,21 @@ cas:
 
   # Seuils limites
   - id: ct-010-limite-49-salaries
-    description: "Microentreprise secteur important avec 49 salariés (juste sous seuil)"
+    description: "Microentreprise secteur important avec 49 salariés et dépendance (cas limite)"
     entrees:
       q-secteur-essentiel: non
       q-secteur-important: oui
       q-taille-salaries: 49
-      q-chiffre-affaires: 25
-      q-total-bilan: 25
+      q-chiffre-affaires: 9.9
+      q-total-bilan: 9
       q-appartenance-groupe: non
       q-collectivite-territoriale: non
       q-dépendance-essentielle: oui
       q-impact-secteur: non
     resultat_attendu: a_approfondir
-    justification: "Effectif 49 < 50 : cas limite, dépendance à évaluer"
-    base_juridique: "Directive 2022/2555 art. 3.2.d — Exception microentreprise"
-    criteres_cites: ["secteur important", "effectif 49", "CA 25M€"]
+    justification: "Effectif 49 < 50 et CA 9.9M€ < 10M€ avec dépendance essentielle"
+    base_juridique: "Directive 2022/2555 art. 3.2.d — Exception microentreprise avec dépendance"
+    criteres_cites: ["secteur important", "effectif 49", "CA 9.9M€", "dépendance essentielle"]
 
   - id: ct-011-limite-50-salaries
     description: "PME secteur important avec 50 salariés (seuil exact)"

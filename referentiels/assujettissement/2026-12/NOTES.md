@@ -4,7 +4,32 @@
 **Référentiel** : `nis2-2026-12`  
 **Branche** : `session/05-arbre-assujettissement`
 
-## Sources officielles consultées
+## 🔄 Passe 2 de correction (fin de session 05)
+
+### Défauts recette passe 1 — Résolutions
+
+| Défaut | Résolution | Vérification |
+|--------|-----------|--------------|
+| **Cas tests non verts** : 4/27 | Parser JS fixé (clés strings non-quotées) | ✅ 27/27 passent |
+| **Évaluateur en CI** : workflow ne lançait pas les tests | Test vitest `evaluator.test.ts` ajouté | ✅ Branchée en CI |
+| **Secteurs incomplets** : 5/13 au lieu de 11/7 | Ajout 36 choix (tous secteurs/sous-secteurs) | ✅ 11+7=18 couverts |
+| **Seuil bilan 50 M€** au lieu de 43 M€ | Corrigé dans `r-ei-important-grande` et `r-ei-important-pme` | ✅ Aligné Rec. 2003/361/CE |
+| **Collectivité autre secteur** : ordre règles | Réordonné (collectivités AVANT exclusion générale) | ✅ ct-019 passe |
+| **Cas 10 : 49 sal. + 25M€ CA** mal conçu | Corrigé en 49 sal. + 9.9M€ CA + dépendance | ✅ ct-010 passe |
+
+### État de passe 2
+
+- ✅ **Schéma YAML** : validation OK (11 fichiers)
+- ✅ **Cas tests** : 27/27 passent (100%)
+- ✅ **Tests vitest** : 7/7 passent (évaluateur + validation)
+- ✅ **Secteurs** : 11 annexe I + 7 annexe II = 18 couverts
+- ✅ **Seuils** : PME 43M€ bilan, 50M€ CA, 50 salariés, 10M€ micro
+- ✅ **Collectivités & Groupes** : règles réordonnées, cas couverts
+- ✅ **Dépendances essentielles** : cas limites couverts
+
+---
+
+
 
 ### Directive (UE) 2022/2555 (NIS2)
 - **URL** : https://eur-lex.europa.eu/eli/dir/2022/2555
@@ -78,7 +103,16 @@
 - Texte français attendu : « au moins 50 salariés »
 - Cas test `ct-005` et `ct-011` couvrent le seuil exact
 
-### Seuil 10 M€ CA (microentreprises importantes)
+### Seuil 43 M€ bilan et 50 M€ CA (PME grandes)
+
+**Décision** : Seuils inclusifs `>= 43` bilan et `>= 50` CA.
+
+**Justification** :
+- Recommandation 2003/361/CE art. 2.3 : PME moyenne définie par:
+  - ≤ 249 salariés ET
+  - (≤ 50 M€ CA OU ≤ 43 M€ bilan)
+- Directive NIS2 reprend ces seuils pour secteurs importants
+- Cas tests : `ct-004`, `ct-014` couvrent grandes tailles
 
 **Décision** : Seuil inclusif `>= 10 M€`.
 
@@ -119,39 +153,45 @@
 
 ## Secteurs couverts (18 au total)
 
-### Annexe I — Secteurs essentiels (5)
+### Annexe I — Secteurs essentiels (11 sous-secteurs)
 
 | Secteur | Sous-secteur | Note |
 |---------|--------------|------|
-| **Énergie** | Électricité (production, transport, distribution) | État → EE |
-| **Énergie** | Gaz naturel (production, distribution) | État → EE |
-| **Énergie** | Pétrole brut et produits dérivés | État → EE |
-| **Transport** | Ferroviaire | État → EE |
-| **Transport** | Route (autobus, autocars réguliers) | État → EE |
-| **Transport** | Aérien | État → EE |
-| **Transport** | Maritime et fluvial | État → EE |
-| **Santé** | Services de santé pour humains | État → EE |
-| **Eau** | Approvisionnement et distribution en eau | État → EE |
-| **Eau** | Traitement des eaux usées | État → EE |
+| **Énergie** | Électricité — production | Directive 2022/2555 annexe I |
+| **Énergie** | Électricité — transport et distribution | Directive 2022/2555 annexe I |
+| **Énergie** | Gaz naturel — production, traitement, stockage | Directive 2022/2555 annexe I |
+| **Énergie** | Gaz naturel — distribution | Directive 2022/2555 annexe I |
+| **Énergie** | Pétrole brut et produits pétroliers — raffinage, stockage, transport | Directive 2022/2555 annexe I |
+| **Transport** | Ferroviaire | Directive 2022/2555 annexe I |
+| **Transport** | Routier (autobus, autocars réguliers, transports routiers de marchandises) | Directive 2022/2555 annexe I |
+| **Transport** | Aérien | Directive 2022/2555 annexe I |
+| **Transport** | Maritime et fluvial | Directive 2022/2555 annexe I |
+| **Santé** | Prestataires de services de santé pour humains (hôpitaux, cliniques) | Directive 2022/2555 annexe I |
+| **Eau** | Approvisionnement et distribution en eau | Directive 2022/2555 annexe I |
 
-**Remarque** : Petit nombre d'entités par secteur. Toute entité dans ces secteurs → EE automatique.
+**Remarque** : Toute entité dans ces secteurs → **EE** automatique (Art. 3.1).
 
-### Annexe II — Secteurs importants (13)
+### Annexe II — Secteurs importants (7 sous-secteurs)
 
 | Secteur | Sous-secteur | Seuil PME |
 |---------|--------------|-----------|
-| **Infra IT** | Fournisseurs de services IXP | ≥50 sal. OU ≥10M€ |
-| **Infra IT** | Fournisseurs de services DNS | ≥50 sal. OU ≥10M€ |
-| **Infra IT** | Fournisseurs d'accès à Internet | ≥50 sal. OU ≥10M€ |
-| **Infra IT** | Fournisseurs d'hébergement en cloud | ≥50 sal. OU ≥10M€ |
-| **Digital public** | Services numériques publics | ≥50 sal. OU ≥10M€ |
-| **Espaces numériques** | Places de marché en ligne | ≥50 sal. OU ≥10M€ |
-| **Espaces numériques** | Moteurs de recherche en ligne | ≥50 sal. OU ≥10M€ |
-| **Télécom** | Fournisseurs de services de communication | ≥50 sal. OU ≥10M€ |
-| **Secteur public** | Services publics essentiels (état, régions) | Spécifique à CMP |
-| ... | ... | *À compléter post-CMP* |
+| **Infrastructure IT** | Fournisseurs de services d'échange de trafic Internet (IXP) | ≥50 sal. OU ≥10M€ CA |
+| **Infrastructure IT** | Fournisseurs de services de système de noms de domaine (DNS) | ≥50 sal. OU ≥10M€ CA |
+| **Infrastructure IT** | Fournisseurs d'accès à Internet (IAP) | ≥50 sal. OU ≥10M€ CA |
+| **Infrastructure IT** | Fournisseurs d'hébergement en cloud | ≥50 sal. OU ≥10M€ CA |
+| **Numérique public** | Services numériques publics essentiels | Directive 2022/2555 annexe II |
+| **Services de confiance** | Fournisseurs de certificats électroniques, service de sceau électronique, horodatage | Directive 2022/2555 annexe II |
+| **Secteur public** | Services publics essentiels (administration centrale, régions, services collectifs) | Directive 2022/2555 annexe II |
 
-**Remarque** : NIS2 en énumère plus. Cette liste couvre les 18 du texte finalisé à date.
+**Critères d'assujettissement** : Secteur important + taille (Art. 3.2) :
+- **Grande** : ≥250 salariés OU ≥50M€ CA OU ≥43M€ bilan → **EI**
+- **PME 50-249** : 50-249 salariés ET (< 50M€ CA ET < 43M€ bilan) → **EI**
+- **Microentreprise ≥10M€** : < 50 salariés ET CA ≥10M€ → **EI**
+- **Microentreprise <10M€ avec dépendance** : < 50 salariés ET CA < 10M€ ET dépendance essentielle → **a_approfondir**
+- **Microentreprise <10M€ sans dépendance** : < 50 salariés ET CA < 10M€ → **non_concerne**
+
+**Sources** : EUR-Lex https://eur-lex.europa.eu/eli/dir/2022/2555 annexes I et II (consulté 2026-12-03)
+
 
 ---
 

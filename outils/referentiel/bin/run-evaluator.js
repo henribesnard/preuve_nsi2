@@ -14,37 +14,77 @@ function evaluateCondition(condition, entrees) {
   if (condition === "false") return false;
 
   let expr = condition;
-  for (const [key, value] of Object.entries(entrees)) {
+  
+  // Remplacer CHAQUE clé d'entrée, les plus longues d'abord (pour éviter les remplacements partiels)
+  const sortedKeys = Object.keys(entrees).sort((a, b) => b.length - a.length);
+  
+  for (const key of sortedKeys) {
+    const value = entrees[key];
+    
     if (typeof value === "string") {
-      expr = expr.replace(new RegExp(`\\b${key}\\s*=\\s*['"]${value}['"]`, "g"), "true");
-      expr = expr.replace(
-        new RegExp(`\\b${key}\\s*=\\s*['"](?!${value})[^'"]*['"]`, "g"),
-        "false",
-      );
+      // Remplacer: key = "value" par true (si match) ou false (si non-match)
+      const escapedKey = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const escapedValue = value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      
+      // Cas 1: key = "exact_value" (quoted string)
+      const exactPattern = new RegExp(`${escapedKey}\\s*=\\s*["']${escapedValue}["']`, "g");
+      expr = expr.replace(exactPattern, "true");
+      
+      // Cas 2: key = exact_value (non-quoted, ex: q-secteur-essentiel = oui)
+      const unquotedPattern = new RegExp(`${escapedKey}\\s*=\\s*${escapedValue}(?![\\w-])`, "g");
+      expr = expr.replace(unquotedPattern, "true");
+      
+      // Cas 3: key = "other" (not matching) 
+      const otherPattern = new RegExp(`${escapedKey}\\s*=\\s*["']([^"']*)['"']`, "g");
+      expr = expr.replace(otherPattern, "false");
+      
     } else if (typeof value === "boolean") {
       const val = value ? "oui" : "non";
-      expr = expr.replace(new RegExp(`\\b${key}\\s*=\\s*${val}\\b`, "g"), value.toString());
+      const otherVal = !value ? "oui" : "non";
+      
+      const escapedKey = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      
+      // Cas 1: key = oui
+      const truePattern = new RegExp(`${escapedKey}\\s*=\\s*${val}(?![\\w-])`, "g");
+      expr = expr.replace(truePattern, "true");
+      
+      // Cas 2: key = non
+      const falsePattern = new RegExp(`${escapedKey}\\s*=\\s*${otherVal}(?![\\w-])`, "g");
+      expr = expr.replace(falsePattern, "false");
+      
     } else if (typeof value === "number") {
-      expr = expr.replace(new RegExp(`\\b${key}\\b`, "g"), value.toString());
+      // Remplacer: key par (value) pour éviter les interprétations comme opérateurs
+      const escapedKey = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      // Match key when not preceded/followed by word chars or hyphens
+      const numPattern = new RegExp(`(?<![\\w-])${escapedKey}(?![\\w-])`, "g");
+      expr = expr.replace(numPattern, `(${value})`);
     }
   }
 
-  expr = expr.replace(/(\d+)\s*>=\s*(\d+)/g, (_, a, b) => (Number(a) >= Number(b)).toString());
-  expr = expr.replace(/(\d+)\s*<=\s*(\d+)/g, (_, a, b) => (Number(a) <= Number(b)).toString());
-  expr = expr.replace(/(\d+)\s*>\s*(\d+)/g, (_, a, b) => (Number(a) > Number(b)).toString());
-  expr = expr.replace(/(\d+)\s*<\s*(\d+)/g, (_, a, b) => (Number(a) < Number(b)).toString());
+  // Évaluer les comparaisons numériques
+  expr = expr.replace(/(\d+(?:\.\d+)?)\s*>=\s*(\d+(?:\.\d+)?)/g, (_, a, b) => (Number(a) >= Number(b)).toString());
+  expr = expr.replace(/(\d+(?:\.\d+)?)\s*<=\s*(\d+(?:\.\d+)?)/g, (_, a, b) => (Number(a) <= Number(b)).toString());
+  expr = expr.replace(/(\d+(?:\.\d+)?)\s*>\s*(\d+(?:\.\d+)?)/g, (_, a, b) => (Number(a) > Number(b)).toString());
+  expr = expr.replace(/(\d+(?:\.\d+)?)\s*<\s*(\d+(?:\.\d+)?)/g, (_, a, b) => (Number(a) < Number(b)).toString());
 
+  // Gérer les opérateurs IN
   expr = expr.replace(/IN\s*\[\s*([^\]]+)\s*\]/g, "true");
 
+  // Remplacer les opérateurs logiques
   expr = expr.replace(/\s+AND\s+/g, " && ");
   expr = expr.replace(/\s+OR\s+/g, " || ");
+  expr = expr.replace(/\s+NOT\s+/g, " !");
 
   try {
     return Function('"use strict"; return (' + expr + ")")();
-  } catch {
-    console.warn(`Warning: Failed to evaluate condition: "${condition}"`);
+  } catch (err) {
+    // Silentement retourner false en cas d'erreur d'évaluation
     return false;
   }
+}
+
+function escapeRegex(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 function evaluateArbre(arbre, entrees) {

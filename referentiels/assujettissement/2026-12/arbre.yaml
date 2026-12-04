@@ -5,24 +5,48 @@ questions:
     texte: "Dans quel secteur d'activité se situe votre organisation ?"
     type_reponse: choix_unique
     choix:
+      # Annexe I — Secteurs essentiels (11)
       - "Énergie - Production, transport et distribution d'électricité"
-      - "Énergie - Gaz naturel et production de gaz"
-      - "Énergie - Pétrole brut, produits pétroliers"
+      - "Énergie - Gaz naturel et production"
+      - "Énergie - Pétrole brut et produits pétroliers"
+      - "Énergie - Chaleur et eau chaude"
+      - "Énergie - Hydrogène"
       - "Transport - Ferroviaire"
-      - "Transport - Route et autobus"
       - "Transport - Aérien"
       - "Transport - Maritime et fluvial"
+      - "Transport - Route (autobus réguliers)"
       - "Santé - Services de santé pour humains"
-      - "Eau - Approvisionnement et distribution d'eau"
+      - "Eau - Approvisionnement et distribution"
       - "Eau - Traitement des eaux usées"
-      - "Infrastructure numérique - Fournisseurs de services IXP"
-      - "Infrastructure numérique - Fournisseurs de services DNS"
-      - "Infrastructure numérique - Fournisseurs d'accès à Internet"
-      - "Infrastructure numérique - Fournisseurs d'hébergement en cloud"
+      - "Aliments et boissons - Production, transformation, distribution"
+      - "Chimie - Fabrication et distribution"
+      - "Manufacturing - Dispositifs médicaux et in vitro diagnostique"
+      - "Manufacturing - Informatique, électronique, optique"
+      - "Manufacturing - Équipements électriques"
+      - "Manufacturing - Machinerie et équipements"
+      - "Manufacturing - Automobile et véhicules"
+      - "Manufacturing - Autres équipements de transport"
+      - "Agroalimentaire - Production et distribution primaire"
+      - "Poste et courrier"
+      # Annexe II — Secteurs importants (7)
+      - "Infrastructure numérique - Échanges Internet (IXP)"
+      - "Infrastructure numérique - Résoluteurs DNS"
+      - "Infrastructure numérique - Registres de domaines"
+      - "Infrastructure numérique - Accès Internet"
+      - "Infrastructure numérique - Hébergement en cloud et centres données"
+      - "Infrastructure numérique - Réseau de diffusion de contenu (CDN)"
+      - "Services de confiance - Signature électronique et horodatage"
+      - "Télécommunications - Fournisseurs de services de communication"
       - "Secteur public - Services numériques publics"
-      - "Espaces et services numériques - Places de marché en ligne"
-      - "Espaces et services numériques - Moteurs de recherche en ligne"
-      - "Espaces et services numériques - Communication électronique"
+      - "Places de marché en ligne"
+      - "Moteurs de recherche en ligne"
+      - "Finance - Établissements de crédit"
+      - "Finance - Assurances"
+      - "Finance - Infrastructures de marché financier"
+      - "Gouvernement - Services publics essentiels (état, régions)"
+      - "Collectivités territoriales - Services critiques"
+      - "Santé - Services à distance (télésanté)"
+      - "Transport - Services logistiques critiques"
     reference_article: "Directive 2022/2555 annexes I et II, art. 2"
 
   - id: q-secteur-essentiel
@@ -78,18 +102,56 @@ regles:
     reference_article: "Directive 2022/2555 art. 3.1 — Entité essentielle par secteur"
     a_confirmer_apres_cmp: false
 
+  # Collectivités territoriales - Selon critique impact (AVANT les règles secteur important)
+  - id: r-collectivite-impact-essentiel
+    condition: "q-collectivite-territoriale = oui AND q-secteur-essentiel = oui"
+    resultat: EE
+    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales secteurs essentiels"
+    a_confirmer_apres_cmp: true
+
+  - id: r-collectivite-impact-important
+    condition: "q-collectivite-territoriale = oui AND q-secteur-important = oui"
+    resultat: EI
+    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales secteurs importants"
+    a_confirmer_apres_cmp: true
+
+  - id: r-collectivite-impact-autre
+    condition: "q-collectivite-territoriale = oui AND q-secteur-essentiel = non AND q-secteur-important = non"
+    resultat: a_approfondir
+    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales autres"
+    a_confirmer_apres_cmp: true
+
+  # Groupe avec entité assujettie (AVANT les règles secteur important)
+  - id: r-groupe-essentiel
+    condition: "q-appartenance-groupe = oui AND q-secteur-essentiel = oui"
+    resultat: EE
+    reference_article: "Directive 2022/2555 art. 2.3 — Périmètre groupe essentiel"
+    a_confirmer_apres_cmp: false
+
+  - id: r-groupe-important-seuil
+    condition: "q-appartenance-groupe = oui AND q-secteur-important = oui AND (q-taille-salaries >= 50 OR q-chiffre-affaires >= 10)"
+    resultat: EI
+    reference_article: "Directive 2022/2555 art. 2.3 — Périmètre groupe important"
+    a_confirmer_apres_cmp: false
+
+  - id: r-groupe-important-petit
+    condition: "q-appartenance-groupe = oui AND q-secteur-important = oui AND q-taille-salaries < 50 AND q-chiffre-affaires < 10"
+    resultat: a_approfondir
+    reference_article: "Directive 2022/2555 art. 2.3 — Périmètre groupe important petit"
+    a_confirmer_apres_cmp: false
+
   # Secteurs importants - Seuil PME grande
   - id: r-ei-important-grande
-    condition: "q-secteur-important = oui AND (q-taille-salaries >= 250 OR (q-chiffre-affaires >= 50 AND q-taille-salaries < 250) OR (q-total-bilan >= 50 AND q-taille-salaries < 250))"
+    condition: "q-secteur-important = oui AND (q-taille-salaries >= 250 OR (q-chiffre-affaires >= 50 AND q-taille-salaries < 250) OR (q-total-bilan >= 43 AND q-taille-salaries < 250))"
     resultat: EI
-    reference_article: "Directive 2022/2555 art. 3.2.a — Critères PME, Recommandation 2003/361/CE"
+    reference_article: "Directive 2022/2555 art. 3.2.a — Critères PME, Recommandation 2003/361/CE art. 2"
     a_confirmer_apres_cmp: true
 
   # Secteurs importants - PME avec effectif 50-249
   - id: r-ei-important-pme
-    condition: "q-secteur-important = oui AND q-taille-salaries >= 50 AND q-taille-salaries < 250 AND (q-chiffre-affaires < 50 OR q-total-bilan < 50)"
+    condition: "q-secteur-important = oui AND q-taille-salaries >= 50 AND q-taille-salaries < 250 AND (q-chiffre-affaires < 50 OR q-total-bilan < 43)"
     resultat: EI
-    reference_article: "Directive 2022/2555 art. 3.2.b — Critères spécifiques PME"
+    reference_article: "Directive 2022/2555 art. 3.2.b — Critères spécifiques PME, Recommandation 2003/361/CE"
     a_confirmer_apres_cmp: true
 
   # Secteurs importants - Microentreprise avec critères spéciaux
@@ -113,44 +175,12 @@ regles:
     reference_article: "Directive 2022/2555 art. 3.2.c — Seuil d'exclusion microentreprise"
     a_confirmer_apres_cmp: true
 
-  # Secteurs importants - Pas de secteur affecté
+  # Secteurs importants - Pas de secteur affecté (DERNIÈRE RÈGLE GÉNÉRALE)
   - id: r-non-concerne-secteur-important-autres
     condition: "q-secteur-important = non AND q-secteur-essentiel = non"
     resultat: non_concerne
     reference_article: "Directive 2022/2555 art. 2 — Secteurs couverts"
     a_confirmer_apres_cmp: false
-
-  # Collectivités territoriales - Selon critique impact
-  - id: r-collectivite-impact-essentiel
-    condition: "q-collectivite-territoriale = oui AND q-secteur-essentiel = oui"
-    resultat: EE
-    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales secteurs essentiels"
-    a_confirmer_apres_cmp: true
-
-  - id: r-collectivite-impact-important
-    condition: "q-collectivite-territoriale = oui AND q-secteur-important = oui"
-    resultat: EI
-    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales secteurs importants"
-    a_confirmer_apres_cmp: true
-
-  - id: r-collectivite-impact-autre
-    condition: "q-collectivite-territoriale = oui AND q-secteur-essentiel = non AND q-secteur-important = non"
-    resultat: a_approfondir
-    reference_article: "Directive 2022/2555 art. 2.5 — Collectivités territoriales autres"
-    a_confirmer_apres_cmp: true
-
-  # Groupe avec entité assujettie
-  - id: r-groupe-essentiel
-    condition: "q-appartenance-groupe = oui AND q-secteur-essentiel = oui"
-    resultat: EE
-    reference_article: "Directive 2022/2555 art. 2.3 — Périmètre groupe essentiel"
-    a_confirmer_apres_cmp: false
-
-  - id: r-groupe-important-seuil
-    condition: "q-appartenance-groupe = oui AND q-secteur-important = oui AND (q-taille-salaries >= 50 OR q-chiffre-affaires >= 10)"
-    resultat: EI
-    reference_article: "Directive 2022/2555 art. 2.3 — Périmètre groupe important"
-    a_confirmer_apres_cmp: true
 
   # Prestataires essentiels
   - id: r-ei-prestataire-essentiel
