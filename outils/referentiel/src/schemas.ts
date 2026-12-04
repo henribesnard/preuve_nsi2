@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -27,5 +27,15 @@ export function detecterType(nomFichier: string): TypeSchema | null {
   if (nomFichier.startsWith("correspondances")) return "correspondances";
   if (nomFichier === "assujettissement.yaml") return "assujettissement";
   if (nomFichier === "modele.yaml") return "modele";
+  return null;
+}
+
+/** Détecte le type d'après le chemin relatif : un YAML placé dans un dossier « correspondances » est une table de correspondances, même sans préfixe « correspondances- » dans son nom. */
+export function detecterTypeFichier(cheminRelatif: string): TypeSchema | null {
+  const parNom = detecterType(basename(cheminRelatif));
+  if (parNom) return parNom;
+  const segments = cheminRelatif.split(/[\\/]/);
+  segments.pop();
+  if (segments.includes("correspondances")) return "correspondances";
   return null;
 }

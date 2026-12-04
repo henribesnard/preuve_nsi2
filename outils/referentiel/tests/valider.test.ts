@@ -47,4 +47,12 @@ describe("valider", () => {
     const msgReq = erreurs.find((e) => e.message.includes("required"));
     expect(msgReq).toBeDefined();
   });
+
+  it("détecte une correspondance dans un dossier « correspondances » même sans préfixe dans le nom", async () => {
+    const { erreurs } = await valider(join(fixturesDir, "correspondance-dossier"));
+    expect(erreurs.length).toBeGreaterThan(0);
+    const msgCorr = erreurs.find((e) => e.message.includes("inexistante"));
+    expect(msgCorr).toBeDefined();
+    expect(msgCorr!.message).toContain("test-dossier:obj-99:m-99");
+  });
 });

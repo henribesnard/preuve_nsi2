@@ -5,6 +5,7 @@
   "scripts": {
     "referentiel:valider": "pnpm --filter @preuve-nis2/referentiel run valider",
     "referentiel:exporter": "pnpm --filter @preuve-nis2/referentiel run exporter",
+    "referentiel:couverture": "pnpm --filter @preuve-nis2/referentiel run couverture",
     "test": "pnpm --filter @preuve-nis2/referentiel run test"
   },
   "engines": {
