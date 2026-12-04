@@ -1,0 +1,106 @@
+referentiel_id: nis2-2026-12
+
+mentions_intro: |
+  Auto-évaluation fondée sur des critères publics (Directive UE 2022/2555).
+  Information fournie à titre informatif, pas un avis juridique.
+
+mentions_disclaimer: |
+  Cette auto-évaluation repose sur les informations publiques de la directive NIS2 
+  et les critères objectifs (secteur, taille, chiffre d'affaires). Elle n'engage pas 
+  la responsabilité de l'État français ni celle de tout tiers et ne peut en aucun cas 
+  remplacer une consultation juridique.
+
+mentions_resultat_ee: |
+  Votre organisation est probablement une **Entité Essentielle** au sens de la directive NIS2.
+  
+  Vous êtes soumis à des obligations renforcées :
+  - Mise en place d'une gouvernance de cybersécurité
+  - Gestion des risques selon les normes ISO 27001-27002
+  - Continuité de service
+  - Signalement des incidents (< 72h à l'ANSSI)
+  - Audit annuel indépendant
+  
+  Pour vérifier et déclarer votre statut : https://www.messervicescyber.gouv.fr
+
+mentions_resultat_ei: |
+  Votre organisation est probablement une **Entité Importante** au sens de la directive NIS2.
+  
+  Vous êtes soumis à des obligations adaptées :
+  - Politiques de cybersécurité
+  - Gestion des risques de base
+  - Signalement des incidents (< 72h à l'ANSSI)
+  - Évaluation interne (pas audit obligatoire)
+  
+  Pour vérifier et déclarer votre statut : https://www.messervicescyber.gouv.fr
+
+mentions_resultat_non_concerne: |
+  Votre organisation n'est **probablement pas assujettie** à la directive NIS2.
+  
+  Cependant, vous pouvez volontairement mettre en place des mesures de cybersécurité.
+  
+  Consultez la directive complète pour connaître les exceptions et cas particuliers.
+
+mentions_resultat_a_approfondir: |
+  Votre situation présente des **éléments qui nécessitent une évaluation approfondie**.
+  
+  Des critères spécifiques (dépendance à des prestataires essentiels, appartenance à un groupe, 
+  collectivité avec mission d'intérêt public) peuvent modifier le résultat.
+  
+  **Nous vous recommandons** de consulter un conseil juridique spécialisé en droit des 
+  télécommunications ou cybersécurité pour confirmer votre statut.
+  
+  Vous pouvez aussi contacter directement :
+  - L'ANSSI : https://www.anssi.gouv.fr (guichet NIS2)
+  - MesServicesCyber : https://www.messervicescyber.gouv.fr (pré-enregistrement)
+
+mentions_sources_recommandees: |
+  Sources officielles à consulter :
+  
+  - **Directive (UE) 2022/2555 (NIS2)** : https://eur-lex.europa.eu/eli/dir/2022/2555
+    - Annexe I : secteurs essentiels
+    - Annexe II : secteurs importants
+    - Articles 2 et 3 : définitions et critères
+  
+  - **Recommandation 2003/361/CE (PME)** : https://eur-lex.europa.eu/eli/rec/2003/361
+    - Seuils d'effectif, CA et bilan
+  
+  - **Loi Résilience française** : https://www.assemblee-nationale.fr
+    - Texte voté le 17 novembre 2026 (en attente CMP)
+    - § « Cadre réglementaire », module 1
+
+mentions_contact_anssi: |
+  Contacter l'ANSSI pour clarifier votre assujettissement :
+  
+  - Site : https://www.anssi.gouv.fr
+  - Rubrique NIS2 : Guidance spécifique secteurs
+  - Courrier : ANSSI/[service juridique]
+  - Horaires : jours ouvrables, 09h-17h
+
+mentions_next_steps_ee: |
+  Prochaines étapes pour une Entité Essentielle :
+  
+  1. Déclarer auprès de l'ANSSI (via le guichet NIS2)
+  2. S'enregistrer sur MesServicesCyber : https://www.messervicescyber.gouv.fr
+  3. Désigner un responsable de cybersécurité ou un CISO
+  4. Évaluer les risques selon ISO 27001-27002
+  5. Mettre en place un plan de continuité de service
+  6. Paramétrer le signalement d'incidents (< 72h)
+
+mentions_next_steps_ei: |
+  Prochaines étapes pour une Entité Importante :
+  
+  1. Vérifier l'assujettissement auprès de votre autorité de tutelle
+  2. S'enregistrer sur MesServicesCyber : https://www.messervicescyber.gouv.fr
+  3. Nommer un interlocuteur cybersécurité
+  4. Évaluer les risques clés
+  5. Établir une politique de cybersécurité
+  6. Mettre en place le signalement d'incidents (< 72h)
+
+mentions_legal_reference: |
+  Cadre légal :
+  
+  - **Loi Informatique et Libertés (Loi du 6 janvier 1978)** art. L71 sq.
+    Interdit l'aide ou la consultation juridique sans licence d'avocat.
+  
+  Cette auto-évaluation fournit une **information factuelle**, pas un avis légal.
+  Tout doute ou situation complexe → consultation obligatoire d'un professionnel.

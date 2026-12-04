@@ -1,0 +1,206 @@
+referentiel_id: nis2-2026-12
+
+donnees_a_preparer:
+  # Données d'identification
+  - id: donnee-001
+    nom: "Raison sociale et acronyme officiel"
+    description: "Nom légal de l'organisation tel qu'enregistré auprès des autorités"
+    source: "Registre du commerce, kbis, Siret"
+    confidentialite: "publique"
+    statut_verification: "publique"
+    
+  - id: donnee-002
+    nom: "SIRET / SIREN"
+    description: "Identifiant INSEE de l'entité et du groupe"
+    source: "INSEE, https://www.insee.fr"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-003
+    nom: "Forme juridique"
+    description: "SA, SARL, Collectivité, Établissement public, etc."
+    source: "Registre du commerce ou statuts"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-004
+    nom: "Siège social et adresse géographique"
+    description: "Localisation de l'entité et implantations significatives en France/UE"
+    source: "Siège social déclaré"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  # Données de taille et financières
+  - id: donnee-005
+    nom: "Effectif total (nombre de salariés ETP)"
+    description: "Inclut les CDI, CDD, apprentis, contrats aidés. Pour groupe : effectif consolidé"
+    source: "Paie, comptes annuels, rapport annuel"
+    confidentialite: "semi-publique"
+    statut_verification: "semi-publique"
+    
+  - id: donnee-006
+    nom: "Chiffre d'affaires annuel (M€)"
+    description: "Exercice clos. Pour groupe : CA consolidé de la dernière année complète"
+    source: "Comptes annuels déposés (INPI, Bodacc)"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-007
+    nom: "Total du bilan (M€)"
+    description: "Actif total. Pour groupe : bilan consolidé"
+    source: "Comptes annuels déposés"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-008
+    nom: "Classification PME / ETI / Grand groupe"
+    description: "Selon Recommandation 2003/361/CE (< 250 sal. OU < 50M€ CA/bilan = PME)"
+    source: "Auto-calcul d'après données 005-007"
+    confidentialite: "dérivée"
+    statut_verification: "publique"
+
+  # Données sectorielles
+  - id: donnee-009
+    nom: "Secteur d'activité principal (NACE/NAF)"
+    description: "Code NAF 5 chiffres. Doit correspondre à un secteur annexe I ou II"
+    source: "INSEE, registre commerce, TPE"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-010
+    nom: "Secteur essentiel (annexe I) ou important (annexe II)"
+    description: "Résultat de la classification initiale : OUI/NON"
+    source: "Directive 2022/2555 annexes I et II"
+    confidentialite: "dérivée"
+    statut_verification: "publique"
+
+  - id: donnee-011
+    nom: "Sous-secteur ou marché détaillé"
+    description: "Ex. « électricité distribution », « eau potable », « DNS », « santé »"
+    source: "Autoclassification"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  # Données de gouvernance et structure
+  - id: donnee-012
+    nom: "Responsable de cybersécurité ou CISO"
+    description: "Nom, titre, email de la personne responsable NIS2"
+    source: "Désignation interne"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  - id: donnee-013
+    nom: "Responsable légal / Représentant légal"
+    description: "Président, Directeur Général, ou équivalent"
+    source: "Actes constitutifs"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  - id: donnee-014
+    nom: "Affiliations : groupe, holding, maison-mère"
+    description: "Structure groupe consolidée. Autres entités du groupe assujettie ?"
+    source: "Organigramme, registre commerce"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  - id: donnee-015
+    nom: "Collectivité territoriale ou administration publique ?"
+    description: "État, Région, Département, Commune, établissement public, etc."
+    source: "Statut légal"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  # Données de risque et dépendances
+  - id: donnee-016
+    nom: "Dépendance à des prestataires essentiels"
+    description: "IXP, DNS, IAP, hébergement cloud, services numériques critiques"
+    source: "Audit de dépendances, documentation contractuelle"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  - id: donnee-017
+    nom: "Impact sur secteurs essentiels/importants"
+    description: "Fournisseur de prestataire essentiel ? Fournisseur critique ?"
+    source: "Analyse de criticité"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  - id: donnee-018
+    nom: "Services critiques fournis"
+    description: "Services dont l'indisponibilité impact la société (eau, électricité, santé, etc.)"
+    source: "Description métier"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  # Données réglementaires
+  - id: donnee-019
+    nom: "Autorité de tutelle ou régulateur"
+    description: "ANSSI, préfecture, ART (pour télécom), HAS (santé), etc."
+    source: "Loi NIS2 et lois sectorielles"
+    confidentialite: "publique"
+    statut_verification: "publique"
+
+  - id: donnee-020
+    nom: "Statut NIS2 autodéterminé (EE / EI / non concerné / à approfondir)"
+    description: "Résultat de cette auto-évaluation"
+    source: "Arbre d'assujettissement"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  - id: donnee-021
+    nom: "Date de dernière évaluation NIS2"
+    description: "Date de cette auto-évaluation (JJ/MM/AAAA)"
+    source: "Horodatage"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  # Données de conformité existante
+  - id: donnee-022
+    nom: "Certifications en place (ISO 27001, etc.)"
+    description: "Périmètre et date de validité des certifications"
+    source: "Certificats officiels"
+    confidentialite: "semi-publique"
+    statut_verification: "publique"
+
+  - id: donnee-023
+    nom: "Responsable DPO / Délégué à la Protection des Données"
+    description: "Contact pour RGPD (utile pour NIS2 aussi)"
+    source: "Désignation interne"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  - id: donnee-024
+    nom: "Plan de continuité de service (PCS) existant ?"
+    description: "Oui/Non, date de mise à jour"
+    source: "Politiques internes"
+    confidentialite: "semi-privée"
+    statut_verification: "non_verifie"
+
+  # Données de preuve
+  - id: donnee-025
+    nom: "Justificatifs de taille et classification"
+    description: "Derniers comptes annuels (< 18 mois), certifications, rapports d'audit"
+    source: "Documents légaux et comptables"
+    confidentialite: "restreinte"
+    statut_verification: "semi-publique"
+
+notes_saisie: |
+  Conseils de préparation des données :
+  
+  1. **Données publiques** : SIRET, forme juridique, siège, NAF — obtenir de INSEE / Bodacc
+  2. **Comptes annuels** : Télécharger depuis https://www.inpi.fr ou https://www.societe.com
+  3. **Effectif** : Vérifier paie et déclarations sociales (DSN, Urssaf)
+  4. **Groupe** : Préparer organigramme consolid, lister toutes filiales/holdings
+  5. **Secteur** : S'assurer du NAF et de l'annexe I/II correspondante
+  6. **Dépendances** : Lister tous les prestataires critiques (cloud, DNS, etc.)
+  
+  → À jour = gain de temps lors du pré-enregistrement sur MesServicesCyber
+
+calendrier_preregistrement: |
+  Calendrier de pré-enregistrement MesServicesCyber (estime) :
+  
+  - **Q4 2026** : Ouverture du guichet (prévisionnel)
+  - **Jusqu'à octobre 2027** : Pré-enregistrement (délai de grâce)
+  - **Après 1er novembre 2027** : Plein régime pour EE et EI
+  
+  Préparer tôt = éviter la congestion de dernière minute.
