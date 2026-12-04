@@ -186,6 +186,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | 1 | 2026-12-04 05:52 | Recette n° 1 | Mistral Vibe / POSTE | `901b020`, #6 | REFUSÉE | Cas-tests 4/27 et non exécutés en CI ; 18 secteurs d'annexes I/II non conformes (11+7 EUR-Lex) ; seuil bilan PME 50 M€ au lieu de 43 M€ ; 4/5 cas supplémentaires échouent. | [05-arbre-assujettissement.recette.md](rapports/05-arbre-assujettissement.recette.md) |
 | 2 | 2026-12-05 07:15 | Correction n° 1 | Copilot SDK / POSTE | `f17c937`, #6 | Terminée | Parser JS réécrire (clés string non-quotées) ; ajout test vitest evaluator.test.ts (27/27 en CI) ; secteurs augmentés 36 choix (11+7 conformes EUR-Lex) ; seuil bilan 50→43 M€ ; réordonnage règles ; cas ct-010 et ct-019 fixés. | [05-arbre-assujettissement.md](rapports/05-arbre-assujettissement.md) |
 | 2 | 2026-12-05 07:20 | Recette n° 2 | Copilot SDK / POSTE | `07e17e8`, #6 | À APPROUVER | Tous défauts bloquants résolus : 27/27 cas tests verts, 7/7 vitest passés, secteurs 11+7 EUR-Lex, seuils 43 M€ PME. | [05-arbre-assujettissement-passe-2.md](rapports/05-arbre-assujettissement-passe-2.md) |
+| 2 | 2026-12-04 06:31 | Recette n° 2 | Mistral Vibe / POSTE | `07e17e8`, #6 | en cours | Recette indépendante de la passe 2 (correction n° 1) : rejouage complet de la checklist commune et de la checklist spécifique. | [05-arbre-assujettissement.recette.md](rapports/05-arbre-assujettissement.recette.md) |
 
 
 ### S-06 — Modèles documentaires
