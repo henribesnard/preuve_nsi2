@@ -1,0 +1,77 @@
+id: incident-notification-72h
+nom: Notification incident (72 heures)
+description: Brouillon de notification complète à transmettre au CSIRT/ANSSI dans les 72 heures
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant unique de l'incident
+    type: texte
+    obligatoire: true
+  - nom: date_detection
+    description: Date et heure de détection de l'incident (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: date_notification
+    description: Date et heure de transmission de cette notification (ISO 8601)
+    type: date
+    obligatoire: true
+  - nom: entite_nom
+    description: Nom légal de l'entité
+    type: texte
+    obligatoire: true
+  - nom: entite_siret
+    description: SIRET ou SIREN de l'entité
+    type: texte
+    obligatoire: false
+  - nom: contact_responsable
+    description: Responsable de la sécurité ou point de contact
+    type: texte
+    obligatoire: true
+  - nom: contact_email
+    description: Email du responsable
+    type: texte
+    obligatoire: true
+  - nom: contact_telephone
+    description: Téléphone du responsable
+    type: texte
+    obligatoire: false
+  - nom: mise_a_jour_alerte
+    description: "Mise à jour de l'alerte 24h : changements de nature, impact ou statut"
+    type: texte
+    obligatoire: true
+  - nom: nature_confirmee
+    description: "Nature confirmée de l'incident : malveillante / accidentelle / autre"
+    type: texte
+    obligatoire: true
+  - nom: vecteur_initial
+    description: Vecteur initial d'accès si identifié
+    type: texte
+    obligatoire: false
+  - nom: evaluation_severite
+    description: "Évaluation de la sévérité : critique / majeure / mineure"
+    type: texte
+    obligatoire: true
+  - nom: systemes_affectes_complets
+    description: Liste complète des systèmes d'information affectés
+    type: texte
+    obligatoire: true
+  - nom: utilisateurs_confirme
+    description: Nombre confirmé d'utilisateurs affectés
+    type: nombre
+    obligatoire: false
+  - nom: donnees_affectees
+    description: Types de données affectées (données personnelles, données métier, propriété industrielle…)
+    type: texte
+    obligatoire: true
+  - nom: impact_transfrontalier_evalue
+    description: "Évaluation du caractère transfrontalier (oui/non/probable) et justification (art. 23 §4(4)(a))"
+    type: texte
+    obligatoire: true
+  - nom: indicateurs_compromission
+    description: "Indicateurs de compromission (IoC) : adresses IP, domaines, hashs de malware, etc."
+    type: texte
+    obligatoire: false
+  - nom: sources_art23
+    description: "Sources réglementaires appliquées : Art. 23 de la directive 2022/2555"
+    type: texte
+    obligatoire: false

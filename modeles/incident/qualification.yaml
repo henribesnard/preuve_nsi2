@@ -1,0 +1,89 @@
+id: incident-qualification
+nom: Questions de qualification d'incident important
+description: Questions et critères pour déterminer si un incident est important selon la directive NIS2 art. 23 et le règlement 2024/2690
+version: "1.0"
+variables:
+  - nom: id_incident
+    description: Identifiant de l'incident à qualifier
+    type: texte
+    obligatoire: true
+  - nom: date_qualif
+    description: Date et heure de qualification
+    type: date
+    obligatoire: true
+  - nom: qualifiant_nom
+    description: Nom du qualifiant (responsable de la qualification)
+    type: texte
+    obligatoire: true
+  - nom: score_importance
+    description: "Score d'importance calculé (0-100)"
+    type: nombre
+    obligatoire: false
+  - nom: verdict_important
+    description: "Verdict final : oui / non / indéterminé"
+    type: texte
+    obligatoire: true
+  - nom: justification_verdict
+    description: Verdict final avec justification
+    type: texte
+    obligatoire: true
+  - nom: critique_1_impact_operationnel
+    description: "CRITÈRE GÉNÉRAL (Art. 23 §3) : L'incident a-t-il un impact significatif sur la provision de services ? (oui/non/partiel)"
+    type: texte
+    obligatoire: false
+  - nom: critique_1_description
+    description: "Détail du critère 1 : Description de l'impact opérationnel"
+    type: texte
+    obligatoire: false
+  - nom: critique_2_perte_financiere
+    description: "CRITÈRE NIS2/2024/2690 (Art. 3(1)(a)) : Perte financière directe > 500 000 EUR ou > 5% du CA annuel ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_2_montant
+    description: "Montant de la perte financière (EUR) ou % du CA affecté"
+    type: nombre
+    obligatoire: false
+  - nom: critique_3_utilisateurs_affectes
+    description: "CRITÈRE NIS2/2024/2690 (Art. 14 & 10) : Plus de 1% des utilisateurs en UE ou plus de 200 000 utilisateurs affectés ? (nombre)"
+    type: nombre
+    obligatoire: false
+  - nom: critique_4_acces_non_autorise
+    description: "CRITÈRE FOURNISSEURS (2024/2690 III.a) : Accès non autorisé malveillant aux réseaux/SI susceptible de causer perturbation grave ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_5_perte_donnees
+    description: "CRITÈRE FOURNISSEURS (2024/2690 III.b) : Perte accidentelle ou malveillante de données critiques ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_6_disruption_service
+    description: "CRITÈRE FOURNISSEURS (2024/2690) : Indisponibilité service > 30 min (DNS), > 1 h (MSP/MSSP services numériques) ou > 1 h/semaine (services de confiance) ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_7_prepositionning
+    description: "CRITÈRE FOURNISSEURS (2024/2690) : Pré-positionnement d'acteur malveillant pour une future perturbation ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_8_incidents_recurrents
+    description: "CRITÈRE FOURNISSEURS (2024/2690) : Incidents récurrents (2+ en 6 mois) avec même cause apparente ? (oui/non)"
+    type: texte
+    obligatoire: false
+  - nom: critique_8_nombre
+    description: "Nombre d'incidents récurrents observés"
+    type: nombre
+    obligatoire: false
+  - nom: critique_9_soupcon_malveillance
+    description: "L'incident est-il suspecté d'être malveillant ? (oui/non/en evaluation)"
+    type: texte
+    obligatoire: false
+  - nom: critique_10_impact_transfrontalier
+    description: "Impact transfrontalier possible ? (oui/non/en evaluation)"
+    type: texte
+    obligatoire: false
+  - nom: evolutions_prevues
+    description: Évolutions prévues du verdict (si indéterminé)
+    type: texte
+    obligatoire: false
+  - nom: sources_criteres
+    description: "Sources réglementaires appliquées : Art. 23 de la directive 2022/2555, Règlement 2024/2690, annexe I"
+    type: texte
+    obligatoire: false
