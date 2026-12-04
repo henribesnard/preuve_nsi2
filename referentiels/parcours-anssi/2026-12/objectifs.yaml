@@ -1,0 +1,44 @@
+referentiel_id: parcours-anssi-2026-12
+objectifs:
+  - id: "parcours-anssi-2026-12:module-01"
+    numero: 1
+    titre: "Protection contre la perte de maîtrise"
+    resume: "Mesures pour maintenir le contrôle de vos systèmes et données."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 1"
+    mesures: []
+  - id: "parcours-anssi-2026-12:module-02"
+    numero: 2
+    titre: "Protection contre l'exposition"
+    resume: "Mesures pour limiter l'exposition de vos données et systèmes."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 2"
+    mesures: []
+  - id: "parcours-anssi-2026-12:module-03"
+    numero: 3
+    titre: "Protection contre les failles exploitées"
+    resume: "Mesures pour corriger les failles et vulnérabilités de vos systèmes."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 3"
+    mesures: []
+  - id: "parcours-anssi-2026-12:module-04"
+    numero: 4
+    titre: "Protection contre l'usurpation d'identité"
+    resume: "Mesures pour sécuriser les identités et l'authentification."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 4"
+    mesures: []
+  - id: "parcours-anssi-2026-12:module-05"
+    numero: 5
+    titre: "Protection contre la crise subie"
+    resume: "Mesures pour préparer et gérer une crise de cybersécurité."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 5"
+    mesures: []
+  - id: "parcours-anssi-2026-12:module-06"
+    numero: 6
+    titre: "Suivi et amélioration continue"
+    resume: "Mesures pour évaluer et améliorer continuellement votre sécurité."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours sécurisation complet, module 6"
+    mesures: []

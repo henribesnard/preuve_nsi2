@@ -1,0 +1,86 @@
+referentiel_id: cyberdepart-2026-12
+objectifs:
+  - id: "cyberdepart-2026-12:etape-01"
+    numero: 1
+    titre: "Première étape : Évaluation de maturité cyber"
+    resume: "Un test pour évaluer la maturité cyber de son organisation."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 1"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-02"
+    numero: 2
+    titre: "Deuxième étape : Quiz vrai-faux sur les cybermenaces"
+    resume: "Quiz éducatif pour tester vos connaissances sur les cybermenaces."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 2"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-03"
+    numero: 3
+    titre: "Troisième étape : Évaluation des risques cyber"
+    resume: "Un test pour évaluer les risques cyber pesant sur votre organisation."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 3"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-04"
+    numero: 4
+    titre: "Quatrième étape : Simulation de crise cyber"
+    resume: "Une simulation en ligne de crise cyber pour tester vos réflexes."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 4"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-05"
+    numero: 5
+    titre: "Cinquième étape : Détection du phishing"
+    resume: "Un test pour évaluer votre capacité à détecter une tentative de hameçonnage."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 5"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-06"
+    numero: 6
+    titre: "Sixième étape : Mesure de sécurité prioritaire n°1"
+    resume: "Première mesure simple et immédiatement actionnablefor démarrer sa sécurisation."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 6"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-07"
+    numero: 7
+    titre: "Septième étape : Mesure de sécurité prioritaire n°2"
+    resume: "Deuxième mesure simple et immédiatement actionnablefor poursuivre sa sécurisation."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cybédépart, étape 7"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-08"
+    numero: 8
+    titre: "Huitième étape : Mesure de sécurité prioritaire n°3"
+    resume: "Troisième mesure simple et immédiatement actionnablefor avancer dans sa sécurisation."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 8"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-09"
+    numero: 9
+    titre: "Neuvième étape : Mesure de sécurité prioritaire n°4"
+    resume: "Quatrième mesure simple et immédiatement actionnable pour progresser."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 9"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-10"
+    numero: 10
+    titre: "Dixième étape : Mesure de sécurité prioritaire n°5"
+    resume: "Cinquième mesure simple et immédiatement actionnable pour progresser."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 10"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-11"
+    numero: 11
+    titre: "Onzième étape : Mesure de sécurité prioritaire n°6"
+    resume: "Sixième mesure simple et immédiatement actionnable pour progresser."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 11"
+    mesures: []
+  - id: "cyberdepart-2026-12:etape-12"
+    numero: 12
+    titre: "Douzième étape : Validation et accompagnement"
+    resume: "Valorisez vos efforts et bénéficiez d'un diagnostic Cyberdépart avec un Aidant cyber bénévole."
+    applicable: EI+EE
+    reference: "MesServicesCyber, parcours Cyberdépart, étape 12"
+    mesures: []
