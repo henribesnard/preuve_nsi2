@@ -4,7 +4,8 @@
   "description": "SaaS de conformité NIS2 / ReCyF",
   "scripts": {
     "referentiel:valider": "pnpm --filter @preuve-nis2/referentiel run valider",
-    "referentiel:exporter": "pnpm --filter @preuve-nis2/referentiel run exporter"
+    "referentiel:exporter": "pnpm --filter @preuve-nis2/referentiel run exporter",
+    "test": "pnpm --filter @preuve-nis2/referentiel run test"
   },
   "engines": {
     "node": ">=22"

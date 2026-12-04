@@ -37,8 +37,8 @@
 - **Contenu pertinent** :
   - Art. 2 : Définitions (entité essentielle, importante, micro-entreprise)
   - Art. 3 : Critères d'assujettissement par secteur
-  - Annexe I : Secteurs essentiels (5 : énergie, transports, santé, eau, digital)
-  - Annexe II : Secteurs importants (13 : finance, agroalimentaire, fourniture IT, etc.)
+  - Annexe I : Secteurs essentiels (11 : énergie, transports, banque, infrastructures financières, santé, eau potable, eaux usées, infrastructure numérique, gestion des services TIC B2B, administration publique, espace)
+  - Annexe II : Secteurs importants (7 : services postaux et coursiers, gestion des déchets, chimie, alimentation, fabrication, fournisseurs numériques, organismes de recherche)
 
 ### Recommandation (CE) 2003/361/CE (PME)
 - **URL** : https://eur-lex.europa.eu/eli/rec/2003/361
@@ -151,46 +151,91 @@
 
 ---
 
-## Secteurs couverts (18 au total)
+## Secteurs couverts (18 au total : 11 annexe I + 7 annexe II)
 
-### Annexe I — Secteurs essentiels (11 sous-secteurs)
+Selon la Directive (UE) 2022/2555, NIS2 couvre 18 secteurs au total :
 
-| Secteur | Sous-secteur | Note |
-|---------|--------------|------|
-| **Énergie** | Électricité — production | Directive 2022/2555 annexe I |
-| **Énergie** | Électricité — transport et distribution | Directive 2022/2555 annexe I |
-| **Énergie** | Gaz naturel — production, traitement, stockage | Directive 2022/2555 annexe I |
-| **Énergie** | Gaz naturel — distribution | Directive 2022/2555 annexe I |
-| **Énergie** | Pétrole brut et produits pétroliers — raffinage, stockage, transport | Directive 2022/2555 annexe I |
-| **Transport** | Ferroviaire | Directive 2022/2555 annexe I |
-| **Transport** | Routier (autobus, autocars réguliers, transports routiers de marchandises) | Directive 2022/2555 annexe I |
-| **Transport** | Aérien | Directive 2022/2555 annexe I |
-| **Transport** | Maritime et fluvial | Directive 2022/2555 annexe I |
-| **Santé** | Prestataires de services de santé pour humains (hôpitaux, cliniques) | Directive 2022/2555 annexe I |
-| **Eau** | Approvisionnement et distribution en eau | Directive 2022/2555 annexe I |
+### Annexe I — Secteurs essentiels (11 secteurs)
 
-**Remarque** : Toute entité dans ces secteurs → **EE** automatique (Art. 3.1).
+Toute entité dans ces secteurs est **automatiquement une entité essentielle (EE)** si elle dépasse les seuils PME.
 
-### Annexe II — Secteurs importants (7 sous-secteurs)
+1. **Énergie** — Production, transmission, distribution et stockage d'énergie, y compris nouveaux vecteurs (hydrogène)
+   - Sous-secteurs : Électricité, Gaz naturel, Pétrole brut, Chaleur et refroidissement urbain, Hydrogène
+   - Source : Directive 2022/2555 annexe I
 
-| Secteur | Sous-secteur | Seuil PME |
-|---------|--------------|-----------|
-| **Infrastructure IT** | Fournisseurs de services d'échange de trafic Internet (IXP) | ≥50 sal. OU ≥10M€ CA |
-| **Infrastructure IT** | Fournisseurs de services de système de noms de domaine (DNS) | ≥50 sal. OU ≥10M€ CA |
-| **Infrastructure IT** | Fournisseurs d'accès à Internet (IAP) | ≥50 sal. OU ≥10M€ CA |
-| **Infrastructure IT** | Fournisseurs d'hébergement en cloud | ≥50 sal. OU ≥10M€ CA |
-| **Numérique public** | Services numériques publics essentiels | Directive 2022/2555 annexe II |
-| **Services de confiance** | Fournisseurs de certificats électroniques, service de sceau électronique, horodatage | Directive 2022/2555 annexe II |
-| **Secteur public** | Services publics essentiels (administration centrale, régions, services collectifs) | Directive 2022/2555 annexe II |
+2. **Transport** — Opérateurs et gestionnaires d'infrastructures de transport
+   - Sous-secteurs : Ferroviaire, Routier, Aérien, Maritime et fluvial
+   - Source : Directive 2022/2555 annexe I
 
-**Critères d'assujettissement** : Secteur important + taille (Art. 3.2) :
-- **Grande** : ≥250 salariés OU ≥50M€ CA OU ≥43M€ bilan → **EI**
-- **PME 50-249** : 50-249 salariés ET (< 50M€ CA ET < 43M€ bilan) → **EI**
-- **Microentreprise ≥10M€** : < 50 salariés ET CA ≥10M€ → **EI**
-- **Microentreprise <10M€ avec dépendance** : < 50 salariés ET CA < 10M€ ET dépendance essentielle → **a_approfondir**
-- **Microentreprise <10M€ sans dépendance** : < 50 salariés ET CA < 10M€ → **non_concerne**
+3. **Banque** — Établissements de crédit
+   - Source : Directive 2022/2555 annexe I, DORA (lex specialis pour ICT)
 
-**Sources** : EUR-Lex https://eur-lex.europa.eu/eli/dir/2022/2555 annexes I et II (consulté 2026-12-03)
+4. **Infrastructures de marché financier** — Opérateurs de places de marché et systèmes
+   - Sous-secteurs : Places de bourse, Chambres de compensation
+   - Source : Directive 2022/2555 annexe I
+
+5. **Santé** — Prestation de services de santé et fabrication de produits critiques
+   - Sous-secteurs : Fournisseurs de services de santé, Laboratoires de référence UE, Fabrication de médicaments essentiels, Fabrication de dispositifs médicaux critiques
+   - Source : Directive 2022/2555 annexe I
+
+6. **Eau potable** — Approvisionnement et distribution
+   - Source : Directive 2022/2555 annexe I
+
+7. **Eaux usées** — Collecte, traitement et évacuation
+   - Source : Directive 2022/2555 annexe I
+
+8. **Infrastructure numérique** — Briques techniques fondamentales d'Internet et du cloud
+   - Sous-secteurs : Échanges Internet (IXP), DNS, Registres de domaines, Accès Internet, Hébergement cloud, Centres de données, CDN, Services de confiance, Réseaux de communications publics, Services de communications publics disponibles
+   - Source : Directive 2022/2555 annexe I
+
+9. **Gestion des services TIC B2B** — Prestataires opérant ou sécurisant les systèmes informatiques d'autres organisations
+   - Sous-secteurs : Prestataires de services gérés (MSP), Prestataires de sécurité gérée (MSSP)
+   - Source : Directive 2022/2555 annexe I
+
+10. **Administration publique** — Entités publiques
+    - Sous-secteurs : Administration centrale, Administration régionale
+    - Source : Directive 2022/2555 annexe I
+
+11. **Espace** — Exploitation d'infrastructures sol pour services spatiaux
+    - Sous-secteurs : Opérateurs de stations sol, Centres de contrôle satellite, Fournisseurs de services de positionnement, navigation et synchronisation
+    - Source : Directive 2022/2555 annexe I
+
+### Annexe II — Secteurs importants (7 secteurs)
+
+Entités dans ces secteurs sont **importantes (EI)** si elles dépassent le seuil PME (50 sal. OU 10M€ CA/bilan pour microentreprises, 250 sal. OU 50M€ CA/43M€ bilan pour grandes).
+
+1. **Services postaux et coursiers** — Livraison de courrier et colis
+   - Sous-secteurs : Opérateurs postaux, Opérateurs de courrier express
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+2. **Gestion des déchets** — Collecte, traitement et valorisation des déchets
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+3. **Chimie** — Fabrication, production et distribution de substances et mélanges chimiques
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+4. **Alimentation** — Production, transformation et distribution en gros de denrées alimentaires
+   - Sous-secteurs : Agro-industrie, Coopératives, Plateformes logistiques, Grossistes
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+5. **Fabrication** — Industries manufacturières critiques
+   - Sous-secteurs : Dispositifs médicaux et diagnostiques in vitro, Informatique/électronique/optique, Équipements électriques, Machinerie et équipements, Véhicules automobiles et remorques, Autres équipements de transport
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+6. **Fournisseurs numériques** — Grandes plateformes de l'économie numérique
+   - Sous-secteurs : Places de marché en ligne, Moteurs de recherche, Plateformes de réseaux sociaux
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
+
+7. **Organismes de recherche** — Instituts de recherche et centres
+   - Sous-secteurs : Centres de recherche fondamentale et appliquée
+   - Seuil : PME (50+ salariés OU 10M€+)
+   - Source : Directive 2022/2555 annexe II
 
 
 ---

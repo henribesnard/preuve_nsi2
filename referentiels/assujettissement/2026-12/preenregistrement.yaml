@@ -36,28 +36,28 @@ donnees_a_preparer:
     description: "Inclut les CDI, CDD, apprentis, contrats aidés. Pour groupe : effectif consolidé"
     source: "Paie, comptes annuels, rapport annuel"
     confidentialite: "semi-publique"
-    statut_verification: "publique-pour-eia"
+    statut_verification: "semi-publique"
     
   - id: donnee-006
     nom: "Chiffre d'affaires annuel (M€)"
     description: "Exercice clos. Pour groupe : CA consolidé de la dernière année complète"
     source: "Comptes annuels déposés (INPI, Bodacc)"
-    confidentialite: "publique-eia"
-    statut_verification: "publique-pour-eia"
+    confidentialite: "publique"
+    statut_verification: "publique"
 
   - id: donnee-007
     nom: "Total du bilan (M€)"
     description: "Actif total. Pour groupe : bilan consolidé"
     source: "Comptes annuels déposés"
-    confidentialite: "publique-eia"
-    statut_verification: "publique-pour-eia"
+    confidentialite: "publique"
+    statut_verification: "publique"
 
   - id: donnee-008
     nom: "Classification PME / ETI / Grand groupe"
     description: "Selon Recommandation 2003/361/CE (< 250 sal. OU < 50M€ CA/bilan = PME)"
     source: "Auto-calcul d'après données 005-007"
     confidentialite: "dérivée"
-    statut_verification: "dérivée"
+    statut_verification: "publique"
 
   # Données sectorielles
   - id: donnee-009
@@ -87,7 +87,7 @@ donnees_a_preparer:
     description: "Nom, titre, email de la personne responsable NIS2"
     source: "Désignation interne"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   - id: donnee-013
     nom: "Responsable légal / Représentant légal"
@@ -116,14 +116,14 @@ donnees_a_preparer:
     description: "IXP, DNS, IAP, hébergement cloud, services numériques critiques"
     source: "Audit de dépendances, documentation contractuelle"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   - id: donnee-017
     nom: "Impact sur secteurs essentiels/importants"
     description: "Fournisseur de prestataire essentiel ? Fournisseur critique ?"
     source: "Analyse de criticité"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   - id: donnee-018
     nom: "Services critiques fournis"
@@ -145,14 +145,14 @@ donnees_a_preparer:
     description: "Résultat de cette auto-évaluation"
     source: "Arbre d'assujettissement"
     confidentialite: "semi-publique"
-    statut_verification: "semi-publique"
+    statut_verification: "publique"
 
   - id: donnee-021
     nom: "Date de dernière évaluation NIS2"
     description: "Date de cette auto-évaluation (JJ/MM/AAAA)"
     source: "Horodatage"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   # Données de conformité existante
   - id: donnee-022
@@ -167,14 +167,14 @@ donnees_a_preparer:
     description: "Contact pour RGPD (utile pour NIS2 aussi)"
     source: "Désignation interne"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   - id: donnee-024
     nom: "Plan de continuité de service (PCS) existant ?"
     description: "Oui/Non, date de mise à jour"
     source: "Politiques internes"
     confidentialite: "semi-privée"
-    statut_verification: "semi-privée"
+    statut_verification: "non_verifie"
 
   # Données de preuve
   - id: donnee-025
@@ -182,7 +182,7 @@ donnees_a_preparer:
     description: "Derniers comptes annuels (< 18 mois), certifications, rapports d'audit"
     source: "Documents légaux et comptables"
     confidentialite: "restreinte"
-    statut_verification: "semi-privée"
+    statut_verification: "semi-publique"
 
 notes_saisie: |
   Conseils de préparation des données :
