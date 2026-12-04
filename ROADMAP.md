@@ -179,6 +179,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:40 | Développement | Copilot SDK / CLOUD-WEB | `901b020`, #6 | Terminée | Arbre (10Q + 14R), 27 cas tests, mentions, preenregistrement, NOTES, évaluateur. Structure OK ; évaluateur à corriger (encodage UTF-8). Passe 2 en correction. | [05-arbre-assujettissement.md](rapports/05-arbre-assujettissement.md) |
+| 1 | 2026-12-04 05:52 | Recette n° 1 | Mistral Vibe / POSTE | #6 | en cours | | |
 
 ### S-06 — Modèles documentaires
 
