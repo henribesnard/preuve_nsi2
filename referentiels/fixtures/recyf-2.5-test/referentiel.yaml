@@ -1,0 +1,9 @@
+id: recyf-2.5-test
+famille: recyf-test
+version: "2.5-test"
+date_publication: "2026-12-04"
+source_url: https://exemple.invalid/recyf-2.5-test
+statut: brouillon
+mode_texte: resume
+licence: "Fictif — données de test uniquement, aucune valeur réglementaire"
+licence_verifiee: false

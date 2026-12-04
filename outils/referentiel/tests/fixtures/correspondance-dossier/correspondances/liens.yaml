@@ -1,0 +1,7 @@
+source_referentiel_id: test-dossier
+cible_referentiel_id: test-dossier
+correspondances:
+  - source_mesure_id: "test-dossier:obj-01:m-01"
+    cible_mesure_id: "test-dossier:obj-99:m-99"
+    type: equivalent
+    justification: "Fichier placé dans un dossier « correspondances » : doit être validé même sans préfixe dans le nom."

@@ -1,0 +1,41 @@
+referentiel_id: recyf-2.5-test
+objectifs:
+  - id: "recyf-2.5-test:obj-01"
+    numero: 1
+    titre: "Inventaire des activités et systèmes d'information (variante fictive)"
+    resume: "Variante fictive de l'objectif 1 du ReCyF v2.5, utilisée pour éprouver la migration entre versions."
+    applicable: EI+EE
+    reference: "Variante fictive de « Objectif de sécurité 1, p.7 »"
+    mesures:
+      - id: "recyf-2.5-test:obj-01:m-01"
+        intitule: "Répertorier activités, systèmes et exclusions (fusion fictive)"
+        resume: "Fusion fictive des mesures 1.1 et 1.2 du ReCyF v2.5 : lister les activités et systèmes et consigner les exclusions justifiées."
+        etiquette: EI+EE
+        reference: "Fusion fictive de 1.1-EI/EE et 1.2-EI/EE, p.7"
+      - id: "recyf-2.5-test:obj-01:m-02"
+        intitule: "Tenir l'inventaire à jour (renommage fictif)"
+        resume: "Renommage fictif de la mesure 1.3 du ReCyF v2.5 : faire valider l'inventaire chaque année et après les changements importants."
+        etiquette: EI+EE
+        reference: "Renommage fictif de 1.3-EI/EE, p.7"
+  - id: "recyf-2.5-test:obj-02"
+    numero: 2
+    titre: "Gouvernance de la sécurité numérique (variante fictive)"
+    resume: "Variante fictive de l'objectif 2 du ReCyF v2.5, utilisée pour éprouver la migration entre versions."
+    applicable: EI+EE
+    reference: "Variante fictive de « Objectif de sécurité 2, p.8-10 »"
+    mesures:
+      - id: "recyf-2.5-test:obj-02:m-04"
+        intitule: "Rédiger la politique de sécurité (scission fictive, 1/2)"
+        resume: "Première moitié fictive de la mesure 2.B.1 du ReCyF v2.5 : définir la politique de sécurité des systèmes d'information."
+        etiquette: EI+EE
+        reference: "Scission fictive de 2.B.1-EI/EE, p.9"
+      - id: "recyf-2.5-test:obj-02:m-05"
+        intitule: "Appliquer la politique de sécurité (scission fictive, 2/2)"
+        resume: "Seconde moitié fictive de la mesure 2.B.1 du ReCyF v2.5 : appliquer et faire vivre la politique de sécurité."
+        etiquette: EI+EE
+        reference: "Scission fictive de 2.B.1-EI/EE, p.9"
+      - id: "recyf-2.5-test:obj-02:m-06"
+        intitule: "Sensibiliser les nouveaux arrivants (ajout fictif)"
+        resume: "Mesure fictive ajoutée dans la variante, sans équivalent dans le ReCyF v2.5."
+        etiquette: EI+EE
+        reference: "Ajout fictif, sans équivalent dans le ReCyF v2.5"

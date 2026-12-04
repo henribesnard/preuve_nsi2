@@ -1,10 +1,10 @@
 import { readFileSync } from "node:fs";
-import { basename, relative } from "node:path";
+import { relative } from "node:path";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import fg from "fast-glob";
 import { parse as parseYaml } from "yaml";
-import { chargerSchema, SCHEMAS, detecterType, type TypeSchema } from "./schemas.js";
+import { chargerSchema, SCHEMAS, detecterTypeFichier, type TypeSchema } from "./schemas.js";
 
 export interface Erreur {
   fichier: string;
@@ -32,8 +32,7 @@ function validerFichier(
   racine: string,
 ): Erreur[] {
   const erreurs: Erreur[] = [];
-  const nomFichier = basename(cheminFichier);
-  const type = detecterType(nomFichier);
+  const type = detecterTypeFichier(relative(racine, cheminFichier));
   if (!type) return [];
 
   const contenu = readFileSync(cheminFichier, "utf-8");
@@ -232,7 +231,7 @@ export async function valider(racineReferentiels: string): Promise<ResultatValid
     erreurs.push(...errs);
     if (errs.length === 0) fichiersValides++;
 
-    const type = detecterType(basename(f));
+    const type = detecterTypeFichier(relative(racineReferentiels, f));
     if (type && errs.length === 0) {
       const donnees = parseYaml(readFileSync(f, "utf-8")) as Record<string, unknown>;
       if (type === "objectifs") fichiersObjectifs.push({ chemin: f, donnees });

@@ -17,6 +17,9 @@ referentiels/
       referentiel.yaml
       objectifs.yaml
     correspondances-fictif-1.0-vers-1.1.yaml
+  correspondances/              Tables de correspondance entre référentiels (mesure à mesure)
+  fixtures/                    Jeux de données fictifs de test
+    recyf-2.5-test/            Variante fictive du ReCyF v2.5 (statut brouillon, famille recyf-test)
 ```
 
 Chaque version d'un référentiel occupe un dossier nommé `{famille}-{version}` (ex. `recyf-2.5`). Ce dossier contient au minimum `referentiel.yaml` (métadonnées) et `objectifs.yaml` (objectifs et mesures). Les correspondances entre référentiels sont à la racine du dossier parent.
@@ -64,6 +67,9 @@ pnpm referentiel:valider
 
 # Exporter en XLSX et CSV dans exports/
 pnpm referentiel:exporter
+
+# Taux de couverture des tables de correspondances
+pnpm referentiel:couverture
 ```
 
 ## Ajouter une version de référentiel
