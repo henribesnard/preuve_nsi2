@@ -1,0 +1,23 @@
+source_referentiel_id: recyf-2.5
+cible_referentiel_id: recyf-2.5-test
+correspondances:
+  - source_mesure_id: "recyf-2.5:obj-01:m-01"
+    cible_mesure_id: "recyf-2.5-test:obj-01:m-01"
+    type: inclus_dans
+    justification: "Fusion fictive : la mesure 1.1 est absorbée avec la 1.2 dans la mesure m-01 de la variante."
+  - source_mesure_id: "recyf-2.5:obj-01:m-02"
+    cible_mesure_id: "recyf-2.5-test:obj-01:m-01"
+    type: inclus_dans
+    justification: "Fusion fictive : la mesure 1.2 est absorbée avec la 1.1 dans la mesure m-01 de la variante."
+  - source_mesure_id: "recyf-2.5:obj-01:m-03"
+    cible_mesure_id: "recyf-2.5-test:obj-01:m-02"
+    type: equivalent
+    justification: "Renommage fictif : 1.3 « Réviser l'inventaire » devient m-02 « Tenir l'inventaire à jour », contenu identique."
+  - source_mesure_id: "recyf-2.5:obj-02:m-04"
+    cible_mesure_id: "recyf-2.5-test:obj-02:m-04"
+    type: inclut
+    justification: "Scission fictive : 2.B.1 est éclatée en deux mesures de la variante (m-04 et m-05)."
+  - source_mesure_id: "recyf-2.5:obj-02:m-04"
+    cible_mesure_id: "recyf-2.5-test:obj-02:m-05"
+    type: inclut
+    justification: "Scission fictive : 2.B.1 est éclatée en deux mesures de la variante (m-04 et m-05)."
