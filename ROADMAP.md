@@ -30,7 +30,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #9 |
-| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | 🔵 En cours | |
+| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | 🟡 En recette | #10 |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
@@ -185,7 +185,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-04 18:32 | Développement | Mistral Vibe / POSTE | — | en cours | Session 04 ouverte : variante de test fictive, correspondances et script de couverture en construction. | [04-correspondances.md](rapports/04-correspondances.md) |
+| 1 | 2026-12-04 18:38 | Développement | Mistral Vibe / POSTE | `489c9e7`, `e8d40c9`, `0e6cc18`, #10 | Terminée | Variante de test fictive recyf-2.5-test + table recyf-2.5↔recyf-2.5-test (renommage, fusion, scission, ajout, suppression) + script de couverture (`pnpm referentiel:couverture`) + NOTES ; validation verte (20 fichiers), 22 tests OK. Tables vers parcours ANSSI / Cyberdépart non produites : les 58 mesures du parcours ne sont pas en données (export authentifié non fourni depuis S-03), rien d'inventé. | [04-correspondances.md](rapports/04-correspondances.md) |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
