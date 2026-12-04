@@ -32,7 +32,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #9 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #6 |
-| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #7 |
+| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
 | 08 | [Maquette cliquable](sessions/08-maquette.md) | 02, 05, 06, 07 | CLOUD | aucun | ⬜ À faire | |
 
@@ -193,4 +193,4 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:47 | Développement | Copilot SDK / CLOUD-WEB | `eabc171`, #7 | Terminée | 7 YAML métadonnées, 4 Markdown gabarits, 2 docs + clauses, 11 tests (validation schéma + cohérence variable). Tous critères acceptation atteints (NIS2 art. 23 couverts, disclaimers, clauses marquées avocat). | [06-modeles-documents.md](rapports/06-modeles-documents.md) |
-| 1 | 2026-12-04 06:56 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #7 | en cours | Recette des modèles documentaires : checklist commune puis 7 points bloquants (art. 23 §4, règlement 2024/2690, bandeaux, rendu des gabarits, clauses avocat). | — |
+| 1 | 2026-12-04 06:56 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `e2bd46b`, #7 | REFUSÉE | Trois défauts bloquants : champ « impact transfrontalier » manquant dans le rapport final 1 mois (art. 23(4)(d)(iv)), critère « disruption > 15 minutes » inexistant dans le règlement 2024/2690, et périmètre de la PR pollué par des fichiers de la session 05. | [06-modeles-documents.recette.md](rapports/06-modeles-documents.recette.md) |
