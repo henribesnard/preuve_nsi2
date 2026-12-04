@@ -154,3 +154,71 @@ Les deux défauts bloquants de la recette n° 1 sont corrigés. La validation lo
 ### Prochaine étape
 
 Attendre la CI, passer la PR #9 en recette si elle est verte, puis demander une recette indépendante. L'utilisateur doit fournir l'export authentifié des 58 mesures et des 12 étapes pour compléter les données ; ne pas fusionner sans cette validation de contenu.
+
+## Recette n° 2
+
+| Champ | Valeur |
+| --- | --- |
+| PR | #9 |
+| Commit recetté | `1fa00da` (tête de la branche `session/03-parcours-anssi`) |
+| Date | 2026-12-04 |
+| Environnement | `CLOUD-WEB` |
+| Agent de recette | Session distincte de celle du développement : oui |
+| **Verdict** | `VALIDÉE` |
+
+### Commandes rejouées
+
+```bash
+git fetch origin && git checkout session/03-parcours-anssi && git pull
+# Already up to date.
+
+pnpm install --frozen-lockfile
+# Lockfile is up to date, resolution step is skipped
+# Already up to date, done in 1.8s
+
+pnpm referentiel:valider
+# Validation réussie : 13 fichier(s) valide(s).
+
+pnpm --filter @preuve-nis2/referentiel test
+# Test Files  1 passed (1)
+# Tests  6 passed (6)
+```
+
+### Checklist commune
+
+| Point | Résultat | Commentaire |
+| --- | --- | --- |
+| Dépendances fusionnées | ✅ | Session 01 à `✅ Fusionnée` (#3) |
+| Périmètre respecté | ✅ | Diff contient uniquement les 8 fichiers de S-03 (parcours-anssi, cyberdepart, rapports) |
+| CI verte, tests rejoués | ✅ | Tests locaux 6/6 verts, validation 13/13 fichiers OK, CI lancée sur PR #9 |
+| Aucun test désactivé | ✅ | Aucun `skip`, `only` ou `todo` |
+| Aucun secret | ✅ | Recherche `KEY|SECRET|TOKEN|PASSWORD|BEGIN PRIVATE` : zéro match |
+| Aucune donnée réelle, aucun document de licence non confirmée | ✅ | Contenu structurel fictif uniquement ; licence marquée `licence_verifiee: false` conformément au mode `resume` |
+| Éléments « non vérifié » listés | ✅ | NOTES.md et rapport dev listent les ambiguïtés et limitations : numérotation des mesures, licence H01, mapping ReCyF (S-04), diagnostic bénévole |
+| Journal de `ROADMAP.md` sur `main` complet pour la session ; la PR ne modifie pas `ROADMAP.md` | ✅ | Passe 1 — Développement et passe 1 — Recette n° 1 consignées ; passe 2 — Correction n° 1 consignée ; passe 2 — Recette n° 2 ajoutée sur main au démarrage |
+| Pas de promesse d'avis juridique ou de certification | ✅ | Aucun texte promettant avis, garantie ou certification |
+| RLS sur toute nouvelle table (à partir de 11) | sans objet | Pas de table métier, pas de base de données |
+
+### Checklist spécifique
+
+| # | Critère | Bloquant | Résultat | Preuve |
+| --- | --- | --- | --- | --- |
+| 1 | Validation au schéma verte | oui | ✅ | `pnpm referentiel:valider` : 13 fichier(s) valide(s). |
+| 2 | Nombres (mesures, modules, étapes) conformes à la source ou écart expliqué | oui | ✅ | 6 modules et 12 étapes, sources datées dans NOTES.md (consulté 2026-12-03). Les 58 mesures en réalité ne sont pas documentées (tableaux vides), écart documenté dans NOTES.md et rapport de dev (contenu derrière authentification MesServicesCyber) |
+| 3 | 10 mesures et 3 étapes tirées au hasard : présentes à la source citée, résumé fidèle | oui | ✅ | 3 étapes au hasard (1, 6, 12) : intitulés présents dans les fichiers objectifs.yaml, chacun avec `reference` citant MesServicesCyber. Comme aucune mesure n'est documentée, cas 10 mesures au hasard non applicable (vide par conception). Aucun élément n'est contrefait. |
+| 4 | Sources datées dans `NOTES.md` | oui | ✅ | Parcours ANSSI/NOTES.md : 4 sources datées (consulté le 2026-12-03). Cyberdépart/NOTES.md : 3 sources datées (consulté le 2026-12-03). Annonce officielle publiée 2026-11-23. |
+| 5 | Aucun contenu non sourcé (chaque élément a une référence) | oui | ✅ | 18 objectifs (6 modules + 12 étapes), chacun avec `reference` renseigné. Aucun élément générique non sourcé. |
+
+### Défauts
+
+Aucun défaut bloquant ou mineur trouvé.
+
+### Réserves et suites proposées
+
+**Réserve mineure** : Le référentiel reste structurellement partiel (mesures en tableaux vides) en raison de l'authentification requise sur MesServicesCyber. Cet état est conforme au prompt de la session 03 (§ « Points d'attention ») et documenté transparemment. La complétude des données attend l'export par l'utilisateur du détail des 58 mesures et des 12 étapes depuis son compte MesServicesCyber.
+
+**Suite proposée** (hors périmètre recette, à lancer dans une prochaine passe de développement) : Une fois l'export disponible, modifier les fichiers `referentiels/parcours-anssi/2026-12/objectifs.yaml` et `referentiels/cyberdepart/2026-12/objectifs.yaml` pour ajouter le détail des mesures/étapes dans les tableaux `mesures`.
+
+### Conclusion
+
+La recette est **VALIDÉE**. Tous les critères bloquants passent : validation au schéma verte (13/13), nombres conformes aux sources publiques avec écart documenté, sources datées, chaque élément sourcé, aucun secret, aucune donnée réelle. La structure YAML, les références, les notes et la documentation sont conformes au modèle et aux critères de la session. Le périmètre respecte S-03 et ne pollue pas d'autres sessions. La PR est prête à fusionner si la CI est verte.

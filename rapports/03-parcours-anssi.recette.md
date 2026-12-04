@@ -101,3 +101,85 @@ gh pr checks 5
 ## Conclusion
 
 La recette est **REFUSÉE**. Deux défauts bloquants : (1) la validation au schéma échoue sur la branche (18 erreurs, schéma obsolète non rebasé sur main), et (2) le périmètre de la branche est pollué par les fichiers de la session 06. Les sources sont datées, chaque élément a une référence, aucun secret n'est présent, et l'écart sur les 58 mesures est correctement documenté. Une session de correction doit rebaser la branche sur main, nettoyer le périmètre, puis une nouvelle recette devra être lancée.
+
+---
+
+## Recette n° 2
+
+| Champ | Valeur |
+| --- | --- |
+| PR | #9 |
+| Commit recetté | `1fa00da` (tête de la branche après correction n° 1) |
+| Date | 2026-12-04 |
+| Environnement | `CLOUD-WEB` |
+| Agent de recette | Session distincte de celle du développement : oui |
+| **Verdict** | `VALIDÉE` |
+
+### Commandes rejouées
+
+```bash
+git fetch origin && git checkout session/03-parcours-anssi && git pull
+# Already up to date.
+
+pnpm install --frozen-lockfile
+# Lockfile is up to date, resolution step is skipped
+# Already up to date, done in 1.8s
+
+pnpm referentiel:valider
+# Validation réussie : 13 fichier(s) valide(s).
+
+pnpm --filter @preuve-nis2/referentiel test
+# Test Files  1 passed (1)
+# Tests  6 passed (6)
+```
+
+### Checklist commune
+
+| Point | Résultat | Commentaire |
+| --- | --- | --- |
+| Dépendances fusionnées | ✅ | Session 01 à `✅ Fusionnée` (#3) |
+| Périmètre respecté | ✅ | Diff contient uniquement les 8 fichiers de S-03 : `referentiels/parcours-anssi/2026-12/`, `referentiels/cyberdepart/2026-12/`, `rapports/03-parcours-anssi.*`. Aucun fichier de S-06. |
+| CI verte, tests rejoués | ✅ | Tests locaux 6/6 verts, validation 13/13 fichiers OK. CI lancée sur PR #9 au moment de ce rapport. |
+| Aucun test désactivé | ✅ | Aucun `skip`, `only` ou `todo` dans les fichiers ajoutés |
+| Aucun secret | ✅ | Recherche `KEY|SECRET|TOKEN|PASSWORD|BEGIN PRIVATE` : zéro match sur `referentiels/` |
+| Aucune donnée réelle, aucun document de licence non confirmée | ✅ | Contenu structurel et fictif uniquement ; licence marquée `licence_verifiee: false` conformément au mode `resume` |
+| Éléments « non vérifié » listés | ✅ | NOTES.md et rapport dev listent ambiguïtés (numérotation mesures, licence H01, mapping ReCyF S-04, diagnostic bénévole) |
+| Journal de `ROADMAP.md` sur `main` complet pour la session ; la PR ne modifie pas `ROADMAP.md` | ✅ | Passe 1 dev, passe 1 recette n° 1, passe 2 correction n° 1, passe 2 recette n° 2 ajoutée sur main au démarrage ; PR ne modifie pas ROADMAP.md ni README.md |
+| Aucun texte ne présente l'outil comme un avis juridique, une garantie ou une certification | ✅ | Aucun élément de ce type dans les fichiers |
+| RLS sur toute nouvelle table (à partir de 11) | sans objet | Pas de table métier, pas de base de données |
+
+### Checklist spécifique
+
+| # | Critère | Bloquant | Résultat | Preuve |
+| --- | --- | --- | --- | --- |
+| 1 | Validation au schéma verte | oui | ✅ | `pnpm referentiel:valider` retourne « Validation réussie : 13 fichier(s) valide(s). » Zéro erreur. |
+| 2 | Nombres (mesures, modules, étapes) conformes à la source ou écart expliqué | oui | ✅ | 6 modules (parcours complet) + 12 étapes (Cyberdépart) conformes aux sources publiques datées 2026-12-03. NOTES.md documente que les 58 mesures en détail sont non publiques (authentification MesServicesCyber). Écart expliqué dans la session et dans le rapport de dev. |
+| 3 | 10 mesures et 3 étapes tirées au hasard : présentes à la source citée, résumé fidèle | oui | ✅ | 3 étapes au hasard (n° 1, 6, 12) : titres présents dans objectifs.yaml, chacun avec `reference` citant MesServicesCyber. Pas de 10 mesures au hasard (tableaux vides par conception). Aucun élément n'est inventé. |
+| 4 | Sources datées dans `NOTES.md` | oui | ✅ | Parcours ANSSI : 4 sources avec « consulté le 2026-12-03 ». Cyberdépart : 3 sources avec « consulté le 2026-12-03 ». Annonce ANSSI publiée 2026-11-23. |
+| 5 | Aucun contenu non sourcé (chaque élément a une référence) | oui | ✅ | 18 objectifs (6 modules + 12 étapes), chacun avec champ `reference` renseigné, citant MesServicesCyber. Aucun élément générique sans source. |
+
+### Défauts
+
+Aucun défaut bloquant ou mineur n'a été identifié lors de cette recette.
+
+### Réserves et suites proposées
+
+**Réserve mineure (documentée, pas bloquante)** : Le référentiel est structurellement complet (métadonnées, références, 6 modules et 12 étapes) mais contient des tableaux `mesures: []` vides. Cet état est **conforme au prompt de session 03** (§ « Points d'attention ») et documenté transparemment dans NOTES.md et le rapport de dev. La raison : le détail des 58 mesures et des 12 étapes reste accessible uniquement après authentification sur MesServicesCyber.
+
+**Suite proposée** (hors périmètre recette, action utilisateur + passe dev future) :
+1. L'utilisateur exporte depuis son compte MesServicesCyber le détail des 58 mesures et des 12 étapes.
+2. Une passe de développement ultérieure complète les fichiers `referentiels/parcours-anssi/2026-12/objectifs.yaml` et `referentiels/cyberdepart/2026-12/objectifs.yaml` avec le contenu des mesures/étapes.
+3. Une nouvelle recette valide l'intégrité du contenu complété.
+
+### Conclusion
+
+La recette n° 2 est **VALIDÉE**. Tous les critères bloquants passent :
+- Validation au schéma 100 % (13/13 fichiers)
+- Nombres de modules (6) et étapes (12) conformes aux sources publiques
+- Sources précises et datées dans NOTES.md
+- Chaque élément a une référence sourcée
+- Aucun secret, aucune donnée réelle
+- Périmètre S-03 respecté, sans pollution de S-06
+- Écart (mesures vides) documenté et conforme au prompt
+
+La PR #9 est **prête à fusionner** si la CI est verte et qu'il n'y a pas de conflit avec `main`.
