@@ -1,0 +1,902 @@
+referentiel_id: recyf-2.5
+objectifs:
+  - id: "recyf-2.5:obj-01"
+    numero: 1
+    titre: "Inventaire des activités et systèmes d'information"
+    resume: "Recenser les activités, services et systèmes concernés, puis justifier les exclusions et tenir l'inventaire à jour."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 1, p.7"
+    mesures:
+      - id: "recyf-2.5:obj-01:m-01"
+        intitule: "Répertorier activités et systèmes"
+        resume: "Lister toutes les activités et services, leurs responsables et les systèmes qui les soutiennent."
+        etiquette: EI+EE
+        reference: "1.1-EI/EE, p.7"
+      - id: "recyf-2.5:obj-01:m-02"
+        intitule: "Justifier les systèmes exclus"
+        resume: "Repérer les systèmes estimés hors des risques visés et consigner les raisons de leur exclusion."
+        etiquette: EI+EE
+        reference: "1.2-EI/EE, p.7"
+      - id: "recyf-2.5:obj-01:m-03"
+        intitule: "Réviser l'inventaire"
+        resume: "Faire valider l'inventaire chaque année et après les changements importants ou la création d'un système."
+        etiquette: EI+EE
+        reference: "1.3-EI/EE, p.7"
+  - id: "recyf-2.5:obj-02"
+    numero: 2
+    titre: "Gouvernance de la sécurité numérique"
+    resume: "Placer la sécurité sous responsabilité dirigeante, définir les rôles et politiques, puis piloter la conformité et les écarts."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 2, p.8-10"
+    mesures:
+      - id: "recyf-2.5:obj-02:m-01"
+        intitule: "Responsabilité dirigeante"
+        resume: "Confier au dirigeant exécutif la responsabilité de la sécurité et du suivi de conformité."
+        etiquette: EI+EE
+        reference: "2.A.1-EI/EE, p.8"
+      - id: "recyf-2.5:obj-02:m-02"
+        intitule: "Conseil au dirigeant"
+        resume: "Pour une EE, désigner un conseiller et interlocuteur privilégié de l'ANSSI."
+        etiquette: EE
+        reference: "2.A.2-EE, p.9"
+      - id: "recyf-2.5:obj-02:m-03"
+        intitule: "Organisation de la sécurité"
+        resume: "Mettre en place une organisation adaptée, avec des responsabilités et instances explicites."
+        etiquette: EI+EE
+        reference: "2.A.3-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-04"
+        intitule: "Politique de sécurité"
+        resume: "Définir et appliquer une politique de sécurité des systèmes d'information."
+        etiquette: EI+EE
+        reference: "2.B.1-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-05"
+        intitule: "Contenu de la politique"
+        resume: "Couvrir gouvernance, responsabilités, orientations stratégiques et engagements réglementaires en tenant compte du secteur."
+        etiquette: EI+EE
+        reference: "2.B.2-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-06"
+        intitule: "Approbation de la politique"
+        resume: "Obtenir l'approbation du dirigeant exécutif pour la politique de sécurité."
+        etiquette: EI+EE
+        reference: "2.B.3-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-07"
+        intitule: "Revue de la politique"
+        resume: "Réexaminer la politique au moins annuellement et la mettre à jour si le contexte évolue."
+        etiquette: EI+EE
+        reference: "2.B.4-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-08"
+        intitule: "Politiques thématiques"
+        resume: "Décliner la politique, notamment pour le chiffrement, les accès, les revues de sécurité et les comptes."
+        etiquette: EI+EE
+        reference: "2.B.5-EI/EE, p.9"
+      - id: "recyf-2.5:obj-02:m-09"
+        intitule: "Évaluer la conformité"
+        resume: "Mesurer et actualiser la conformité de chaque système aux mesures du référentiel en tenant compte de la politique."
+        etiquette: EI+EE
+        reference: "2.C.1-EI/EE, p.10"
+      - id: "recyf-2.5:obj-02:m-10"
+        intitule: "Planifier la correction des écarts"
+        resume: "Suivre un plan d'action attribuant responsable et échéance aux corrections nécessaires."
+        etiquette: EI+EE
+        reference: "2.C.2-EI/EE, p.10"
+      - id: "recyf-2.5:obj-02:m-11"
+        intitule: "Documenter les mesures alternatives"
+        resume: "Justifier dans l'analyse de conformité les solutions alternatives retenues aux moyens proposés."
+        etiquette: EI+EE
+        reference: "2.C.3-EI/EE, p.10"
+  - id: "recyf-2.5:obj-03"
+    numero: 3
+    titre: "Maîtrise des prestataires et fournisseurs"
+    resume: "Cartographier les relations informatiques et contrôler contractuellement puis périodiquement la sécurité des prestations."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 3, p.11"
+    mesures:
+      - id: "recyf-2.5:obj-03:m-01"
+        intitule: "Cartographier l'écosystème"
+        resume: "Tenir une cartographie des fournisseurs et prestataires informatiques ainsi que des interconnexions."
+        etiquette: EI+EE
+        reference: "3.A.1-EI/EE, p.11"
+      - id: "recyf-2.5:obj-03:m-02"
+        intitule: "Référencer les contacts"
+        resume: "Maintenir au moins un contact pour chaque entrée de la cartographie."
+        etiquette: EI+EE
+        reference: "3.A.2-EI/EE, p.11"
+      - id: "recyf-2.5:obj-03:m-03"
+        intitule: "Encadrer les prestations"
+        resume: "S'assurer de la conformité des prestataires aux obligations applicables et prévoir des garanties contractuelles."
+        etiquette: EI+EE
+        reference: "3.B.1-EI/EE, p.11"
+      - id: "recyf-2.5:obj-03:m-04"
+        intitule: "Vérifier les prestations"
+        resume: "Contrôler périodiquement la conformité des prestations, notamment par des audits adaptés."
+        etiquette: EI+EE
+        reference: "3.B.2-EI/EE, p.11"
+  - id: "recyf-2.5:obj-04"
+    numero: 4
+    titre: "Sécurité et ressources humaines"
+    resume: "Sensibiliser et former les personnels, encadrer les usages et gérer les accès tout au long de leur présence."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 4, p.12"
+    mesures:
+      - id: "recyf-2.5:obj-04:m-01"
+        intitule: "Charte d'usage"
+        resume: "Établir une charte de sécurité applicable à tous les utilisateurs des systèmes."
+        etiquette: EI+EE
+        reference: "4.1-EI/EE, p.12"
+      - id: "recyf-2.5:obj-04:m-02"
+        intitule: "Sensibiliser les utilisateurs"
+        resume: "Déployer des actions de sensibilisation pendant toute la durée de présence des utilisateurs."
+        etiquette: EI+EE
+        reference: "4.2-EI/EE, p.12"
+      - id: "recyf-2.5:obj-04:m-03"
+        intitule: "Clauses de sécurité à l'embauche"
+        resume: "Pour une EE, intégrer aux contrats de travail des clauses protégeant les informations."
+        etiquette: EE
+        reference: "4.3-EE, p.12"
+      - id: "recyf-2.5:obj-04:m-04"
+        intitule: "Gérer les mouvements de personnel"
+        resume: "Gérer arrivées, changements de fonction et départs, dont attribution, adaptation et retrait des accès."
+        etiquette: EI+EE
+        reference: "4.4-EI/EE, p.12"
+      - id: "recyf-2.5:obj-04:m-05"
+        intitule: "Former les responsables numériques"
+        resume: "Adapter la formation en sécurité aux responsabilités exercées dans le domaine numérique."
+        etiquette: EI+EE
+        reference: "4.5-EI/EE, p.12"
+  - id: "recyf-2.5:obj-05"
+    numero: 5
+    titre: "Cartographie et maintien des systèmes"
+    resume: "Documenter les systèmes et organiser leur maintenance, la veille de vulnérabilités et l'installation des correctifs."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 5, p.13-14"
+    mesures:
+      - id: "recyf-2.5:obj-05:m-01"
+        intitule: "Cartographier les systèmes"
+        resume: "Maintenir une cartographie assez précise pour soutenir la maintenance et réagir aux incidents."
+        etiquette: EI+EE
+        reference: "5.A.1-EI/EE, p.13"
+      - id: "recyf-2.5:obj-05:m-02"
+        intitule: "Procédure de maintenance"
+        resume: "Pour une EE, établir et actualiser une procédure de maintien en condition des ressources."
+        etiquette: EE
+        reference: "5.B.1-EE, p.13"
+      - id: "recyf-2.5:obj-05:m-03"
+        intitule: "Actualiser les protections"
+        resume: "Maintenir à jour les signatures et bases des outils de protection contre les codes malveillants."
+        etiquette: EI+EE
+        reference: "5.B.2-EI/EE, p.13"
+      - id: "recyf-2.5:obj-05:m-04"
+        intitule: "Veille sur les vulnérabilités"
+        resume: "Suivre les vulnérabilités, correctifs et mesures d'atténuation pouvant concerner les ressources."
+        etiquette: EI+EE
+        reference: "5.B.3-EI/EE, p.13-14"
+      - id: "recyf-2.5:obj-05:m-05"
+        intitule: "Corriger les ressources exposées"
+        resume: "Préparer rapidement puis appliquer sans retard injustifié les correctifs sur les ressources exposées et postes utilisateurs."
+        etiquette: EI+EE
+        reference: "5.B.4-EI/EE, p.14"
+      - id: "recyf-2.5:obj-05:m-06"
+        intitule: "Étendre les correctifs"
+        resume: "Pour une EE, planifier et déployer les correctifs sur toutes les ressources, y compris non exposées."
+        etiquette: EE
+        reference: "5.B.5-EE, p.14"
+      - id: "recyf-2.5:obj-05:m-07"
+        intitule: "Atténuer les vulnérabilités non corrigées"
+        resume: "Réduire le risque lorsque des contraintes empêchent l'installation d'un correctif."
+        etiquette: EI+EE
+        reference: "5.B.6-EI/EE, p.14"
+      - id: "recyf-2.5:obj-05:m-08"
+        intitule: "Maintenir les logiciels supportés"
+        resume: "Installer et actualiser sans délai les logiciels, y compris embarqués, dans des versions maintenues et corrigées."
+        etiquette: EI+EE
+        reference: "5.B.7-EI/EE, p.14"
+      - id: "recyf-2.5:obj-05:m-09"
+        intitule: "Vérifier l'origine des logiciels"
+        resume: "Télécharger toute nouvelle version depuis les canaux officiels de l'éditeur ou du fournisseur."
+        etiquette: EI+EE
+        reference: "5.B.8-EI/EE, p.14"
+      - id: "recyf-2.5:obj-05:m-10"
+        intitule: "Réduire les risques d'obsolescence"
+        resume: "Appliquer des mesures compensatoires si une version logicielle maintenue ne peut être installée."
+        etiquette: EI+EE
+        reference: "5.B.9-EI/EE, p.14"
+  - id: "recyf-2.5:obj-06"
+    numero: 6
+    titre: "Contrôle des accès physiques"
+    resume: "Restreindre, surveiller et administrer les accès aux locaux, en particulier aux espaces techniques."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 6, p.15"
+    mesures:
+      - id: "recyf-2.5:obj-06:m-01"
+        intitule: "Limiter les accès aux locaux"
+        resume: "Mettre en place des protections contre les entrées non autorisées dans les locaux et espaces techniques."
+        etiquette: EI+EE
+        reference: "6.1-EI/EE, p.15"
+      - id: "recyf-2.5:obj-06:m-02"
+        intitule: "Protéger les zones sensibles"
+        resume: "Pour une EE, protéger physiquement les locaux techniques et pouvoir détecter et traiter les intrusions."
+        etiquette: EE
+        reference: "6.2-EE, p.15"
+      - id: "recyf-2.5:obj-06:m-03"
+        intitule: "Limiter les droits physiques"
+        resume: "Pour une EE, accorder les accès physiques selon le strict besoin lié aux missions."
+        etiquette: EE
+        reference: "6.3-EE, p.15"
+      - id: "recyf-2.5:obj-06:m-04"
+        intitule: "Encadrer les visiteurs techniques"
+        resume: "Accompagner ou autoriser les intervenants externes dans les locaux et salles techniques."
+        etiquette: EI+EE
+        reference: "6.4-EI/EE, p.15"
+  - id: "recyf-2.5:obj-07"
+    numero: 7
+    titre: "Architecture et filtrage des systèmes"
+    resume: "Segmenter les systèmes et sous-systèmes, limiter les interconnexions et filtrer les communications."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 7, p.16-17"
+    mesures:
+      - id: "recyf-2.5:obj-07:m-01"
+        intitule: "Séparer les systèmes"
+        resume: "Isoler les systèmes de l'entité entre eux et des systèmes tiers ou non soumis aux objectifs."
+        etiquette: EI+EE
+        reference: "7.A.1-EI/EE, p.16"
+      - id: "recyf-2.5:obj-07:m-02"
+        intitule: "Isoler chaque système"
+        resume: "Pour une EE, cloisonner chaque système vis-à-vis des autres systèmes et des tiers."
+        etiquette: EE
+        reference: "7.A.2-EE, p.16"
+      - id: "recyf-2.5:obj-07:m-03"
+        intitule: "Étudier les sous-systèmes"
+        resume: "Pour une EE, évaluer les sous-systèmes pertinents et justifier leur absence le cas échéant."
+        etiquette: EE
+        reference: "7.A.3-EE, p.16"
+      - id: "recyf-2.5:obj-07:m-04"
+        intitule: "Séparer les sous-systèmes"
+        resume: "Pour une EE, isoler physiquement ou logiquement les sous-systèmes identifiés."
+        etiquette: EE
+        reference: "7.A.4-EE, p.16"
+      - id: "recyf-2.5:obj-07:m-05"
+        intitule: "Créer une passerelle sortante"
+        resume: "Pour une EE, contrôler, filtrer et tracer les accès des systèmes vers les tiers."
+        etiquette: EE
+        reference: "7.A.5-EE, p.16"
+      - id: "recyf-2.5:obj-07:m-06"
+        intitule: "Créer une passerelle entrante"
+        resume: "Pour une EE, filtrer et tracer les accès tiers vers les ressources exposées."
+        etiquette: EE
+        reference: "7.A.6-EE, p.16"
+      - id: "recyf-2.5:obj-07:m-07"
+        intitule: "Limiter les interconnexions"
+        resume: "N'autoriser que les connexions nécessaires entre systèmes internes et systèmes tiers ou exclus."
+        etiquette: EI+EE
+        reference: "7.A.7-EI/EE, p.17"
+      - id: "recyf-2.5:obj-07:m-08"
+        intitule: "Limiter les connexions par système"
+        resume: "Pour une EE, limiter les interconnexions nécessaires de chaque système et sous-système."
+        etiquette: EE
+        reference: "7.A.8-EE, p.17"
+      - id: "recyf-2.5:obj-07:m-09"
+        intitule: "Documenter les communications"
+        resume: "Décrire les flux nécessaires aux activités et à la maintenance entre systèmes et tiers."
+        etiquette: EI+EE
+        reference: "7.B.1-EI/EE, p.17"
+      - id: "recyf-2.5:obj-07:m-10"
+        intitule: "Décrire les flux entre sous-systèmes"
+        resume: "Pour une EE, documenter les flux inter-sous-systèmes nécessaires à leur maintenance."
+        etiquette: EE
+        reference: "7.B.2-EE, p.17"
+      - id: "recyf-2.5:obj-07:m-11"
+        intitule: "Appliquer le filtrage par défaut"
+        resume: "N'autoriser que les communications documentées et bloquer les autres par défaut."
+        etiquette: EI+EE
+        reference: "7.B.3-EI/EE, p.17"
+      - id: "recyf-2.5:obj-07:m-12"
+        intitule: "Filtrer les échanges avec les tiers"
+        resume: "Filtrer les échanges entre systèmes de l'entité et systèmes tiers avec des pare-feu dédiés."
+        etiquette: EI+EE
+        reference: "7.B.4-EI/EE, p.17"
+      - id: "recyf-2.5:obj-07:m-13"
+        intitule: "Revoir les règles de filtrage"
+        resume: "Examiner chaque année la mise en œuvre technique des règles de filtrage."
+        etiquette: EI+EE
+        reference: "7.B.5-EI/EE, p.17"
+  - id: "recyf-2.5:obj-08"
+    numero: 8
+    titre: "Sécurisation des accès distants"
+    resume: "Protéger l'identification, l'authentification, les communications et les terminaux employés pour les accès à distance."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 8, p.18"
+    mesures:
+      - id: "recyf-2.5:obj-08:m-01"
+        intitule: "Chiffrer les accès distants"
+        resume: "Protéger par chiffrement les accès transitant par des systèmes tiers, selon les recommandations applicables."
+        etiquette: EI+EE
+        reference: "8.1-EI/EE, p.18"
+      - id: "recyf-2.5:obj-08:m-02"
+        intitule: "Authentifier les accès autorisés"
+        resume: "Exiger une authentification conforme aux règles dédiées pour les personnes et prestataires autorisés."
+        etiquette: EI+EE
+        reference: "8.2-EI/EE, p.18"
+      - id: "recyf-2.5:obj-08:m-03"
+        intitule: "Renforcer l'authentification distante"
+        resume: "Pour une EE, utiliser une authentification multifacteur comprenant un facteur de connaissance."
+        etiquette: EE
+        reference: "8.3-EE, p.18"
+      - id: "recyf-2.5:obj-08:m-04"
+        intitule: "Compenser l'absence de MFA"
+        resume: "Pour une EE, réduire le risque si des contraintes empêchent l'authentification multifacteur."
+        etiquette: EE
+        reference: "8.4-EE, p.18"
+      - id: "recyf-2.5:obj-08:m-05"
+        intitule: "Chiffrer les terminaux distants"
+        resume: "Pour une EE, protéger en continu les disques des terminaux utilisés depuis des lieux non maîtrisés."
+        etiquette: EE
+        reference: "8.5-EE, p.18"
+  - id: "recyf-2.5:obj-09"
+    numero: 9
+    titre: "Protection contre les codes malveillants"
+    resume: "Définir les équipements autorisés et protéger les systèmes des logiciels et supports à risque."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 9, p.19"
+    mesures:
+      - id: "recyf-2.5:obj-09:m-01"
+        intitule: "Définir les équipements autorisés"
+        resume: "Identifier les équipements, notamment les terminaux, admis à se connecter aux systèmes."
+        etiquette: EI+EE
+        reference: "9.1-EI/EE, p.19"
+      - id: "recyf-2.5:obj-09:m-02"
+        intitule: "Limiter les équipements connectés"
+        resume: "Pour une EE, n'autoriser que les équipements gérés et utiles aux activités ou à leur maintien."
+        etiquette: EE
+        reference: "9.2-EE, p.19"
+      - id: "recyf-2.5:obj-09:m-03"
+        intitule: "Bloquer les équipements non autorisés"
+        resume: "Empêcher par des moyens techniques ou organisationnels les connexions hors liste autorisée."
+        etiquette: EI+EE
+        reference: "9.3-EI/EE, p.19"
+      - id: "recyf-2.5:obj-09:m-04"
+        intitule: "Appliquer la restriction EE"
+        resume: "Pour une EE, bloquer les équipements ne répondant pas aux critères renforcés de gestion et d'utilité."
+        etiquette: EE
+        reference: "9.4-EE, p.19"
+      - id: "recyf-2.5:obj-09:m-05"
+        intitule: "Restreindre les supports amovibles"
+        resume: "N'autoriser que les supports réinscriptibles nécessaires aux activités ou à la maintenance."
+        etiquette: EI+EE
+        reference: "9.5-EI/EE, p.19"
+      - id: "recyf-2.5:obj-09:m-06"
+        intitule: "Protéger les postes et serveurs"
+        resume: "Équiper les ressources manipulant des données externes de protections contre l'exécution malveillante."
+        etiquette: EI+EE
+        reference: "9.6-EI/EE, p.19"
+      - id: "recyf-2.5:obj-09:m-07"
+        intitule: "Analyser les données externes"
+        resume: "Rechercher les codes malveillants dans les données entrantes, avec une exception pour les mises à jour vérifiées."
+        etiquette: EI+EE
+        reference: "9.7-EI/EE, p.19"
+  - id: "recyf-2.5:obj-10"
+    numero: 10
+    titre: "Identités, authentification et droits d'accès"
+    resume: "Gérer les comptes individuels, les facteurs d'authentification et des droits limités aux besoins des missions."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 10, p.20-21"
+    mesures:
+      - id: "recyf-2.5:obj-10:m-01"
+        intitule: "Comptes individuels"
+        resume: "Attribuer des comptes distincts aux utilisateurs et processus automatisés, si nécessaire plusieurs par personne."
+        etiquette: EI+EE
+        reference: "10.A.1-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-02"
+        intitule: "Usage réservé des comptes"
+        resume: "Réserver chaque compte individuel à l'utilisateur ou au processus auquel il est attribué."
+        etiquette: EI+EE
+        reference: "10.A.2-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-03"
+        intitule: "Encadrer les comptes partagés"
+        resume: "Si l'individualisation est impossible, réduire le risque et tracer l'usage des comptes partagés."
+        etiquette: EI+EE
+        reference: "10.A.3-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-04"
+        intitule: "Accès public sans compte"
+        resume: "Ne pas créer de comptes lorsque le système diffuse uniquement des informations publiques."
+        etiquette: EI+EE
+        reference: "10.A.4-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-05"
+        intitule: "Désactiver les comptes inutiles"
+        resume: "Désactiver les comptes devenus inutiles dans les délais fixés par la politique de gestion."
+        etiquette: EI+EE
+        reference: "10.A.5-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-06"
+        intitule: "Revoir les comptes"
+        resume: "Examiner les comptes au moins une fois par an et corriger les écarts constatés."
+        etiquette: EI+EE
+        reference: "10.A.6-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-07"
+        intitule: "Authentifier les accès"
+        resume: "Protéger l'accès aux ressources par un mécanisme utilisant au moins un secret."
+        etiquette: EI+EE
+        reference: "10.B.1-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-08"
+        intitule: "Remplacer les secrets par défaut"
+        resume: "Modifier les secrets configurés par défaut avant la mise en service des ressources."
+        etiquette: EI+EE
+        reference: "10.B.2-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-09"
+        intitule: "Renouveler les secrets partagés"
+        resume: "Changer le secret d'un compte partagé lorsqu'un utilisateur cesse d'y avoir accès."
+        etiquette: EI+EE
+        reference: "10.B.3-EI/EE, p.20"
+      - id: "recyf-2.5:obj-10:m-10"
+        intitule: "Limiter la connaissance des secrets"
+        resume: "Ne rendre les secrets de compte accessibles qu'aux utilisateurs autorisés."
+        etiquette: EI+EE
+        reference: "10.B.4-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-11"
+        intitule: "Appliquer les recommandations d'authentification"
+        resume: "Configurer complexité et renouvellement des facteurs selon les recommandations et les capacités des ressources."
+        etiquette: EI+EE
+        reference: "10.B.5-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-12"
+        intitule: "Compenser les secrets fixes"
+        resume: "Renforcer les contrôles et réduire les risques lorsqu'un secret ne peut être modifié."
+        etiquette: EI+EE
+        reference: "10.B.6-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-13"
+        intitule: "Tracer les accès dérogatoires"
+        resume: "Pour une EE, assurer aussi la traçabilité lorsque le secret ne peut être changé."
+        etiquette: EE
+        reference: "10.B.7-EE, p.21"
+      - id: "recyf-2.5:obj-10:m-14"
+        intitule: "Réserver les droits aux comptes authentifiés"
+        resume: "N'accorder des droits qu'aux utilisateurs et processus dont l'identité est vérifiée."
+        etiquette: EI+EE
+        reference: "10.C.1-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-15"
+        intitule: "Limiter les ressources accessibles"
+        resume: "Limiter les droits de chaque utilisateur ou processus aux ressources utiles à ses activités."
+        etiquette: EI+EE
+        reference: "10.C.2-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-16"
+        intitule: "Limiter les bénéficiaires des droits"
+        resume: "Accorder l'accès à une ressource seulement aux personnes ou processus qui en ont besoin."
+        etiquette: EI+EE
+        reference: "10.C.3-EI/EE, p.21"
+      - id: "recyf-2.5:obj-10:m-17"
+        intitule: "Revoir les droits d'accès"
+        resume: "Examiner les droits au moins annuellement et corriger les anomalies."
+        etiquette: EI+EE
+        reference: "10.C.4-EI/EE, p.21"
+  - id: "recyf-2.5:obj-11"
+    numero: 11
+    titre: "Administration des systèmes et annuaires"
+    resume: "Réserver des comptes et ressources à l'administration et renforcer la protection des annuaires des EE."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 11, p.22-23"
+    mesures:
+      - id: "recyf-2.5:obj-11:m-01"
+        intitule: "Séparer comptes usuels et administratifs"
+        resume: "Utiliser des comptes dédiés uniquement pour les actions d'administration."
+        etiquette: EI+EE
+        reference: "11.A.1-EI/EE, p.22"
+      - id: "recyf-2.5:obj-11:m-02"
+        intitule: "Réserver les comptes d'administration"
+        resume: "Limiter leur utilisation aux administrateurs et personnes autorisées."
+        etiquette: EI+EE
+        reference: "11.A.2-EI/EE, p.22"
+      - id: "recyf-2.5:obj-11:m-03"
+        intitule: "Sécuriser les comptes d'administration"
+        resume: "Appliquer aux comptes administratifs les exigences de gestion des identités et des accès."
+        etiquette: EI+EE
+        reference: "11.A.3-EI/EE, p.22"
+      - id: "recyf-2.5:obj-11:m-04"
+        intitule: "Utiliser le compte sur son périmètre"
+        resume: "Pour une EE, employer chaque compte administratif uniquement sur les ressources qu'il gère ou d'administration."
+        etiquette: EE
+        reference: "11.A.4-EE, p.22"
+      - id: "recyf-2.5:obj-11:m-05"
+        intitule: "Encadrer les exceptions d'administration"
+        resume: "Si un compte dédié est impossible, contrôler les opérations et réduire le risque associé."
+        etiquette: EI+EE
+        reference: "11.A.5-EI/EE, p.22"
+      - id: "recyf-2.5:obj-11:m-06"
+        intitule: "Inventorier les comptes administratifs"
+        resume: "Pour une EE, tenir une liste actualisée des comptes d'administration."
+        etiquette: EE
+        reference: "11.A.6-EE, p.22"
+      - id: "recyf-2.5:obj-11:m-07"
+        intitule: "Ajuster les droits administratifs"
+        resume: "Pour une EE, vérifier et limiter les droits lors de chaque modification de compte."
+        etiquette: EE
+        reference: "11.A.7-EE, p.22"
+      - id: "recyf-2.5:obj-11:m-08"
+        intitule: "Corriger les annuaires"
+        resume: "Appliquer sans retard injustifié les correctifs sur les annuaires des utilisateurs et ressources."
+        etiquette: EI+EE
+        reference: "11.B.1-EI/EE, p.23"
+      - id: "recyf-2.5:obj-11:m-09"
+        intitule: "Identifier les cœurs de confiance"
+        resume: "Pour une EE, identifier les ressources qui hébergent ou permettent de contrôler chaque annuaire."
+        etiquette: EE
+        reference: "11.B.2-EE, p.23"
+      - id: "recyf-2.5:obj-11:m-10"
+        intitule: "Dédier les comptes aux cœurs de confiance"
+        resume: "Pour une EE, administrer les cœurs de confiance avec des comptes dédiés à cet usage."
+        etiquette: EE
+        reference: "11.B.3-EE, p.23"
+      - id: "recyf-2.5:obj-11:m-11"
+        intitule: "Dédier les postes d'administration"
+        resume: "Pour une EE, administrer les cœurs de confiance depuis des ressources réservées à cette fonction."
+        etiquette: EE
+        reference: "11.B.4-EE, p.23"
+      - id: "recyf-2.5:obj-11:m-12"
+        intitule: "Filtrer les accès externes"
+        resume: "Pour une EE, bloquer les connexions externes vers les ressources d'administration des cœurs de confiance."
+        etiquette: EE
+        reference: "11.B.5-EE, p.23"
+      - id: "recyf-2.5:obj-11:m-13"
+        intitule: "Revoir la configuration des annuaires"
+        resume: "Pour une EE, examiner chaque année les configurations des annuaires afin de détecter les éléments anormaux."
+        etiquette: EE
+        reference: "11.B.6-EE, p.23"
+      - id: "recyf-2.5:obj-11:m-14"
+        intitule: "Suivre les recommandations ANSSI"
+        resume: "Pour une EE, appliquer les recommandations ANSSI disponibles sur les cœurs de confiance."
+        etiquette: EE
+        reference: "11.B.7-EE, p.23"
+  - id: "recyf-2.5:obj-12"
+    numero: 12
+    titre: "Détection et traitement des incidents"
+    resume: "Se préparer aux événements de sécurité, les analyser, réagir et conserver des éléments techniques exploitables."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 12, p.24-25"
+    mesures:
+      - id: "recyf-2.5:obj-12:m-01"
+        intitule: "Procédure de traitement"
+        resume: "Pour une EE, maintenir et appliquer une procédure de gestion des incidents affectant les systèmes."
+        etiquette: EE
+        reference: "12.1-EE, p.24"
+      - id: "recyf-2.5:obj-12:m-02"
+        intitule: "Collecter les signalements"
+        resume: "Pour une EE, organiser la collecte des alertes provenant du personnel, des usagers et des fournisseurs."
+        etiquette: EE
+        reference: "12.2-EE, p.24"
+      - id: "recyf-2.5:obj-12:m-03"
+        intitule: "Qualifier les événements"
+        resume: "Analyser les événements signalés afin de repérer les incidents possibles ou confirmés."
+        etiquette: EI+EE
+        reference: "12.3-EI/EE, p.24"
+      - id: "recyf-2.5:obj-12:m-04"
+        intitule: "Réagir aux incidents"
+        resume: "Pour une EE, mettre en œuvre les moyens organisationnels et techniques limitant les effets d'un incident."
+        etiquette: EE
+        reference: "12.4-EE, p.24"
+      - id: "recyf-2.5:obj-12:m-05"
+        intitule: "Analyser les causes"
+        resume: "Pour une EE, analyser les incidents après coup et conserver les résultats et actions préventives."
+        etiquette: EE
+        reference: "12.5-EE, p.24"
+      - id: "recyf-2.5:obj-12:m-06"
+        intitule: "Conserver les relevés techniques"
+        resume: "Conserver les traces techniques utiles comme éléments de preuve pendant une durée compatible avec la protection des données."
+        etiquette: EE
+        reference: "12.6-EI/EE, p.25"
+      - id: "recyf-2.5:obj-12:m-07"
+        intitule: "Protéger les analyses d'incident"
+        resume: "Pour une EE, protéger les éléments d'analyse contre les incidents qui pourraient les rendre inutilisables."
+        etiquette: EE
+        reference: "12.7-EE, p.25"
+  - id: "recyf-2.5:obj-13"
+    numero: 13
+    titre: "Sauvegarde, continuité et reprise"
+    resume: "Maintenir des sauvegardes restaurables et, pour les EE, préparer la continuité et la reprise selon les besoins."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 13, p.26"
+    mesures:
+      - id: "recyf-2.5:obj-13:m-01"
+        intitule: "Sauvegarder et restaurer"
+        resume: "Définir et appliquer des procédures de sauvegarde et de restauration des systèmes et données."
+        etiquette: EI+EE
+        reference: "13.1-EI/EE, p.26"
+      - id: "recyf-2.5:obj-13:m-02"
+        intitule: "Tester les restaurations"
+        resume: "Vérifier au moins chaque année le bon fonctionnement des sauvegardes et restaurations."
+        etiquette: EI+EE
+        reference: "13.2-EI/EE, p.26"
+      - id: "recyf-2.5:obj-13:m-03"
+        intitule: "Protéger les sauvegardes"
+        resume: "Empêcher qu'un incident rende les copies de sauvegarde inexploitables."
+        etiquette: EI+EE
+        reference: "13.3-EI/EE, p.26"
+      - id: "recyf-2.5:obj-13:m-04"
+        intitule: "Fixer les objectifs de reprise"
+        resume: "Pour une EE, documenter pour chaque activité la durée maximale d'interruption et le point de restauration des données."
+        etiquette: EE
+        reference: "13.4-EE, p.26"
+      - id: "recyf-2.5:obj-13:m-05"
+        intitule: "Dimensionner les sauvegardes"
+        resume: "Adapter les sauvegardes aux besoins de disponibilité des activités et services."
+        etiquette: EI+EE
+        reference: "13.5-EI/EE, p.26"
+      - id: "recyf-2.5:obj-13:m-06"
+        intitule: "Préparer continuité et reprise"
+        resume: "Pour une EE, élaborer des plans cohérents avec les scénarios cyber et objectifs de reprise."
+        etiquette: EE
+        reference: "13.6-EE, p.26"
+      - id: "recyf-2.5:obj-13:m-07"
+        intitule: "Fonder la continuité sur les risques"
+        resume: "Pour une EE, intégrer cartographie, gestion des incidents et gestion de crise à la planification de continuité."
+        etiquette: EE
+        reference: "13.7-EE, p.26"
+  - id: "recyf-2.5:obj-14"
+    numero: 14
+    titre: "Gestion des crises cyber"
+    resume: "Organiser la préparation, les contacts, les communications et les retours d'expérience en situation de crise."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 14, p.27-28"
+    mesures:
+      - id: "recyf-2.5:obj-14:m-01"
+        intitule: "Procédure de gestion de crise"
+        resume: "Définir et maintenir une procédure activable lors d'un incident nécessitant un mode crise."
+        etiquette: EI+EE
+        reference: "14.1-EI/EE, p.27"
+      - id: "recyf-2.5:obj-14:m-02"
+        intitule: "Liste de contacts mobilisables"
+        resume: "Tenir à jour une liste imprimée des personnes mobilisables et de leurs coordonnées."
+        etiquette: EI+EE
+        reference: "14.2-EI/EE, p.27"
+      - id: "recyf-2.5:obj-14:m-03"
+        intitule: "Accéder aux contacts en crise"
+        resume: "Rendre la liste des contacts disponible sous des formes adaptées aux pannes possibles."
+        etiquette: EI+EE
+        reference: "14.3-EI/EE, p.27"
+      - id: "recyf-2.5:obj-14:m-04"
+        intitule: "Répertorier les parties prenantes"
+        resume: "Maintenir un annuaire des acteurs externes pertinents, relié à la cartographie de l'écosystème."
+        etiquette: EI+EE
+        reference: "14.4-EI/EE, p.27"
+      - id: "recyf-2.5:obj-14:m-05"
+        intitule: "Tirer les enseignements des crises"
+        resume: "Organiser des retours d'expérience après entraînements, exercices et crises réelles."
+        etiquette: EI+EE
+        reference: "14.5-EE, p.27"
+      - id: "recyf-2.5:obj-14:m-06"
+        intitule: "Définir les critères d'activation"
+        resume: "Pour une EE, définir et appliquer les critères d'activation et d'arrêt du dispositif de crise cyber."
+        etiquette: EE
+        reference: "14.6-EE, p.27"
+      - id: "recyf-2.5:obj-14:m-07"
+        intitule: "Préparer les procédures de crise"
+        resume: "Pour une EE, établir des procédures de gestion de crise adaptées aux menaces et recommandations ANSSI."
+        etiquette: EE
+        reference: "14.7-EE, p.27"
+      - id: "recyf-2.5:obj-14:m-08"
+        intitule: "Isoler ou reconstruire les systèmes"
+        resume: "Pour une EE, prévoir des moyens d'isoler, protéger et restaurer les systèmes concernés."
+        etiquette: EE
+        reference: "14.8-EE, p.28"
+      - id: "recyf-2.5:obj-14:m-09"
+        intitule: "Préparer la communication de crise"
+        resume: "Pour une EE, définir messages, scénarios, rôles et outils de communication adaptés aux crises cyber."
+        etiquette: EE
+        reference: "14.9-EE, p.28"
+      - id: "recyf-2.5:obj-14:m-10"
+        intitule: "Prévoir des communications de secours"
+        resume: "Pour une EE, prévoir des moyens de communication alternatifs, si possible sécurisés."
+        etiquette: EE
+        reference: "14.10-EE, p.28"
+  - id: "recyf-2.5:obj-15"
+    numero: 15
+    titre: "Exercices et entraînements"
+    resume: "Éprouver régulièrement les dispositifs de réaction aux incidents et aux crises par des exercices adaptés."
+    applicable: EI+EE
+    reference: "Objectif de sécurité 15, p.29"
+    mesures:
+      - id: "recyf-2.5:obj-15:m-01"
+        intitule: "Exercice de crise"
+        resume: "Sensibiliser les personnes mobilisables et organiser des exercices sur table à fréquence définie."
+        etiquette: EI+EE
+        reference: "15.1-EI/EE, p.29"
+      - id: "recyf-2.5:obj-15:m-02"
+        intitule: "Stratégie d'entraînement"
+        resume: "Pour une EE, définir les participants, exercices, objectifs, évaluations, scénarios prioritaires et suivi."
+        etiquette: EE
+        reference: "15.2-EE, p.29"
+      - id: "recyf-2.5:obj-15:m-03"
+        intitule: "Périmètre des entraînements"
+        resume: "Pour une EE, tester alertes, gestion des incidents, continuité et gestion de crise."
+        etiquette: EE
+        reference: "15.3-EE, p.29"
+      - id: "recyf-2.5:obj-15:m-04"
+        intitule: "Programme pluriannuel"
+        resume: "Pour une EE, établir un programme triennal précisant fréquence, nature et objectifs des exercices."
+        etiquette: EE
+        reference: "15.4-EE, p.29"
+  - id: "recyf-2.5:obj-16"
+    numero: 16
+    titre: "Gestion des risques numériques"
+    resume: "Compléter l'approche de conformité par une gouvernance, une analyse et un traitement périodiques des risques."
+    applicable: EE
+    reference: "Objectif de sécurité 16, p.30-31"
+    mesures:
+      - id: "recyf-2.5:obj-16:m-01"
+        intitule: "Gouvernance des risques"
+        resume: "Intégrer les risques numériques aux responsabilités de direction et allouer les moyens de maîtrise adaptés."
+        etiquette: EE
+        reference: "16.1-EE, p.30"
+      - id: "recyf-2.5:obj-16:m-02"
+        intitule: "Analyser les risques"
+        resume: "Évaluer chaque système ou activité en tenant compte des politiques, de l'écosystème, de la conformité et des audits."
+        etiquette: EE
+        reference: "16.2-EE, p.31"
+      - id: "recyf-2.5:obj-16:m-03"
+        intitule: "Valider et traiter les risques"
+        resume: "Faire valider l'analyse, accepter les risques résiduels et suivre les actions avec responsables et échéances."
+        etiquette: EE
+        reference: "16.3-EE, p.31"
+      - id: "recyf-2.5:obj-16:m-04"
+        intitule: "Réexaminer les risques"
+        resume: "Réviser l'analyse au moins tous les trois ans et après des changements ou incidents importants."
+        etiquette: EE
+        reference: "16.4-EE, p.31"
+  - id: "recyf-2.5:obj-17"
+    numero: 17
+    titre: "Audit de sécurité des systèmes"
+    resume: "Planifier des audits indépendants selon les risques, produire des constats et suivre les corrections."
+    applicable: EE
+    reference: "Objectif de sécurité 17, p.32-33"
+    mesures:
+      - id: "recyf-2.5:obj-17:m-01"
+        intitule: "Programme d'audit"
+        resume: "Planifier des audits de tous les systèmes en fonction des risques, de la criticité et de l'exposition."
+        etiquette: EE
+        reference: "17.1-EE, p.32"
+      - id: "recyf-2.5:obj-17:m-02"
+        intitule: "Vérifier conformité et sécurité"
+        resume: "Évaluer indépendamment la conformité aux exigences ou solutions alternatives et le niveau de sécurité."
+        etiquette: EE
+        reference: "17.2-EE, p.32"
+      - id: "recyf-2.5:obj-17:m-03"
+        intitule: "Choisir les méthodes d'audit"
+        resume: "Inclure au moins une méthode adaptée parmi tests d'intrusion, audits de configuration, architecture ou organisation."
+        etiquette: EE
+        reference: "17.3-EE, p.32"
+      - id: "recyf-2.5:obj-17:m-04"
+        intitule: "Documenter les résultats d'audit"
+        resume: "Présenter dans le rapport la conformité, le niveau de sécurité, les faiblesses et les recommandations."
+        etiquette: EE
+        reference: "17.4-EE, p.32"
+      - id: "recyf-2.5:obj-17:m-05"
+        intitule: "Corriger les constats d'audit"
+        resume: "Suivre un plan d'action avec échéance et responsable pour les écarts et vulnérabilités relevés."
+        etiquette: EE
+        reference: "17.5-EE, p.33"
+  - id: "recyf-2.5:obj-18"
+    numero: 18
+    titre: "Configuration sécurisée des ressources"
+    resume: "Réduire la surface d'attaque en limitant les logiciels présents et en appliquant des configurations renforcées."
+    applicable: EE
+    reference: "Objectif de sécurité 18, p.34"
+    mesures:
+      - id: "recyf-2.5:obj-18:m-01"
+        intitule: "Limiter les logiciels installés"
+        resume: "Ne conserver que les logiciels nécessaires aux activités ou à la maintenance."
+        etiquette: EE
+        reference: "18.1-EE, p.34"
+      - id: "recyf-2.5:obj-18:m-02"
+        intitule: "Compenser les logiciels non désactivables"
+        resume: "Réduire le risque lorsqu'une ressource logicielle ne peut être retirée ou désactivée."
+        etiquette: EE
+        reference: "18.2-EE, p.34"
+      - id: "recyf-2.5:obj-18:m-03"
+        intitule: "Renforcer les configurations"
+        resume: "Configurer les ressources selon les recommandations pertinentes de l'éditeur, du fabricant ou de l'ANSSI."
+        etiquette: EE
+        reference: "18.3-EE, p.34"
+      - id: "recyf-2.5:obj-18:m-04"
+        intitule: "Revoir les configurations"
+        resume: "Examiner annuellement les configurations afin de vérifier les mesures de sécurisation."
+        etiquette: EE
+        reference: "18.4-EE, p.34"
+  - id: "recyf-2.5:obj-19"
+    numero: 19
+    titre: "Administration depuis des ressources dédiées"
+    resume: "Réserver des réseaux, postes et communications à l'administration et cloisonner leur usage."
+    applicable: EE
+    reference: "Objectif de sécurité 19, p.35-36"
+    mesures:
+      - id: "recyf-2.5:obj-19:m-01"
+        intitule: "Réseau dédié à l'administration"
+        resume: "Effectuer les opérations administratives via un réseau distinct réservé à cet usage."
+        etiquette: EE
+        reference: "19.1-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-02"
+        intitule: "Maîtriser les ressources d'administration"
+        resume: "Faire gérer et configurer les ressources du réseau d'administration par l'entité ou son mandataire."
+        etiquette: EE
+        reference: "19.2-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-03"
+        intitule: "Réserver les équipements administratifs"
+        resume: "Utiliser les ressources matérielles du réseau dédié uniquement pour les tâches d'administration."
+        etiquette: EE
+        reference: "19.3-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-04"
+        intitule: "Dédier le poste physique"
+        resume: "Réserver le poste physique utilisé pour les opérations à l'administration."
+        etiquette: EE
+        reference: "19.4-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-05"
+        intitule: "Accéder depuis un poste dédié"
+        resume: "Se connecter au réseau d'administration depuis un poste physique réservé à cette fonction."
+        etiquette: EE
+        reference: "19.5-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-06"
+        intitule: "Isoler l'environnement administratif"
+        resume: "Si le poste dédié est impossible, renforcer et isoler son environnement d'administration selon les recommandations."
+        etiquette: EE
+        reference: "19.6-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-07"
+        intitule: "Utiliser des liaisons dédiées"
+        resume: "Relier les réseaux d'administration aux systèmes via des liaisons physiques et interfaces réservées."
+        etiquette: EE
+        reference: "19.7-EE, p.35"
+      - id: "recyf-2.5:obj-19:m-08"
+        intitule: "Cloisonner le réseau d'administration"
+        resume: "Appliquer au réseau d'administration les principes de séparation et de filtrage des systèmes."
+        etiquette: EE
+        reference: "19.8-EE, p.35-36"
+      - id: "recyf-2.5:obj-19:m-09"
+        intitule: "Compenser les contraintes de liaison"
+        resume: "Si une liaison physique ou interface dédiée est impossible, réduire le risque par des protections adaptées."
+        etiquette: EE
+        reference: "19.9-EE, p.36"
+      - id: "recyf-2.5:obj-19:m-10"
+        intitule: "Protéger les communications d'administration"
+        resume: "Chiffrer et authentifier les communications d'administration selon l'état de l'art."
+        etiquette: EE
+        reference: "19.10-EE, p.36"
+      - id: "recyf-2.5:obj-19:m-11"
+        intitule: "Protéger les flux hors réseau dédié"
+        resume: "Sécuriser par chiffrement et authentification les flux administratifs transitant sur d'autres réseaux."
+        etiquette: EE
+        reference: "19.11-EE, p.36"
+      - id: "recyf-2.5:obj-19:m-12"
+        intitule: "Compenser les protections impossibles"
+        resume: "Si chiffrement ou authentification sont impossibles, protéger les flux et renforcer contrôle et traçabilité."
+        etiquette: EE
+        reference: "19.12-EE, p.36"
+  - id: "recyf-2.5:obj-20"
+    numero: 20
+    titre: "Supervision de la sécurité"
+    resume: "Collecter et exploiter les événements en temps utile, améliorer la détection et conserver des traces protégées."
+    applicable: EE
+    reference: "Objectif de sécurité 20, p.37-38"
+    mesures:
+      - id: "recyf-2.5:obj-20:m-01"
+        intitule: "Traiter les journaux rapidement"
+        resume: "Dimensionner la supervision pour prendre en compte journaux et événements sans retard injustifié, au plus tard sous 24 heures ouvrées."
+        etiquette: EE
+        reference: "20.1-EE, p.37"
+      - id: "recyf-2.5:obj-20:m-02"
+        intitule: "Améliorer la supervision"
+        resume: "Faire évoluer continuellement les sources, traitements et capacités de détection selon les menaces."
+        etiquette: EE
+        reference: "20.2-EE, p.37"
+      - id: "recyf-2.5:obj-20:m-03"
+        intitule: "Maîtriser le système de supervision"
+        resume: "Conserver la maîtrise de l'architecture et de la configuration de la plateforme de supervision."
+        etiquette: EE
+        reference: "20.3-EE, p.37-38"
+      - id: "recyf-2.5:obj-20:m-04"
+        intitule: "Collecter les données utiles"
+        resume: "Collecter les journaux et événements nécessaires aux principaux scénarios de menaces et types d'activité."
+        etiquette: EE
+        reference: "20.4-EE, p.38"
+      - id: "recyf-2.5:obj-20:m-05"
+        intitule: "Conserver les événements"
+        resume: "Garder journaux et événements au moins trois mois, sous réserve des autres obligations applicables."
+        etiquette: EE
+        reference: "20.5-EE, p.38"
+      - id: "recyf-2.5:obj-20:m-06"
+        intitule: "Protéger les données de supervision"
+        resume: "Empêcher qu'un incident rende les journaux et événements de supervision inutilisables."
+        etiquette: EE
+        reference: "20.6-EE, p.38"

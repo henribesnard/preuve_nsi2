@@ -28,11 +28,11 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 00b | [Rapports de fin de session et démarrage sur poste](sessions/00b-rapports-de-session.md) | 00 | CLOUD | aucun | ✅ Fusionnée | #2 |
 | 00c | [ROADMAP journal commun et fusion par la recette](sessions/00c-journal-roadmap.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #4 |
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
-| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
-| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🔵 En cours | |
+| 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #8 |
+| 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | 🔵 En cours | #5 |
 | 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ⬜ À faire | |
-| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
-| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ⬜ À faire | |
+| 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | 🔴 À corriger | #6 |
+| 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | 🟡 En recette | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
 | 08 | [Maquette cliquable](sessions/08-maquette.md) | 02, 05, 06, 07 | CLOUD | aucun | ⬜ À faire | |
 
@@ -154,6 +154,13 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 
 *Passes consignées a posteriori (session 00c) d'après les commits, les commentaires de la PR #3 et les rapports.*
 
+### S-02 — Référentiel ReCyF v2.5 en données
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 21:28 | Développement | Copilot SDK / POSTE | `611dc35`, #5, #8 | Terminée | Les 20 objectifs et 152 mesures sont sur `main` depuis #5, dont le titre et le corps décrivent S-03. Le rapport S-02 et l'échantillon d'étiquettes sont ajoutés dans la PR de suivi #8 ; recette indépendante à lancer. | [02-referentiel-recyf.md](rapports/02-referentiel-recyf.md) |
+| 1 | 2026-12-04 06:55 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #8 | en cours | Recette du contenu ReCyF v2.5 (données sur `main` via `611dc35`, rapport dans #8) : schéma, conformité au PDF, étiquettes EI/EE, mode `resume`. | — |
+
 ### S-00c — ROADMAP journal commun et fusion par la recette
 
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
@@ -166,4 +173,20 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | — | en cours | Collecte des données publiques du parcours ANSSI. | — |
+| 1 | 2026-12-03 21:30 | Développement | Claude Code / CLOUD-WEB | `0fdf845`, #5 | Terminée | Structures YAML validées (6 modules, 12 étapes), références publiques confirmées. Détail des 58 mesures bloqué par authentification ; en attente d'export par l'utilisateur. | [03-parcours-anssi.md](rapports/03-parcours-anssi.md) |
+| 1 | 2026-12-04 05:53 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | `a46a5bc`, #5 | REFUSÉE | Validation schéma rouge (18 erreurs, schéma obsolète non rebasé) et périmètre pollué (fichiers session 06 dans la branche). | [03-parcours-anssi.recette.md](rapports/03-parcours-anssi.recette.md) |
+| 2 | 2026-12-04 06:58 | Correction n° 1 | Copilot SDK / POSTE | — | en cours | Intégrer le schéma EI+EE de `main` et retirer du diff S-03 les fichiers `modeles/` de S-06. | — |
+
+### S-05 — Arbre d'assujettissement NIS2
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 21:40 | Développement | Copilot SDK / CLOUD-WEB | `901b020`, #6 | Terminée | Arbre (10Q + 14R), 27 cas tests, mentions, preenregistrement, NOTES, évaluateur. Structure OK ; évaluateur à corriger (encodage UTF-8). Passe 2 en correction. | [05-arbre-assujettissement.md](rapports/05-arbre-assujettissement.md) |
+| 1 | 2026-12-04 05:52 | Recette n° 1 | Mistral Vibe / POSTE | `901b020`, #6 | REFUSÉE | Cas-tests 4/27 et non exécutés en CI ; 18 secteurs d'annexes I/II non conformes (11+7 EUR-Lex) ; seuil bilan PME 50 M€ au lieu de 43 M€ ; 4/5 cas supplémentaires échouent. | [05-arbre-assujettissement.recette.md](rapports/05-arbre-assujettissement.recette.md) |
+
+### S-06 — Modèles documentaires
+
+| Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-03 21:47 | Développement | Copilot SDK / CLOUD-WEB | `eabc171`, #7 | Terminée | 7 YAML métadonnées, 4 Markdown gabarits, 2 docs + clauses, 11 tests (validation schéma + cohérence variable). Tous critères acceptation atteints (NIS2 art. 23 couverts, disclaimers, clauses marquées avocat). | [06-modeles-documents.md](rapports/06-modeles-documents.md) |
+| 1 | 2026-12-04 06:56 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #7 | en cours | Recette des modèles documentaires : checklist commune puis 7 points bloquants (art. 23 §4, règlement 2024/2690, bandeaux, rendu des gabarits, clauses avocat). | — |

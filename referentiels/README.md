@@ -39,7 +39,7 @@ Tous les fichiers de données sont en YAML. Chaque fichier est validé par un JS
 | Fichier | Schéma | Description |
 | --- | --- | --- |
 | `referentiel.yaml` | `referentiel.schema.json` | Métadonnées d'une version (id, famille, version, date, statut, mode_texte, licence) |
-| `objectifs.yaml` | `objectifs.schema.json` | Objectifs contenant des mesures (id stable, intitulé, résumé, étiquette EI/EE/EI+EE) |
+| `objectifs.yaml` | `objectifs.schema.json` | Objectifs et mesures avec applicabilité EI, EE ou EI+EE |
 | `correspondances-*.yaml` | `correspondances.schema.json` | Liens source-cible entre mesures (equivalent, partiel, inclut, inclus_dans) |
 | `assujettissement.yaml` | `assujettissement.schema.json` | Questions, règles et résultats (EI, EE, non_concerne, a_approfondir) |
 | `modele.yaml` | `modele.schema.json` | Modèle documentaire et ses variables |
