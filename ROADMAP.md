@@ -30,7 +30,7 @@ Objectif : le référentiel, l'arbre d'assujettissement, les modèles et les jeu
 | 01 | [Format du référentiel en données](sessions/01-format-referentiel.md) | 00b | CLOUD | aucun | ✅ Fusionnée | #3 |
 | 02 | [Référentiel ReCyF v2.5 en données](sessions/02-referentiel-recyf.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #8 |
 | 03 | [Parcours ANSSI (58 mesures, Cyberdépart)](sessions/03-parcours-anssi.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #9 |
-| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | 🟡 En recette | #10 |
+| 04 | [Correspondances entre référentiels](sessions/04-correspondances.md) | 02, 03 | CLOUD | aucun | ✅ Fusionnée | #10 |
 | 05 | [Arbre d'assujettissement](sessions/05-arbre-assujettissement.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #6 |
 | 06 | [Modèles documentaires](sessions/06-modeles-documents.md) | 01 | CLOUD-WEB | aucun | ✅ Fusionnée | #7 |
 | 07 | [Jeux de données fictifs](sessions/07-jeux-fictifs.md) | 01 | CLOUD | aucun | ⬜ À faire | |
@@ -186,7 +186,8 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-04 18:38 | Développement | Mistral Vibe / POSTE | `489c9e7`, `e8d40c9`, `0e6cc18`, #10 | Terminée | Variante de test fictive recyf-2.5-test + table recyf-2.5↔recyf-2.5-test (renommage, fusion, scission, ajout, suppression) + script de couverture (`pnpm referentiel:couverture`) + NOTES ; validation verte (20 fichiers), 22 tests OK. Tables vers parcours ANSSI / Cyberdépart non produites : les 58 mesures du parcours ne sont pas en données (export authentifié non fourni depuis S-03), rien d'inventé. | [04-correspondances.md](rapports/04-correspondances.md) |
-| 1 | 2026-12-04 20:11 | Recette n° 1 | Mistral Vibe / POSTE | `0e6cc18`, #10 | en cours | Recette en cours sur le commit de tête 0e6cc18 : validation, tests, couverture et checklist spécifique déroulées. | [04-correspondances.recette.md](rapports/04-correspondances.recette.md) |
+| 1 | 2026-12-04 20:11 | Recette n° 1 | Mistral Vibe / POSTE | `0e6cc18`, `28ca085`, #10 | VALIDÉE AVEC RÉSERVES | Tous les critères bloquants passent : validation verte (20 fichiers), 22/22 tests, CI verte, couverture recalculée identique à NOTES.md, 9/9 liens existants plausibles, variante fictive couvrant les 5 cas. Réserves : tables parcours ANSSI / Cyberdépart non produites (export authentifié manquant depuis S-03, H01), 15 liens demandés mais 9 seulement existants. | [04-correspondances.recette.md](rapports/04-correspondances.recette.md) |
+| — | 2026-12-04 20:16 | Fusion | Agent de recette (Mistral Vibe) | `cd81c7d`, #10 | Fusionnée | Squash merge, CI verte sur `0e6cc18` et `28ca085`, aucun conflit. Aucune session débloquée (13 dépend aussi de 11, non fusionnée). | |
 
 ### S-05 — Arbre d'assujettissement NIS2
 
