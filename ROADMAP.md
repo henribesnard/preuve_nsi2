@@ -159,6 +159,7 @@ Numérotation : `1 — Développement`, `1 — Recette n° 1`, `2 — Correction
 | Passe | Date et heure | Type | Agent / env. | Commits / PR | Résultat | Récapitulatif | Rapport |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2026-12-03 21:28 | Développement | Copilot SDK / POSTE | `611dc35`, #5, #8 | Terminée | Les 20 objectifs et 152 mesures sont sur `main` depuis #5, dont le titre et le corps décrivent S-03. Le rapport S-02 et l'échantillon d'étiquettes sont ajoutés dans la PR de suivi #8 ; recette indépendante à lancer. | [02-referentiel-recyf.md](rapports/02-referentiel-recyf.md) |
+| 1 | 2026-12-04 06:55 | Recette n° 1 | Mistral Vibe / CLOUD-WEB | #8 | en cours | Recette du contenu ReCyF v2.5 (données sur `main` via `611dc35`, rapport dans #8) : schéma, conformité au PDF, étiquettes EI/EE, mode `resume`. | — |
 
 ### S-00c — ROADMAP journal commun et fusion par la recette
 
