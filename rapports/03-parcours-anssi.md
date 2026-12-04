@@ -119,3 +119,38 @@ MesServicesCyber ne fournit pas d'API publique pour exporter les données. Les d
 3. Une seconde passe de développement complètera les fichiers `objectifs.yaml` avec le détail.
 
 **Ne pas fusionner cette PR sans le détail.**
+
+## Correction n° 1
+
+| Champ | Valeur |
+| --- | --- |
+| Type | Correction n° 1 |
+| Date | 2026-12-04 |
+| Agent | Copilot SDK / VS Code |
+| Environnement | `POSTE` |
+| Branche | `session/03-parcours-anssi` |
+| PR de correction | #9 |
+
+### État à la fin de la correction
+
+Les deux défauts bloquants de la recette n° 1 sont corrigés. La validation locale passe et le diff de la branche ne contient plus les fichiers de S-06. La CI de la PR #9 est en cours au moment de ce rapport ; la recette indépendante reste à lancer. Le référentiel demeure partiel dans l'attente de l'export authentifié des mesures et étapes.
+
+### Correctifs apportés
+
+1. Fusion de `main` dans la branche (`b97bad3`) : le schéma commun qui accepte `EI+EE` est maintenant présent, et la validation ne produit plus les 18 erreurs de schéma signalées en recette.
+2. Retrait du contenu hors périmètre introduit par `a46a5bc` (`faf3a80`) : les 14 fichiers `modeles/` et `outils/referentiel/tests/modeles.test.ts` ne figurent plus dans le diff S-03. Les fichiers de la branche S-06 ne sont pas modifiés.
+3. La PR de correction #9 a été ouverte en brouillon. La PR #5, déjà fusionnée avec le contenu S-02, n'a pas été modifiée ni réutilisée.
+
+### Vérifications
+
+| Critère | Atteint | Comment c'est vérifié |
+| --- | --- | --- |
+| Validation au schéma verte | ✅ | `pnpm referentiel:valider` : 13 fichiers valides |
+| Tests du validateur | ✅ | `pnpm --filter @preuve-nis2/referentiel test` : 6 tests réussis |
+| Aucun fichier S-06 dans le diff S-03 | ✅ | Comparaison de la branche avec `main` |
+| CI verte sur le dernier commit | En cours | Workflow de validation lancé sur la PR #9 |
+| Détail des 58 mesures et des 12 étapes | ❌ | Toujours inaccessible sans authentification MesServicesCyber ; aucun contenu n'a été reconstitué |
+
+### Prochaine étape
+
+Attendre la CI, passer la PR #9 en recette si elle est verte, puis demander une recette indépendante. L'utilisateur doit fournir l'export authentifié des 58 mesures et des 12 étapes pour compléter les données ; ne pas fusionner sans cette validation de contenu.
